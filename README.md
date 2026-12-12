@@ -58,4 +58,4 @@ python3 -B tools/watch.py [--only new]
 
 ## ライセンス
 
-まだ決めていません。
+プログラムは AGPL-3.0-or-later（[LICENSE](LICENSE)）、データの構造は CC BY 4.0、もとの資料から写した部分は対象外です。くわしくは [LICENSE-DATA.md](LICENSE-DATA.md)。
