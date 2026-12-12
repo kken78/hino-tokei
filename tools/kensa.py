@@ -70,7 +70,22 @@ if os.path.exists(os.path.join(ROOT, p2)):
         if mine.get(k) != v: bad.append((k, mine.get(k), y["atai"]))
     chk(f"読み直し（{n}行）と資料の値が同じ", bad)
     yon = {(S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + "9月末") for y in rd(p2)}
-    print(f"読み直しがまだ無い資料の値の行（止めない）：{sum(1 for k in mine if k not in yon)}")
+    print(f"介護保険事業状況報告で読み直しがまだ無い資料の値の行（止めない）：{sum(1 for r in atai if r['_tori'] == 'kaigo-jokyo' and r['shurui'] == '資料の値' and (r['suji'], r['chiiki'], r['jiten']) not in yon)}")
+# 国勢調査の読み直し（kakunin/kokusei-yomi2.tsv）。組替人口と増減数は項目に無いので照らさない
+p3 = "kakunin/kokusei-yomi2.tsv"
+if os.path.exists(os.path.join(ROOT, p3)):
+    NANI = {"sosu": "jinko-kokusei", "15miman": "jinko-kokusei-15miman", "15-64": "jinko-kokusei-15-64", "65ijo": "jinko-kokusei-65ijo"}
+    mine = {(r["suji"], r["chiiki"], r["nendo"]): r["atai"] for r in atai if r["_tori"] == "kokusei" and r["shurui"] == "資料の値" and r["atai"]}
+    bad = []; n = 0; yon = set()
+    for y in rd(p3):
+        if y["nani"] not in NANI: continue
+        s = NANI[y["nani"]] + ("-hokan" if y["kubun"] == "不詳補完値" and y["nani"] != "sosu" else "")
+        k = (s, y["chiiki"], y["nen"])
+        if k not in mine: continue
+        n += 1; yon.add(k)
+        if mine[k] != y["atai"]: bad.append((k, mine[k], y["atai"], y["hyo"]))
+    chk(f"国勢調査の読み直し（照らした {n}行）と資料の値が同じ", bad)
+    print(f"国勢調査で読み直しがまだ無い資料の値の行（止めない）：{len(mine) - len(yon)}")
 # 止めずに出す：資料の値とツールが割った値の違い
 d = {}
 for r in atai:
