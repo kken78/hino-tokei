@@ -43,7 +43,37 @@ def atarashii_kaigo_jokyo(rows, kyo):
             if mm == 9: out.append({"torikomi": "kaigo-jokyo", "nani": f"20{yy:02d}年9月分", "url": url, "tsugi": f"python3 -B tools/kaigo_jokyo_shutoku.py <フォルダ> {ym} のあと tools/kaigo_jokyo.py と tools/kensa.py"})
             else: hoka += 1
     return out, [f"取り込みの対象でない月（9月分以外）で公表されているページ：{hoka}"]
-ATARASHII = {"kaigo-jokyo": atarashii_kaigo_jokyo}
+def atarashii_kokusei(rows, kyo):
+    """e-Stat のファイルの一覧のページ（台帳の page の列）を見る。
+    見るもの：(1) 各回の「都道府県・市区町村別の主な結果」で、台帳のいちばん新しい調査年より後の回。
+              (2) 時系列データで、台帳の表と同じ題の始まりを持ち、統計表ID が台帳に無いもの。
+    台帳にある統計表ID のファイルが同じ ID のまま差し替えられた場合は、sha256 の照合（差し替え）で見つかる。"""
+    import re, html
+    out, memo = [], []
+    aru = {m.group(1) for r in rows for m in [re.search(r"statInfId=(\d+)", r["url"])] if m}
+    saigo = max([int(m.group(1)) for r in rows for m in [re.search(r"shuyo-(\d{4})", r["id"])] if m] or [0])
+    JIKEI = ["男女別人口及び人口性比 － 全国，都道府県", "年齢（3区分）別人口及び年齢別割合 － 全国，都道府県", "年齢（3区分），男女別人口及び年齢別割合 － 都道府県，市区町村"]
+    for page in sorted({r["page"] for r in rows}):
+        st, b = get(page)
+        if st != 200: kazu["shippai"] += 1; memo.append(f"一覧のページが取れない（{st}） {page}"); continue
+        t = re.sub(r"<script.*?</script>|<style.*?</style>", "", b.decode("utf-8", "replace"), flags=re.S)
+        blks = t.split('class="stat-dataset_list-item"')[1:]
+        if not blks: kazu["shippai"] += 1; memo.append(f"一覧のページの形が変わった（項目が0） {page}"); continue
+        mita = 0
+        for blk in blks:
+            txt = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", blk)))
+            ids = set(re.findall(r"file-download\?statInfId=(\d+)&(?:amp;)?fileKind=0", blk))
+            if ids & aru: mita += 1
+            new = ids - aru
+            if not new: continue
+            m = re.search(r"都道府県・市区町村別の主な結果.*?調査年月\s*(\d{4})年", txt)
+            if m and int(m.group(1)) > saigo:
+                out.append({"torikomi": "kokusei", "nani": f"主な結果 {m.group(1)}年", "url": page, "tsugi": "tools/kokusei_shutoku.py の HYO に統計表ID を足し、tools/kokusei.py と tools/kensa.py"})
+            elif any(j in txt for j in JIKEI) and ("滋賀県" in txt or "全国，都道府県" in txt):
+                out.append({"torikomi": "kokusei", "nani": "時系列データの表（統計表ID " + "、".join(sorted(new)) + "）", "url": page, "tsugi": "題の年の範囲を見て、tools/kokusei_shutoku.py の HYO を直す"})
+        memo.append(f"一覧の項目 {len(blks)}、うち台帳にある統計表ID を持つ項目 {mita}")
+    return out, memo
+ATARASHII = {"kaigo-jokyo": atarashii_kaigo_jokyo, "kokusei": atarashii_kokusei}
 # ---------------------------------------------------------------------------
 def main():
     a = sys.argv[1:]
