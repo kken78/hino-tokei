@@ -1,15 +1,24 @@
 # 介護保険事業状況報告（月報・暫定版）の各年9月分から、第1号被保険者数と、第1号被保険者の認定者数を取り出す。
-# 使い方：python3 -B tools/kaigo_jokyo.py <取得したファイルのフォルダ> <出力のフォルダ> <取得した日> [計画ライブラリの kenko-shokuiku4.json]
-# 取得するファイルの URL は data/shutten.tsv の url の列にある。
+# 使い方：python3 -B tools/kaigo_jokyo.py <取得したファイルのフォルダ> <リポジトリの data フォルダ> <取得した日> [計画ライブラリの kenko-shokuiku4.json]
+# 取得は tools/kaigo_jokyo_shutoku.py。取得した日は、台帳に前からあるファイル（sha256 が同じ）では、前の日付を残す。
 # 値は表の欄の字のまま持つ。割合は、資料に書かれた値（全国。結果の概要）と、ツールが割った値を、種類を分けて持つ。
 import sys, os, re, csv, hashlib, subprocess, unicodedata, openpyxl
 from decimal import Decimal, ROUND_HALF_UP
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 BASE = "https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m{yy}/{sub}/{fn}"
 PAGE = "https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m{yy}/{ym}.html"
-NEN = {"15": ("平成27年9月末", 2015), "16": ("平成28年9月末", 2016), "17": ("平成29年9月末", 2017), "18": ("平成30年9月末", 2018), "19": ("令和元年9月末", 2019),
-       "20": ("令和2年9月末", 2020), "21": ("令和3年9月末", 2021), "22": ("令和4年9月末", 2022),
-       "23": ("令和5年9月末", 2023), "24": ("令和6年9月末", 2024), "25": ("令和7年9月末", 2025)}
+def gengo(y):  # 西暦の年 → 資料の書き方の年
+    if y >= 2020: return f"令和{y - 2018}年"
+    if y == 2019: return "令和元年"
+    return f"平成{y - 1988}年"
+# 取得したフォルダにある各年9月分（概要の PDF がある年）を全部取る
+NEN = {}
+for fn in sorted(os.listdir(DL)):
+    m = re.fullmatch(r"(\d\d)09a\.pdf", fn)
+    if m: NEN[m.group(1)] = (gengo(2000 + int(m.group(1))) + "9月末", 2000 + int(m.group(1)))
+if not NEN: sys.exit("止めた：取得したファイルが無い")
+_g = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "teigi", "yomi-gazo.tsv")
+GAZO = list(csv.DictReader(open(_g, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE)) if os.path.exists(_g) else []
 def sha(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
 def rows(p):
     if p.endswith(".xls"):
@@ -93,20 +102,37 @@ for yy in sorted(NEN):
     sida = f"kaigo-jokyo-{ym}-gaiyo"
     p = add_src(sida, f"介護保険事業状況報告の概要（{NEN[yy][0][:-1]}暫定版）", yy, "dl", f"{ym}a.pdf", ym)
     txt = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True, text=True).stdout
-    m = re.findall(r"第１号被保険者に対する６５歳以上の認定者数の割合は、約([０-９0-9.．]+)％となっている。", txt)
+    m = re.findall(r"第１号被保険者に対する６５歳以上の認定者数の割合は、(約?)([０-９0-9.．]+)％となっている。", txt)
     if len(m) == 1:
         line = [l.strip() for l in txt.splitlines() if "認定者数の割合は" in l][0]
-        put("ninteiritsu-1go", "全国", yy, unicodedata.normalize("NFKC", m[0]), "資料の値", sida, "1ページ「２．要介護（要支援）認定者数」", line, "資料の字は全角・「約」つき")
+        put("ninteiritsu-1go", "全国", yy, unicodedata.normalize("NFKC", m[0][1]), "資料の値", sida, "1ページ「２．要介護（要支援）認定者数」", line, "資料の字は全角・「約」つき" if m[0][0] else "資料の字は全角・「約」なし")
     elif len(m) == 0 and "第１号被保険者数は" not in txt:
-        put("ninteiritsu-1go", "全国", yy, "", "資料の値", sida, "1ページ", "", "pdftotext で1ページの文字が取れない。画像は読んでいない")
-        atai[-1]["jotai"] = "調べた範囲に見つからない"
+        # 文字が取れないページ。画像からの読みの表（teigi/yomi-gazo.tsv）に、2回の読みが一致した行があれば、その値を持つ
+        g = [r for r in GAZO if r["shiryo"] == sida]
+        if len(g) == 1 and g[0]["yomi1"] == g[0]["yomi2"] and re.fullmatch(r"約?[0-9.]+%", g[0]["yomi1"]):
+            put("ninteiritsu-1go", "全国", yy, re.sub(r"[約%]", "", g[0]["yomi1"]), "資料の値", sida, "1ページ「２．要介護（要支援）認定者数」（画像）", g[0]["yomi1"], "文字が取れないページ。ページの画像から2回読み、一致した値（teigi/yomi-gazo.tsv）")
+        else:
+            put("ninteiritsu-1go", "全国", yy, "", "資料の値", sida, "1ページ", "", "pdftotext で1ページの文字が取れない。画像からの読みが無いか、2回の読みが分かれた")
+            atai[-1]["jotai"] = "調べた範囲に見つからない"
     else: stop(f"{ym} 概要の割合の文")
     for chiiki, kind in (("全国", "h"), ("滋賀県", "t"), ("日野町", "h")):
         a, b = vals[(kind, chiiki, "nin")], vals[(kind, chiiki, "hi")]
         put("ninteiritsu-1go", chiiki, yy, wari(a, b), "ツールが割った値", f"kaigo-jokyo-{ym}-{kind}2-1；kaigo-jokyo-{ym}-{kind}1", "", f"{a} ÷ {b} × 100", "資料に書かれた値ではない。小数第1位に四捨五入")
-os.makedirs(OUT, exist_ok=True)
-for fn, data in (("atai.tsv", atai), ("shutten.tsv", shutten)):
-    with open(os.path.join(OUT, fn), "w", encoding="utf-8", newline="") as f:
+# 前からあるファイルは、取得した日と確かめた日を残す
+mae = {}
+pm = os.path.join(OUT, "shutten", "kaigo-jokyo.tsv")
+if os.path.exists(pm):
+    for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
+furui = {}
+for r in shutten:
+    k = (r["id"], r["sha256"])
+    if k in mae: r["shutoku"], r["joken"] = mae[k]["shutoku"], mae[k]["joken"]; furui[r["id"]] = r["shutoku"]
+for r in atai:
+    ids = r["shiryo"].split("；")
+    if all(i in furui for i in ids): r["kakunin"] = max(furui[i] for i in ids)
+for sub, data in (("atai", atai), ("shutten", shutten)):
+    os.makedirs(os.path.join(OUT, sub), exist_ok=True)
+    with open(os.path.join(OUT, sub, "kaigo-jokyo.tsv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(data)
 print("値の行", len(atai), "出典の行", len(shutten))
 # 検査：ツールが割った全国の値が、結果の概要の値と同じか

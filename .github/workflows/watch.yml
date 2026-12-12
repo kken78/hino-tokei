@@ -1,0 +1,49 @@
+name: watch
+# 毎月5日 7:00 JST に、発行者の掲載ページを巡回し、出典の台帳 data/shutten/ との違いを Issue にする。
+#  - 新しい公表：取り込みの対象の月・年が公表されていて、台帳に無い
+#  - 差し替え：台帳の URL のファイルの sha256 が台帳と違う
+#  - 取れない：台帳の URL が取れない
+# 見つけるだけで、表は変えない。取り込みは SCHEMA.md 5節の手順で行う。
+# 巡回そのものに失敗したとき（通信の失敗が2割以上）は、ワークフローを失敗させて「巡回に失敗した」Issue を作る。
+# 同じ題の Issue が開いていれば作らない。
+# 必要な設定：Settings → Actions → General → Workflow permissions を「Read and write permissions」にする。
+on:
+  schedule:
+    - cron: "0 22 4 * *" # 4日 22:00 UTC = 5日 7:00 JST
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: 巡回（1秒に1件以内）
+        id: watch
+        run: |
+          set +e
+          python3 -B tools/watch.py --json "$RUNNER_TEMP/watch.json" > "$RUNNER_TEMP/watch.md"
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/watch.md" >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/watch.md"
+      - name: 見つけたものを種類ごとに Issue にする
+        if: steps.watch.outputs.code == '0'
+        run: python3 -B tools/watch_issue.py "$RUNNER_TEMP/watch.json"
+      - name: 巡回に失敗したときの Issue
+        if: steps.watch.outputs.code != '0'
+        run: |
+          if [ -z "$(gh issue list --state open --search '巡回に失敗した in:title' --json number --jq '.[].number')" ]; then
+            gh issue create --title "巡回に失敗した" --body "$(cat "$RUNNER_TEMP/watch.md")
+
+          手元で \`python3 -B tools/watch.py\` を動かして原因を見る。"
+          fi
+          exit 1

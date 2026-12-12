@@ -1,0 +1,17 @@
+name: check
+# push と PR のたびに検査を動かす。取得したファイルは無いので、台帳との sha256 の照合は巡回（watch）で行う。
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  kensa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: 検査
+        run: python3 -B tools/kensa.py
