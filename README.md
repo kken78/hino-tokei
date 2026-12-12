@@ -11,6 +11,7 @@
 | `SCHEMA.md` | 表の形と決まり、検査、更新のしかた、決まっていないこと |
 | `teigi/komoku.tsv` | 項目（何を数えたものか、単位、時点）。10項目 |
 | `teigi/torikomi.tsv` | 取り込みの手順（どの統計を、どのページから、どのツールで取るか）。2つ |
+| `teigi/sashi.tsv` | 既存のリポジトリにある値の場所。868行（282項目） |
 | `teigi/irai.tsv` | 取り込みの依頼 |
 | `teigi/yomi-gazo.tsv` | ページの画像から読んだ値（2回の読み） |
 | `data/atai/<統計>.tsv` | 値。291行 |
@@ -18,6 +19,7 @@
 | `kakunin/<統計>-yomi2.tsv` | 別の文脈での読み直し |
 | `tools/kaigo_jokyo_shutoku.py`・`tools/kaigo_jokyo.py` | 取得する、取得したファイルから値の表と台帳を作る |
 | `tools/kensa.py` | 検査 |
+| `tools/sashi.py` | 既存のリポジトリを指す表を作る |
 | `tools/watch.py`・`tools/watch_issue.py` | 巡回と、見つけたものの Issue |
 
 ## いまある値
@@ -62,7 +64,7 @@ python3 -B tools/watch.py [--only new]
 
 ## 関係するリポジトリ
 
-読むだけで使います。hino-context（論点ノート）、shiga-hino-plans（計画ライブラリ）、hino-town-docs（町の公開資料）。`tools/kaigo_jokyo.py` の4つ目の引数に計画ライブラリの `data/plans/kenko-shokuiku4.json` を渡すと、計画の表（要介護認定率の推移）と照らします（2026-12-13 の時点で、18欄のうち違う数 0）。
+読むだけで使います。hino-context（論点ノート）、shiga-hino-plans（計画ライブラリ）、hino-town-docs（町の公開資料）。値がすでにこれらのリポジトリ（と hino-dashboard、hino-zaisei、hino-senryaku-kensho、hino-population、hino-shisan、choisoko-hino-dashboard）にある項目は、値を写さず、`teigi/sashi.tsv` で場所を指します。この表の項目は生成AIが作った案で、人は確認していません。`tools/kaigo_jokyo.py` の4つ目の引数に計画ライブラリの `data/plans/kenko-shokuiku4.json` を渡すと、計画の表（要介護認定率の推移）と照らします（2026-12-13 の時点で、18欄のうち違う数 0）。
 
 ## ライセンス
 
