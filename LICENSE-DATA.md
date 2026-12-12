@@ -22,3 +22,4 @@
 照合のために、次のリポジトリのデータを読むだけで使います。それぞれのライセンスは、各リポジトリの定めによります。
 
 - shiga-hino-plans（計画）
+- hino-town-docs、hino-context、hino-dashboard、hino-zaisei、hino-senryaku-kensho、hino-population、hino-shisan、choisoko-hino-dashboard（`teigi/sashi.tsv` が場所を指す先。表の ji と doko の列には、これらのリポジトリのファイルの中の字を写している）

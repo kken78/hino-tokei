@@ -52,6 +52,11 @@ chk("ツールが割った値の割り直し", bad)
 irai = rd("teigi/irai.tsv")
 IJ = {"受けた", "取り込みの案を作っている", "取り込んだ", "取得先が見つからない", "取り込まない"}
 chk("依頼の表", [r["id"] for r in irai if r["jotai"] not in IJ or not (r["hiduke"] and r["moto"] and r["nani"]) or (r["jotai"] == "取り込んだ" and r["torikomi"] not in tid)])
+# 既存のリポジトリを指す表
+sashi, shan = rd("teigi/sashi.tsv"), {r["repo"]: r["sha"] for r in rd("teigi/sashi-han.tsv")}
+SH = {"同じ数", "基準が違う数", "文字だけ", "見つからない", "ファイルが無い"}
+chk("指す表", [(r["komoku"], r["path"]) for r in sashi if r["hantei"] not in SH or r["repo"] not in shan or not shan[r["repo"]].startswith(r["han"]) or not (r["komoku"] and r["name"] and r["path"] and r["kakunin"]) or (r["hantei"] in ("同じ数", "基準が違う数", "文字だけ") and not r["ji"])])
+print(f"指す表（止めない）：{len(sashi)}行、項目 {len({r['komoku'] for r in sashi})}、「同じ数」の場所がある項目 {len({r['komoku'] for r in sashi if r['hantei'] == '同じ数'})}")
 # 画像からの読みの表：出典が台帳にあり、2回の読みが書かれている
 gz = rd("teigi/yomi-gazo.tsv")
 chk("画像からの読みの表", [r["shiryo"] for r in gz if r["shiryo"] not in sid or not r["yomi1"] or not r["yomi2"] or not r["hiduke"]])
