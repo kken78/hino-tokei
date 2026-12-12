@@ -1,0 +1,2 @@
+id	name	hakkou	page	kankaku	tool	joken	chu
+kaigo-jokyo	介護保険事業状況報告 月報（暫定版）	厚生労働省	https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m{年の下2桁}/{年の下2桁}{月2桁}.html	月ごとにページがある。公表の時期は確かめていない	tools/kaigo_jokyo.py	公共データ利用規約（第1.0版）に準拠（厚生労働省ホームページ「利用規約・リンク・著作権等」 https://www.mhlw.go.jp/chosakuken/index.html 。2026-12-13 に確認）	いまは各年9月分だけを取る。年報（確定版）は取っていない
