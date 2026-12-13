@@ -1,0 +1,263 @@
+moto	kijutsu	atai_ji	riyu	chu
+kakunin/furusato-shogo.tsv:14		1489	ページが1つに決まらない	honpen p.20-21
+kakunin/furusato-shogo.tsv:15		197	ページが1つに決まらない	honpen p.23-24
+kakunin/furusato-shogo.tsv:20		10	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
+kakunin/furusato-shogo.tsv:21		7530000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
+kakunin/furusato-shogo.tsv:22		9	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
+kakunin/furusato-shogo.tsv:23		3495000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
+kakunin/furusato-shogo.tsv:24		14	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00473（furusato） 値の字
+kakunin/furusato-shogo.tsv:25		4355000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00473（furusato） 値の字
+kakunin/furusato-shogo.tsv:26		346	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10110（furusato） 値の字
+kakunin/furusato-shogo.tsv:27		30112000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10110（furusato） 値の字
+kakunin/furusato-shogo.tsv:28		346	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c04687（furusato） 値の字
+kakunin/furusato-shogo.tsv:29		30112000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c04687（furusato） 値の字
+kakunin/furusato-shogo.tsv:30		841	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c05097（furusato） 値の字
+kakunin/furusato-shogo.tsv:31		35000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c05097（furusato） 値の字
+kakunin/furusato-shogo.tsv:32		34000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10695（furusato-ryushutsu） 値の字
+kakunin/furusato-shogo.tsv:33		12000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10695（furusato-ryushutsu） 値の字
+kakunin/furusato-shogo.tsv:34		34650000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c03120（furusato-ryushutsu） 値の字
+kakunin/jinko-dotai-shogo.tsv:2		190	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成26年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:3		242	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成26年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:4		173	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成27年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:5		255	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成27年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:6		160	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成28年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:7		265	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成28年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:8		144	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成29年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:9		253	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成29年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:10		165	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成30年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:11		306	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成30年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:12		144	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和元年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:13		253	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和元年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:14		142	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和2年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:15		241	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和2年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:16		122	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和3年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:17		241	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和3年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:18		117	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和4年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:19		293	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和4年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:20		106	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和5年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:21		297	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和5年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:22		105	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和6年」列「出生数」
+kakunin/jinko-dotai-shogo.tsv:23		267	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「令和6年」列「死亡数」
+kakunin/jinko-dotai-shogo.tsv:24	pt:youho/honpen/9	190	照合する相手が無い行	計画の図に出典・年か年度かの字が無い
+kakunin/jinko-dotai-shogo.tsv:25	pt:youho/honpen/9	159	照合する相手が無い行	計画の図に出典・年か年度かの字が無い
+kakunin/jinko-dotai-shogo.tsv:26	pt:youho/honpen/9	190	照合する相手が無い行	計画の図に出典・年か年度かの字が無い
+kakunin/jinko-dotai-shogo.tsv:37		180	照合する相手が無い行	住民基本台帳・年度（表の見出し「年度」）。基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+kakunin/jinko-dotai-shogo.tsv:38		174	ページが1つに決まらない	honpen p.4-5
+kakunin/jinko-dotai-shogo.tsv:39		174	ページが1つに決まらない	honpen p.4-5
+kakunin/jinko-dotai-shogo.tsv:40		159	ページが1つに決まらない	honpen p.4-5
+kakunin/jinko-dotai-shogo.tsv:41		156	ページが1つに決まらない	honpen p.4-5
+kakunin/jinko-dotai-shogo.tsv:42		160	ページが1つに決まらない	honpen p.4-5
+kakunin/jinko-dotai-shogo.tsv:43		175	照合する相手が無い行	住民基本台帳・年度（表の見出し「年度」）。基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+kakunin/jinko-dotai-shogo.tsv:44		1.59	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:45		1.51	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:46		1.48	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:47		1.38	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:48		1.58	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:49		令和3年度に公表	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:50		1.62	照合する相手が無い行	年度ごとの町の値。出典の字は表に無い。取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+kakunin/jinko-dotai-shogo.tsv:51		141	資料とページの字が無い	ページの字が無い：shiga-hino-plans data/plans/kenko-shokuiku4.json tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）
+kakunin/jinko-dotai-shogo.tsv:52		141	資料とページの字が無い	ページの字が無い：shiga-hino-plans data/plans/kenko-shokuiku4.json tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）
+kakunin/jinko-dotai-shogo.tsv:53	doc:hyoka-r1-senryaku-kensho/15	1.59（H26〓〓推計）	照合する相手が無い行	確認の前の表（第1期総合戦略の検証の読み）。基準値の時点の字は「H26」で、読みの字に「推計」がある。取得した表に日野町の年ごとの合計特殊出生率は無い
+kakunin/jinko-dotai-shogo.tsv:54		86万5,239人	相手が会議録の材料（発言の ID が無い）	（材料）gyo2.tsv c03186 値の字（引用から）
+kakunin/kome-shogo.tsv:2			照合する相手が無い行	sashi.tsv に kome・kome@soto の行は 0 行
+kakunin/kome-shogo.tsv:3			照合する相手が無い行	判定 nai。例の値は見つからない。米の価格・概算金は構造にも文字にも無い。探した語：「価格」「概算金」「生産量」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）
+kakunin/kome-shogo.tsv:4			照合する相手が無い行	判定 nai。例の値は見つからない。米の価格・作況指数は構造にも文字にも見つからない。探した語：「価格」「概算金」「生産量」「ほか」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）
+kakunin/kome-shogo.tsv:5	doc:hyoka-r3-senryaku-kensho/62		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）
+kakunin/kome-shogo.tsv:6	doc:hyoka-r5-senryaku-kensho/43		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）
+kakunin/kome-shogo.tsv:7	doc:hyoka-r5-senryaku-kensho/44		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）
+kakunin/kome-shogo.tsv:8	doc:hyoka-h28-senryaku-kensho/38		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:9	doc:hyoka-h28-senryaku-kensho/38		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:10	doc:hyoka-h28-senryaku-kensho/39		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:11	doc:hyoka-h28-senryaku-kensho/41		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:12	doc:hyoka-h30-senryaku-kensho-2/44		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:13	doc:hyoka-r1-senryaku-kensho-2/8		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:14	doc:hyoka-r1-senryaku-kensho-2/44		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:15	doc:hyoka-r2-senryaku-kensho/41		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:16	doc:hyoka-r2-senryaku-kensho/77		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:17	doc:hyoka-r1-senryaku-kensho/20		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:18	doc:hyoka-r2-senryaku-kensho/21		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:19	doc:hyoka-r2-senryaku-kensho/31		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
+kakunin/kome-shogo.tsv:20			相手が会議録の材料（発言の ID が無い）	令和元年度／60キロ／2,592円／2,700円／3,348円 材料 gyo2.tsv c03732（判定 betsu）
+kakunin/kome-shogo.tsv:21			相手が会議録の材料（発言の ID が無い）	15万トン 材料 gyo2.tsv c03733（判定 soto）
+kakunin/kome-shogo.tsv:22			相手が会議録の材料（発言の ID が無い）	２億円ほど 材料 gyo2.tsv c03837（判定 betsu）
+kakunin/kome-shogo.tsv:23			相手が会議録の材料（発言の ID が無い）	60キロ／１万476円／2,152円 材料 gyo2.tsv c03839（判定 ok）
+kakunin/kome-shogo.tsv:24			相手が会議録の材料（発言の ID が無い）	2,000円前後から3,000円程度 材料 gyo2.tsv c04014（判定 betsu）
+kakunin/kome-shogo.tsv:25			相手が会議録の材料（発言の ID が無い）	国の備蓄米100万トン 材料 gyo2.tsv c05809（判定 betsu）
+kakunin/kome-shogo.tsv:26			相手が会議録の材料（発言の ID が無い）	60キロ当たり２万円以上 材料 gyo2.tsv c05854（判定 ok）
+kakunin/kome-shogo.tsv:27			相手が会議録の材料（発言の ID が無い）	101 材料 gyo2.tsv c06035（出どころの字：農林水産省）
+kakunin/kome-shogo.tsv:28			相手が会議録の材料（発言の ID が無い）	101 材料 gyo2.tsv c06035（出どころの字：農林水産省）
+kakunin/kome-shogo.tsv:29			相手が会議録の材料（発言の ID が無い）	前年度対比81.93パーセント 材料 gyo2.tsv c06036（判定 ok）
+kakunin/kome-shogo.tsv:30			相手が会議録の材料（発言の ID が無い）	67.6パーセント 材料 gyo2.tsv c06037（判定 ok）
+kakunin/kome-shogo.tsv:31			相手が会議録の材料（発言の ID が無い）	１俵当たり約5,000円の増 材料 gyo2.tsv c06038（判定 ok）
+kakunin/kome-shogo.tsv:32			相手が会議録の材料（発言の ID が無い）	30キロ／8,000円／５キロ／4,000円 材料 gyo2.tsv c06268（判定 betsu）
+kakunin/kome-shogo.tsv:33			相手が会議録の材料（発言の ID が無い）	20パーセント 材料 gyo2.tsv c06881（判定 betsu）
+kakunin/kome-shogo.tsv:34			相手が会議録の材料（発言の ID が無い）	10キロ3,000円／10キロ8,000円 材料 gyo2.tsv c06882（判定 soto）
+kakunin/kome-shogo.tsv:35			相手が会議録の材料（発言の ID が無い）	約1.7倍 材料 gyo2.tsv c06883（判定 ok）
+kakunin/kome-shogo.tsv:36			相手が会議録の材料（発言の ID が無い）	67.7パーセント／51.9パーセント 材料 gyo2.tsv c08767（判定 soto）
+kakunin/noka-shogo.tsv:2	pt:kokudoriyou/shiryo/22	1851	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
+kakunin/noka-shogo.tsv:3	pt:kokudoriyou/shiryo/22	1671	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
+kakunin/noka-shogo.tsv:4	pt:kokudoriyou/shiryo/22	1511	数値の字がページの本文に無い	照合した字：1511、1,511
+kakunin/noka-shogo.tsv:5	pt:kokudoriyou/shiryo/22	1309	数値の字がページの本文に無い	照合した字：1309、1,309
+kakunin/noka-shogo.tsv:6	pt:kokudoriyou/shiryo/22	1112	数値の字がページの本文に無い	照合した字：1112、1,112
+kakunin/noka-shogo.tsv:7	pt:kokudoriyou/shiryo/22	833	数値の字がページの本文に無い	照合した字：833
+kakunin/noka-shogo.tsv:8	pt:kokudoriyou/shiryo/22	191522	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
+kakunin/noka-shogo.tsv:9	pt:kokudoriyou/shiryo/22	179039	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
+kakunin/noka-shogo.tsv:10	pt:kokudoriyou/shiryo/22	169900	数値の字がページの本文に無い	照合した字：169900、169,900
+kakunin/noka-shogo.tsv:11	pt:kokudoriyou/shiryo/22	160649	数値の字がページの本文に無い	照合した字：160649、160,649
+kakunin/noka-shogo.tsv:12	pt:kokudoriyou/shiryo/22	143240	数値の字がページの本文に無い	照合した字：143240、143,240
+kakunin/noka-shogo.tsv:13	pt:kokudoriyou/shiryo/22	147000	数値の字がページの本文に無い	照合した字：147000、147,000
+kakunin/noka-shogo.tsv:14	pt:toshimaster/honpen-04/13	1851	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
+kakunin/noka-shogo.tsv:15	pt:toshimaster/honpen-04/13	191522	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
+kakunin/noka-shogo.tsv:16	pt:toshimaster/honpen-04/13	1671	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
+kakunin/noka-shogo.tsv:17	pt:toshimaster/honpen-04/13	179039	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
+kakunin/noka-shogo.tsv:18	pt:toshimaster/honpen-04/13	1511	ページに文字が無い	
+kakunin/noka-shogo.tsv:19	pt:toshimaster/honpen-04/13	169900	ページに文字が無い	
+kakunin/noka-shogo.tsv:20	pt:toshimaster/honpen-04/13	1309	ページに文字が無い	
+kakunin/noka-shogo.tsv:21	pt:toshimaster/honpen-04/13	160649	ページに文字が無い	
+kakunin/noka-shogo.tsv:22	pt:toshimaster/honpen-04/13	1112	ページに文字が無い	
+kakunin/noka-shogo.tsv:23	pt:toshimaster/honpen-04/13	143240	ページに文字が無い	
+kakunin/noka-shogo.tsv:24	pt:toshimaster/honpen-04/13	833	ページに文字が無い	
+kakunin/noka-shogo.tsv:25	pt:toshimaster/honpen-04/13	147000	ページに文字が無い	
+kakunin/noka-shogo.tsv:32		1,112戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
+kakunin/noka-shogo.tsv:33		144戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
+kakunin/noka-shogo.tsv:34		766戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
+kakunin/noka-shogo.tsv:35		1,295戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
+kakunin/noka-shogo.tsv:36		1,078戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
+kakunin/noka-shogo.tsv:37		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
+kakunin/noka-shogo.tsv:38		1,000戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01674（値の字（引用から））
+kakunin/noka-shogo.tsv:39		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01674（値の字（引用から））
+kakunin/noka-shogo.tsv:40		1,295戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c02264（値の字（引用から））
+kakunin/noka-shogo.tsv:41		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c02264（値の字（引用から））
+kakunin/noka-shogo.tsv:42		令和２年の町の農家戸数が833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04003（値の字（原文から））
+kakunin/noka-shogo.tsv:43		1990年は日野町で2,098戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04003（値の字（原文から））
+kakunin/noka-shogo.tsv:44		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04013（値の字（引用から））
+kakunin/noka-shogo.tsv:45		279戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04013（値の字（引用から））
+kakunin/noka-shogo.tsv:46		1,309戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
+kakunin/noka-shogo.tsv:47		1,112戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
+kakunin/noka-shogo.tsv:48		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
+kakunin/noka-shogo.tsv:49		1,309戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c05114（値の字（引用から））
+kakunin/noka-shogo.tsv:50		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c05114（値の字（引用から））
+kakunin/shichomin-keizai-shogo.tsv:2		122,824	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
+kakunin/shichomin-keizai-shogo.tsv:3		156,296	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
+kakunin/shichomin-keizai-shogo.tsv:4		152,346	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
+kakunin/shichomin-keizai-shogo.tsv:5		6,918,524	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
+kakunin/kokusei-keikaku.tsv:3	pt:bosai/honpen-01/26	26524	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:4	pt:bosai/honpen-01/26	26075	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:5	pt:bosai/honpen-01/26	24652	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:6	pt:bosai/honpen-01/26	22992	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:7	pt:bosai/honpen-01/26	21416	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:8	pt:bosai/honpen-01/26	20754	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:9	pt:bosai/honpen-01/26	20913	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
+kakunin/kokusei-keikaku.tsv:124	pt:kokudoriyou/shiryo/19	22391	数値の字がページの本文に無い	照合した字：22391、22,391
+kakunin/kokusei-keikaku.tsv:125	pt:kokudoriyou/shiryo/19	23132	数値の字がページの本文に無い	照合した字：23132、23,132
+kakunin/kokusei-keikaku.tsv:126	pt:kokudoriyou/shiryo/19	23022	数値の字がページの本文に無い	照合した字：23022、23,022
+kakunin/kokusei-keikaku.tsv:127	pt:kokudoriyou/shiryo/19	22809	数値の字がページの本文に無い	照合した字：22809、22,809
+kakunin/kokusei-keikaku.tsv:128	pt:kokudoriyou/shiryo/19	22870	数値の字がページの本文に無い	照合した字：22870、22,870
+kakunin/kokusei-keikaku.tsv:129	pt:kokudoriyou/shiryo/19	21873	数値の字がページの本文に無い	照合した字：21873、21,873
+kakunin/kokusei-keikaku.tsv:131	pt:kokudoriyou/shiryo/19	3872	数値の字がページの本文に無い	照合した字：3872、3,872
+kakunin/kokusei-keikaku.tsv:132	pt:kokudoriyou/shiryo/19	4479	数値の字がページの本文に無い	照合した字：4479、4,479
+kakunin/kokusei-keikaku.tsv:133	pt:kokudoriyou/shiryo/19	5095	数値の字がページの本文に無い	照合した字：5095、5,095
+kakunin/kokusei-keikaku.tsv:134	pt:kokudoriyou/shiryo/19	5332	数値の字がページの本文に無い	照合した字：5332、5,332
+kakunin/kokusei-keikaku.tsv:135	pt:kokudoriyou/shiryo/19	5553	数値の字がページの本文に無い	照合した字：5553、5,553
+kakunin/kokusei-keikaku.tsv:136	pt:kokudoriyou/shiryo/19	6088	数値の字がページの本文に無い	照合した字：6088、6,088
+kakunin/kokusei-keikaku.tsv:137	pt:kokudoriyou/shiryo/19	6424	数値の字がページの本文に無い	照合した字：6424、6,424
+kakunin/kokusei-keikaku.tsv:138	pt:kokudoriyou/shiryo/19	14036	数値の字がページの本文に無い	照合した字：14036、14,036
+kakunin/kokusei-keikaku.tsv:139	pt:kokudoriyou/shiryo/19	14518	数値の字がページの本文に無い	照合した字：14518、14,518
+kakunin/kokusei-keikaku.tsv:140	pt:kokudoriyou/shiryo/19	14311	数値の字がページの本文に無い	照合した字：14311、14,311
+kakunin/kokusei-keikaku.tsv:141	pt:kokudoriyou/shiryo/19	14262	数値の字がページの本文に無い	照合した字：14262、14,262
+kakunin/kokusei-keikaku.tsv:142	pt:kokudoriyou/shiryo/19	14217	数値の字がページの本文に無い	照合した字：14217、14,217
+kakunin/kokusei-keikaku.tsv:143	pt:kokudoriyou/shiryo/19	12840	数値の字がページの本文に無い	照合した字：12840、12,840
+kakunin/kokusei-keikaku.tsv:144	pt:kokudoriyou/shiryo/19	11656	数値の字がページの本文に無い	照合した字：11656、11,656
+kakunin/kokusei-keikaku.tsv:145	pt:kokudoriyou/shiryo/19	4472	数値の字がページの本文に無い	照合した字：4472、4,472
+kakunin/kokusei-keikaku.tsv:146	pt:kokudoriyou/shiryo/19	4135	数値の字がページの本文に無い	照合した字：4135、4,135
+kakunin/kokusei-keikaku.tsv:147	pt:kokudoriyou/shiryo/19	3613	数値の字がページの本文に無い	照合した字：3613、3,613
+kakunin/kokusei-keikaku.tsv:148	pt:kokudoriyou/shiryo/19	3215	数値の字がページの本文に無い	照合した字：3215、3,215
+kakunin/kokusei-keikaku.tsv:149	pt:kokudoriyou/shiryo/19	3043	数値の字がページの本文に無い	照合した字：3043、3,043
+kakunin/kokusei-keikaku.tsv:150	pt:kokudoriyou/shiryo/19	2835	数値の字がページの本文に無い	照合した字：2835、2,835
+kakunin/kokusei-keikaku.tsv:151	pt:kokudoriyou/shiryo/19	2575	数値の字がページの本文に無い	照合した字：2575、2,575
+kakunin/kokusei-keikaku.tsv:152	pt:kokudoriyou/shiryo/19	22391	数値の字がページの本文に無い	照合した字：22391、22,391
+kakunin/kokusei-keikaku.tsv:153	pt:kokudoriyou/shiryo/19	23132	数値の字がページの本文に無い	照合した字：23132、23,132
+kakunin/kokusei-keikaku.tsv:154	pt:kokudoriyou/shiryo/19	23022	数値の字がページの本文に無い	照合した字：23022、23,022
+kakunin/kokusei-keikaku.tsv:155	pt:kokudoriyou/shiryo/19	22809	数値の字がページの本文に無い	照合した字：22809、22,809
+kakunin/kokusei-keikaku.tsv:156	pt:kokudoriyou/shiryo/19	22870	数値の字がページの本文に無い	照合した字：22870、22,870
+kakunin/kokusei-keikaku.tsv:157	pt:kokudoriyou/shiryo/19	21873	数値の字がページの本文に無い	照合した字：21873、21,873
+kakunin/kokusei-keikaku.tsv:216		20975	ページが1つに決まらない	honpen p.7-8
+kakunin/kokusei-keikaku.tsv:217	pt:senryaku2/honpen/9	22355	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:218	pt:senryaku2/honpen/9	21601	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:219	pt:senryaku2/honpen/9	21473	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:220	pt:senryaku2/honpen/9	21931	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:221	pt:senryaku2/honpen/9	21808	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:222	pt:senryaku2/honpen/9	21059	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:223	pt:senryaku2/honpen/9	26524	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:224	pt:senryaku2/honpen/9	26075	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:225	pt:senryaku2/honpen/9	24652	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:226	pt:senryaku2/honpen/9	22992	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:227	pt:senryaku2/honpen/9	21416	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:228	pt:senryaku2/honpen/9	20754	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:229	pt:senryaku2/honpen/9	20913	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
+kakunin/kokusei-keikaku.tsv:230	pt:senryaku2/honpen/9	21680	数値の字がページの本文に無い	照合した字：21680、21,680
+kakunin/kokusei-keikaku.tsv:231	pt:senryaku2/honpen/9	22009	数値の字がページの本文に無い	照合した字：22009、22,009
+kakunin/kokusei-keikaku.tsv:232	pt:senryaku2/honpen/9	22391	数値の字がページの本文に無い	照合した字：22391、22,391
+kakunin/kokusei-keikaku.tsv:233	pt:senryaku2/honpen/9	23132	数値の字がページの本文に無い	照合した字：23132、23,132
+kakunin/kokusei-keikaku.tsv:234	pt:senryaku2/honpen/9	23022	数値の字がページの本文に無い	照合した字：23022、23,022
+kakunin/kokusei-keikaku.tsv:235	pt:senryaku2/honpen/9	22809	数値の字がページの本文に無い	照合した字：22809、22,809
+kakunin/kokusei-keikaku.tsv:236	pt:senryaku2/honpen/9	22870	数値の字がページの本文に無い	照合した字：22870、22,870
+kakunin/kokusei-keikaku.tsv:237	pt:senryaku2/honpen/9	21873	数値の字がページの本文に無い	照合した字：21873、21,873
+kakunin/kokusei-keikaku.tsv:240	pt:sogo6/honpen-02/3	22355	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:241	pt:sogo6/honpen-02/3	21601	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:242	pt:sogo6/honpen-02/3	21473	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:243	pt:sogo6/honpen-02/3	21931	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:244	pt:sogo6/honpen-02/3	21808	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:245	pt:sogo6/honpen-02/3	21059	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:246	pt:sogo6/honpen-02/3	26524	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:247	pt:sogo6/honpen-02/3	26075	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:248	pt:sogo6/honpen-02/3	24652	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:249	pt:sogo6/honpen-02/3	22992	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:250	pt:sogo6/honpen-02/3	21416	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:251	pt:sogo6/honpen-02/3	20754	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:252	pt:sogo6/honpen-02/3	20913	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
+kakunin/kokusei-keikaku.tsv:253	pt:sogo6/honpen-02/3	21680	数値の字がページの本文に無い	照合した字：21680、21,680
+kakunin/kokusei-keikaku.tsv:254	pt:sogo6/honpen-02/3	22009	数値の字がページの本文に無い	照合した字：22009、22,009
+kakunin/kokusei-keikaku.tsv:255	pt:sogo6/honpen-02/3	22391	数値の字がページの本文に無い	照合した字：22391、22,391
+kakunin/kokusei-keikaku.tsv:256	pt:sogo6/honpen-02/3	23132	数値の字がページの本文に無い	照合した字：23132、23,132
+kakunin/kokusei-keikaku.tsv:257	pt:sogo6/honpen-02/3	23022	数値の字がページの本文に無い	照合した字：23022、23,022
+kakunin/kokusei-keikaku.tsv:258	pt:sogo6/honpen-02/3	22809	数値の字がページの本文に無い	照合した字：22809、22,809
+kakunin/kokusei-keikaku.tsv:259	pt:sogo6/honpen-02/3	22870	数値の字がページの本文に無い	照合した字：22870、22,870
+kakunin/kokusei-keikaku.tsv:260	pt:sogo6/honpen-02/3	21873	数値の字がページの本文に無い	照合した字：21873、21,873
+kakunin/kokusei-keikaku.tsv:261	pt:sogo6/honpen-02/3	20975	数値の字がページの本文に無い	照合した字：20975、20,975
+kakunin/kokusei-keikaku.tsv:262		20964	ページが1つに決まらない	honpen-03 p.1-2
+kakunin/kokusei-keikaku.tsv:263	pt:toshimaster/honpen-03/1	22391	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:264	pt:toshimaster/honpen-03/1	23132	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:265	pt:toshimaster/honpen-03/1	23022	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:266	pt:toshimaster/honpen-03/1	22809	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:267	pt:toshimaster/honpen-03/1	22870	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:268	pt:toshimaster/honpen-03/1	21873	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:269	pt:toshimaster/honpen-03/1	20964	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:270	pt:toshimaster/honpen-03/1	3872	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:271	pt:toshimaster/honpen-03/1	14036	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:272	pt:toshimaster/honpen-03/1	4472	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:273	pt:toshimaster/honpen-03/1	22391	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:274	pt:toshimaster/honpen-03/1	4479	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:275	pt:toshimaster/honpen-03/1	14518	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:276	pt:toshimaster/honpen-03/1	4135	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:277	pt:toshimaster/honpen-03/1	23132	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:278	pt:toshimaster/honpen-03/1	5095	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:279	pt:toshimaster/honpen-03/1	14311	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:280	pt:toshimaster/honpen-03/1	3613	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:281	pt:toshimaster/honpen-03/1	23022	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:282	pt:toshimaster/honpen-03/1	5332	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:283	pt:toshimaster/honpen-03/1	14262	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:284	pt:toshimaster/honpen-03/1	3215	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:285	pt:toshimaster/honpen-03/1	22809	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:286	pt:toshimaster/honpen-03/1	5553	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:287	pt:toshimaster/honpen-03/1	14217	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:288	pt:toshimaster/honpen-03/1	3043	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:289	pt:toshimaster/honpen-03/1	22870	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:290	pt:toshimaster/honpen-03/1	6088	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:291	pt:toshimaster/honpen-03/1	12840	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:292	pt:toshimaster/honpen-03/1	2835	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:293	pt:toshimaster/honpen-03/1	21873	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:294	pt:toshimaster/honpen-03/1	6424	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:295	pt:toshimaster/honpen-03/1	11656	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:296	pt:toshimaster/honpen-03/1	2575	ページに文字が無い	
+kakunin/kokusei-keikaku.tsv:297	pt:toshimaster/honpen-03/1	20964	ページに文字が無い	
