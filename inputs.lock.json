@@ -1,0 +1,14 @@
+{
+  "hino-council-search": {
+    "sha": "f48810330a3acbe64c36a383786c44a0a7da626a",
+    "files": ["public/data/index-manifest.json", "public/data/index/*.json"]
+  },
+  "shiga-hino-plans": {
+    "sha": "12421c82ed89c5bcac5dd16de542bba19ebf4eb0",
+    "files": ["data/sources_index.tsv", "data/text/*/*.txt", "data/text_raw/*/*.txt"]
+  },
+  "hino-town-docs": {
+    "sha": "fae1bcd962dcd87ef8184c10ddb193d8070c5782",
+    "files": ["data/sources.tsv", "data/text/*.txt", "data/text_raw/*.txt"]
+  }
+}

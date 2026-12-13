@@ -141,6 +141,54 @@ d = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["atai"]}
 chigai = [((r["suji"], r["chiiki"], r["jiten"]), d[(r["suji"], r["chiiki"], r["jiten"])], r["atai"]) for r in keisan if r["atai"] and d.get((r["suji"], r["chiiki"], r["jiten"]), r["atai"]) != r["atai"]]
 print(f"数値の表と計算した数値の表で数値が違う所（止めない）：{len(chigai)}"); [print("   ", c) for c in chigai]
 print(f"数値の表で数値が空の行（止めない）：{sum(1 for r in atai if r['jotai'] != '数値がある')}")
+# 記述と統計の対応の表（SCHEMA.md 8節）。入力の clone を読まずにできる検査だけ
+import json
+YD = "taio/yomi-kijutsu-tokei"
+RE_KIJUTSU = re.compile(r"^(?:sp:[^/,:\s]+/[1-9][0-9]*|pt:[a-z0-9][a-z0-9-]*/[A-Za-z0-9_.-]+/[1-9][0-9]*|doc:[a-z0-9][a-z0-9-]*/[1-9][0-9]*)$")
+ATAMA_NYU = {"sp": "hino-council-search", "pt": "shiga-hino-plans", "doc": "hino-town-docs"}
+lk = json.load(open(os.path.join(ROOT, "inputs.lock.json"), encoding="utf-8"))
+chk("inputs.lock.json の形（入力ごとに sha と files）", [k for k, v in lk.items() if set(v) != {"sha", "files"} or not re.fullmatch(r"[0-9a-f]{40}", v["sha"]) or not v["files"]] + [k for k in ATAMA_NYU.values() if k not in lk])
+tn = rd("teigi/tokei-namae.tsv")
+with open(os.path.join(ROOT, "teigi/tokei-namae.tsv"), encoding="utf-8") as f: h_tn = f.readline().rstrip("\n").split("\t")
+chk("統計の名前の字の表の列と行", ([("列", h_tn)] if h_tn != ["tokei", "namae", "chu"] else []) + [r for r in tn if r["tokei"] not in tid or not r["namae"]] + sorted({(r["tokei"], r["namae"]) for r in tn if sum(1 for x in tn if (x["tokei"], x["namae"]) == (r["tokei"], r["namae"])) > 1}))
+nm_set = {(r["tokei"], r["namae"]) for r in tn}
+inn = rd(f"{YD}/in.tsv")
+with open(os.path.join(ROOT, YD, "in.tsv"), encoding="utf-8") as f: h_in = f.readline().rstrip("\n").split("\t")
+chk("読み手に渡した表（in.tsv）の列と番号", ([("列", h_in)] if h_in != ["n", "tokei", "kijutsu", "namae", "inyo", "zengo"] else []) + [r["n"] for i, r in enumerate(inn, 1) if r["n"] != str(i)])
+chk("読み手に渡した表（in.tsv）の記述の ID・統計・名前の字", [(r["n"], r["kijutsu"]) for r in inn if not RE_KIJUTSU.match(r["kijutsu"]) or (r["tokei"], r["namae"]) not in nm_set or r["namae"] not in r["inyo"]])
+yomi_ari = [os.path.exists(os.path.join(ROOT, YD, f"yomi-{k}.tsv")) for k in ("a", "b")]
+hyo_ari = [os.path.exists(os.path.join(ROOT, p)) for p in ("taio/kijutsu-tokei.tsv", "kakunin/kijutsu-tokei-hazure.tsv")]
+if not any(yomi_ari) and not any(hyo_ari):
+    print(f"記述と統計の対応の表（止めない）：{YD}/yomi-a.tsv・yomi-b.tsv がまだ無いので、対応の表の検査を飛ばした（in.tsv {len(inn)} 行）")
+else:
+    TR = ["kijutsu", "tokei", "namae", "inyo", "yomi", "nyuryoku", "sha"]
+    HR = TR + ["yomi_a", "yomi_b", "riyu_a", "riyu_b", "riyu"]
+    bad = [f"{YD}/yomi-{k}.tsv が無い" for k, x in zip("ab", yomi_ari) if not x] + [f"{p} が無い" for p, x in zip(("taio/kijutsu-tokei.tsv", "kakunin/kijutsu-tokei-hazure.tsv"), hyo_ari) if not x]
+    chk("記述と統計の対応の表と、読み取りの結果のファイルがそろっている", bad)
+    if all(yomi_ari) and all(hyo_ari):
+        def midashi(p):
+            with open(os.path.join(ROOT, p), encoding="utf-8") as f: return f.readline().rstrip("\n").split("\t")
+        chk("記述と統計の対応の表の列", [] if midashi("taio/kijutsu-tokei.tsv") == TR else [midashi("taio/kijutsu-tokei.tsv")])
+        chk("外した行の表の列", [] if midashi("kakunin/kijutsu-tokei-hazure.tsv") == HR else [midashi("kakunin/kijutsu-tokei-hazure.tsv")])
+        kt, hz = rd("taio/kijutsu-tokei.tsv"), rd("kakunin/kijutsu-tokei-hazure.tsv")
+        for nm, t in (("記述と統計の対応の表", kt), ("外した行の表", hz)):
+            chk(f"{nm}の記述の ID の形（sp・pt・doc）", [r["kijutsu"] for r in t if not RE_KIJUTSU.match(r["kijutsu"])])
+            chk(f"{nm}の tokei が取り込みの手順の表にある", [(r["kijutsu"], r["tokei"]) for r in t if r["tokei"] not in tid])
+            chk(f"{nm}の namae が統計の名前の字の表にある", [(r["kijutsu"], r["tokei"], r["namae"]) for r in t if (r["tokei"], r["namae"]) not in nm_set])
+            chk(f"{nm}の inyo に namae がある", [(r["kijutsu"], r["tokei"]) for r in t if r["namae"] not in r["inyo"]])
+            chk(f"{nm}の入力と sha が inputs.lock.json と同じ", [(r["kijutsu"], r["nyuryoku"], r["sha"]) for r in t if ATAMA_NYU.get(r["kijutsu"].split(":")[0]) != r["nyuryoku"] or lk.get(r["nyuryoku"], {}).get("sha") != r["sha"]])
+        chk("記述と統計の対応の表の行は、2回の読み取りが一致", [(r["kijutsu"], r["tokei"]) for r in kt if r["yomi"] != "一致"])
+        chk("外した行の表に、外した理由がある", [(r["kijutsu"], r["tokei"]) for r in hz if not r["riyu"]])
+        key = [(r["kijutsu"], r["tokei"]) for r in kt + hz]
+        chk("同じ記述と統計の行が1つ（対応の表と外した行の表をあわせて）", sorted({k for k in key if key.count(k) > 1}))
+        ks = set(key)
+        chk("in.tsv の行の全部が、対応の表か外した行の表にある", [(r["n"], r["kijutsu"], r["tokei"]) for r in inn if (r["kijutsu"], r["tokei"]) not in ks])
+        chk("対応の表と外した行の表の行が、in.tsv にある", sorted(ks - {(r["kijutsu"], r["tokei"]) for r in inn}))
+        ya, yb = {y["n"]: y["kubun"] for y in rd(f"{YD}/yomi-a.tsv")}, {y["n"]: y["kubun"] for y in rd(f"{YD}/yomi-b.tsv")}
+        ban = {(r["kijutsu"], r["tokei"]): r["n"] for r in inn}
+        chk("対応の表の行は、yomi-a.tsv と yomi-b.tsv の両方で toriageru", [(r["kijutsu"], r["tokei"]) for r in kt if not (ya.get(ban.get((r["kijutsu"], r["tokei"]))) == yb.get(ban.get((r["kijutsu"], r["tokei"]))) == "toriageru")])
+        chk("外した行の表の yomi_a・yomi_b が、yomi-a.tsv・yomi-b.tsv と同じ", [(r["kijutsu"], r["tokei"]) for r in hz if (r["yomi_a"], r["yomi_b"]) != (ya.get(ban.get((r["kijutsu"], r["tokei"]))), yb.get(ban.get((r["kijutsu"], r["tokei"]))))])
+        print(f"記述と統計の対応の表（止めない）：対応の表 {len(kt)} 行、外した行 {len(hz)} 行")
 if len(sys.argv) > 1:
     bad = []
     for r in shutten:
