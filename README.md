@@ -143,6 +143,7 @@ flowchart LR
 | `data/keisan/` | 計算した数値（ツールが計算し、式を持つ。論点ノートは読まない） |
 | `taio/kijutsu-tokei.tsv` | 記述と統計の対応の表（どの記述で、どの統計が取り上げられているか） |
 | `taio/kijutsu-atai.tsv` | 数値ごとの対応の表（記述の中の数値と、数値の表の行を結ぶ。`tools/kijutsu_atai.py` が照合の結果の表から作る） |
+| `taio/yomi-kijutsu-atai/` | 図の中の数値と文字の無いページの数値を、生成AIがページの画像から読むときの、読み手に渡す行（`in.tsv`）と読み取りの決まり（`KIMARI.md`）。2回の読み取りの結果（`yomi-a.tsv`、`yomi-b.tsv`）は、まだ無い |
 | `kakunin/kijutsu-atai-mada.tsv` | 照合の結果の表の行のうち、数値ごとの対応の表にまだ入れられない行と、その理由 |
 | `taio/yomi-kijutsu-tokei/` | 上の表のもとになる、読み手に渡した行、読み取りの決まり、2回の読み取りの結果 |
 | `teigi/tokei-namae.tsv` | 記述から統計を見つけるための字（統計の名前の字と、項目の名前の字） |

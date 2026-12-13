@@ -243,7 +243,9 @@ KA_R = ["kijutsu", "ji", "inyo", "toki", "suji", "chiiki", "jiten", "atai", "kek
 KM_R = ["moto", "kijutsu", "atai_ji", "riyu", "chu"]
 # 9.3 の字。「相手が会議録の材料（発言の ID が無い）」は、9.5 の2つの字に代えた
 RIYU_93 = ("発言の字が2つ以上の段落にある", "発言の字が会議録に無い", "相手が入力に無いリポジトリ（hino-dashboard）", "照合する相手が無い行", "ページが1つに決まらない",
-           "資料とページの字が無い", "ページに文字が無い", "数値の字がページの本文に無い", "数値の表の行が1つに決まらない（統計の側の値が無い行を含む）")
+           "資料とページの字が無い", "ページに文字が無い", "数値の字がページの本文に無い",
+           "2回の読み取りが一致しない（どちらかが「無い」「読めない」の行を含む）", "読み取った字が計画ライブラリの値と違う",   # 9.6
+           "数値の表の行が1つに決まらない（統計の側の値が無い行を含む）")
 RE_PTDOC = re.compile(r"^(?:sp:[^/,:\s]+/[1-9][0-9]*|pt:[a-z0-9][a-z0-9-]*/[A-Za-z0-9_.-]+/[1-9][0-9]*|doc:[a-z0-9][a-z0-9-]*/[1-9][0-9]*)$")
 n_ka = n_km = None
 if not any(os.path.exists(os.path.join(ROOT, p)) for p in (KA_P, KM_P)):
@@ -266,12 +268,31 @@ else:
         chk("数値ごとの対応の表の会議録の発言の行は inyo が空でない", [(r["moto"], r["kijutsu"]) for r in ka if r["kijutsu"].startswith("sp:") and not r["inyo"]])
         chk("数値ごとの対応の表の ji と inyo が空でない行は、ji が inyo に含まれる", [(r["moto"], r["ji"]) for r in ka if r["ji"] and r["inyo"] and r["ji"] not in r["inyo"]])
         chk("数値ごとの対応の表の入力と sha が inputs.lock.json と同じ", [(r["moto"], r["kijutsu"], r["nyuryoku"], r["sha"]) for r in ka if ATAMA_NYU.get(r["kijutsu"].split(":")[0]) != r["nyuryoku"] or lk.get(r["nyuryoku"], {}).get("sha") != r["sha"]])
-        chk("まだ対応にできていない行の表の riyu が SCHEMA.md 9.3・9.5 の字のどれか", [(r["moto"], r["riyu"]) for r in km if r["riyu"] not in RIYU_93])
+        chk("まだ対応にできていない行の表の riyu が SCHEMA.md 9.3・9.5・9.6 の字のどれか", [(r["moto"], r["riyu"]) for r in km if r["riyu"] not in RIYU_93])
         gyo = {f"kakunin/{fn}:{i}" for fn in SHOGO6 for i in range(2, len(rd(f"kakunin/{fn}")) + 2)}
         moto_ = [r["moto"] for r in ka + km]
         chk("moto が照合の結果の6つの表の行を指す", sorted({m for m in moto_ if m not in gyo}))
         chk("moto が重ならない（2つの表をあわせて）", sorted({m for m in moto_ if moto_.count(m) > 1}))
         chk("2つの表の行の合計が、照合の結果の6つの表の行の合計（470）と同じ", [] if len(moto_) == len(gyo) == 470 else [f"2つの表 {len(moto_)} 行、6つの表 {len(gyo)} 行"])
+        # 図の中の数値と文字の無いページの数値の、画像の読み取り（SCHEMA.md 9.6）
+        GD = "taio/yomi-kijutsu-atai"
+        GAZO_RIYU = ("ページに文字が無い", "数値の字がページの本文に無い", "2回の読み取りが一致しない（どちらかが「無い」「読めない」の行を含む）", "読み取った字が計画ライブラリの値と違う")
+        GAZO_CHU = "生成AIが画像を2回読んで一致"
+        if os.path.exists(os.path.join(ROOT, GD, "in.tsv")):
+            with open(os.path.join(ROOT, GD, "in.tsv"), encoding="utf-8") as f: h_g = f.readline().rstrip("\n").split("\t")
+            gin = rd(f"{GD}/in.tsv")
+            chk("画像の読み手に渡した表（in.tsv）の列と番号", ([("列", h_g)] if h_g != ["n", "kijutsu", "zu", "toki"] else []) + [r["n"] for i, r in enumerate(gin, 1) if r["n"] != str(i)])
+            chk("画像の読み手に渡した表（in.tsv）の記述の ID が pt で、zu と toki が空でない", [r["n"] for r in gin if not r["kijutsu"].startswith("pt:") or not RE_PTDOC.match(r["kijutsu"]) or not r["zu"] or not r["toki"]])
+            gazo_gyo = [r for r in km if r["riyu"] in GAZO_RIYU] + [r for r in ka if GAZO_CHU in r["chu"]]
+            chk("画像の読み手に渡した表（in.tsv）の行の数が、画像を読む対象の行の数と同じ", [] if len(gin) == len(gazo_gyo) else [f"in.tsv {len(gin)} 行、対象の行 {len(gazo_gyo)}"])
+            for k in "ab":
+                py = f"{GD}/yomi-{k}.tsv"
+                if not os.path.exists(os.path.join(ROOT, py)): continue
+                with open(os.path.join(ROOT, py), encoding="utf-8") as f: h_y = f.readline().rstrip("\n").split("\t")
+                ys = rd(py); ny = [y["n"] for y in ys]
+                chk(f"画像の読み取りの結果（yomi-{k}.tsv）の列と n", ([("列", h_y)] if h_y != ["n", "ji", "chu"] else []) + sorted({n for n in ny if ny.count(n) > 1 or n not in {r["n"] for r in gin}}))
+            chk("画像を2回読んで入れた行は inyo が空", [r["moto"] for r in ka if GAZO_CHU in r["chu"] and r["inyo"]])
+            print(f"画像の読み取り（止めない）：in.tsv {len(gin)} 行、yomi-a.tsv {'ある' if os.path.exists(os.path.join(ROOT, GD, 'yomi-a.tsv')) else 'まだ無い'}、yomi-b.tsv {'ある' if os.path.exists(os.path.join(ROOT, GD, 'yomi-b.tsv')) else 'まだ無い'}、画像を2回読んで対応の表に入れた行 {sum(1 for r in ka if GAZO_CHU in r['chu'])}")
         print(f"数値ごとの対応の表（止めない）：対応の表 {n_ka} 行、まだ対応にできていない行 {n_km} 行（" + "、".join(f"{x} {sum(1 for r in km if r['riyu'] == x)}" for x in RIYU_93 if any(r["riyu"] == x for r in km)) + "）")
 if len(sys.argv) > 1:
     bad = []
