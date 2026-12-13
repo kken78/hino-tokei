@@ -122,20 +122,22 @@
 
 ## 8. 表・列の名前との対応
 
-表と列の名前は、前の言葉のローマ字のままである。
+表、列、ツールの名前は、2026-12-13 に今の言葉に合わせて付け替えた。前の名前は、前の版の記録や Issue を読むときのために残す。
 
-| 今の言葉 | 前の言葉 | 表・列 |
-| --- | --- | --- |
-| 話題 | 項目（全数の調査の項目） | 列 komoku。全数の調査の komoku2.tsv の「項目のID」 |
-| 指標（全数の調査を分けたもの） | 枝 | `teigi/eda.tsv`。列 eda |
-| 指標（このリポジトリが取り込んだもの） | 項目 | `teigi/komoku.tsv`。列 id、値の表の suji |
-| 値（文の中の数） | 行、発言・資料の行 | `data/kata/hatsugen.tsv` |
-| 値（表のデータ、町のほかのリポジトリ） | 値の場所、指す表 | `teigi/sashi.tsv`、`data/kata/basho.tsv` |
-| 値（表のデータ、このリポジトリ） | 値の行 | `data/atai/<統計>.tsv` |
-| 定義の次元 | 型、軸 | `teigi/kata.tsv`。列 toki、shurui、han、kako、gaisu、daicho、kaikei、chiiki |
-| 値と指標の関係 | そろう／読めない軸がある／型が食い違う／決められない／別の数 | `data/kata/gyo-eda.tsv` の列 soroi |
-| 値の作り方 | 種類 | `data/atai/<統計>.tsv` の列 shurui |
-| 取得先を比べた表 | 出どころの比べ | `teigi/dedokoro.tsv` |
-| 引用元 | 出どころの字 | `data/kata/hatsugen.tsv` の列 dedokoro |
+| 今の言葉 | 表・列 | 前の言葉 | 前の表・列 |
+| --- | --- | --- | --- |
+| 話題 | 列 wadai。全数の調査の komoku2.tsv の「項目のID」 | 項目（全数の調査の項目） | 列 komoku |
+| 指標（全数の調査の話題を分けたもの） | `teigi/wadai-shihyo.tsv`。列 shihyo | 枝 | `teigi/eda.tsv`。列 eda |
+| 指標（このリポジトリが取り込んだもの） | `teigi/shihyo.tsv`。列 id、値の表の列 shihyo | 項目 | `teigi/komoku.tsv`。値の表の列 suji |
+| 値（文の中の数） | `data/jigen/bun.tsv` | 行、発言・資料の行 | `data/kata/hatsugen.tsv` |
+| 値（表のデータ、町のほかのリポジトリ） | `teigi/hyo-machi.tsv`、`data/jigen/hyo-machi.tsv` | 値の場所、指す表 | `teigi/sashi.tsv`、`data/kata/basho.tsv` |
+| 値（表のデータ、このリポジトリ） | `data/atai/<統計>.tsv`、`data/jigen/hyo-tokei.tsv` | 値の行 | `data/atai/<統計>.tsv`、`data/kata/komoku.tsv` |
+| 定義の次元 | `teigi/jigen.tsv`。列 toki、shurui、han、kako、gaisu、moto、kaikei、chiiki | 型、軸 | `teigi/kata.tsv`。moto の前の名前は daicho |
+| 値と指標の関係 | `data/jigen/atai-shihyo.tsv` の列 kankei。定義が全部読める／読めない次元がある／定義が食い違う／指標が決められない／別の話題の数 | そろう／読めない軸がある／型が食い違う／決められない／別の数 | `data/kata/gyo-eda.tsv` の列 soroi |
+| 持ち方 | `data/jigen/atai-shihyo.tsv` の列 mochikata | 出どころの種類 | 列 src |
+| 値の作り方 | `data/atai/<統計>.tsv` の列 tsukurikata | 種類 | 列 shurui |
+| 取得先を比べた表 | `teigi/shutokusaki.tsv` | 出どころの比べ | `teigi/dedokoro.tsv` |
+| 引用元 | `data/jigen/bun.tsv` の列 inyomoto | 出どころの字 | 列 dedokoro |
+| 話題と取り込んだ指標の対応 | `teigi/wadai-taio.tsv`。列 wadai、shihyo | 項目の対応 | `teigi/komoku-taio.tsv`。列 zenchosa、tokei |
 
-このリポジトリが取り込んだ指標（65）と、全数の調査を分けた指標（2,121）は、まだ1つの表になっていない。対応は `teigi/komoku-taio.tsv` に、話題の単位で書いてある。
+このリポジトリが取り込んだ指標（65）と、全数の調査の話題を分けた指標（2,121）は、まだ1つの表になっていない。対応は `teigi/wadai-taio.tsv` に、話題の単位で書いてある。

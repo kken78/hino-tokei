@@ -1,0 +1,597 @@
+id	wadai	shihyo	yomite_kankei	riyu
+c05230	kosodate-shien@soto	kosodate-shien@soto#99	別の数	病児保育施設となっている保育所の数（県）
+c06101	kosodate-shien@soto	kosodate-shien@soto#00	決められない	何の数か字から読めない（26か所だけ）
+c06590	kosodate-shien@soto	kosodate-shien@soto#01	読めない軸がある	
+c07283	kosodate-shienkin	kosodate-shienkin#02	読めない軸がある	
+c11468	kosodate-shienkin	kosodate-shienkin#01	読めない軸がある	1人当たりと1世帯当たりの区別、月額か年額かが字から読めない
+c11469	kosodate-shienkin	kosodate-shienkin#03	そろう	
+c13534	kosodate-shienkin	kosodate-shienkin#01	読めない軸がある	
+c00908	koteishisan-zei	koteishisan-zei#06	読めない軸がある	
+c03591	koteishisan-zei	koteishisan-zei#04	読めない軸がある	
+c07722	koteishisan-zei	koteishisan-zei#99	別の数	固定資産税の課税対象家屋の評価漏れの件数
+c07723	koteishisan-zei	koteishisan-zei#00	決められない	何の件数か字から読めない
+c07724	koteishisan-zei	koteishisan-zei#00	決められない	何の件数か字から読めない
+c09410	koteishisan-zei	koteishisan-zei#00	決められない	何の割合か字から読めない
+c09411	koteishisan-zei	koteishisan-zei#00	決められない	何の額か字から読めない
+c09428	koteishisan-zei	koteishisan-zei#99	別の数	固定資産税等の徴収の猶予の件数と額
+c10325	koteishisan-zei	koteishisan-zei#00	決められない	何の額か字から読めない
+c11365	koteishisan-zei	koteishisan-zei#00	決められない	何の額か字から読めない
+c11366	koteishisan-zei	koteishisan-zei#00	決められない	何の額か字から読めない
+c11367	koteishisan-zei	koteishisan-zei#00	決められない	何の額か字から読めない
+c11539	koteishisan-zei	koteishisan-zei#05	読めない軸がある	
+c11644	koteishisan-zei	koteishisan-zei#07；koteishisan-zei#08	読めない軸がある	
+c11648	koteishisan-zei	koteishisan-zei#99	別の数	自動車の税のグリーン化特例の適用件数と減収
+c11876	koteishisan-zei	koteishisan-zei#07；koteishisan-zei#08	読めない軸がある	
+c13575	koteishisan-zei	koteishisan-zei#00	決められない	何の割合か字から読めない
+c13605	koteishisan-zei	koteishisan-zei#00	決められない	何の割合か字から読めない
+c13633	koteishisan-zei	koteishisan-zei#03	読めない軸がある	
+b3-173	koteishisan-zei	koteishisan-zei#01；koteishisan-zei#02	読めない軸がある	
+c01270	kotsu-jiko	kotsu-jiko#04	読めない軸がある	
+c01851	kotsu-jiko	kotsu-jiko#00	決められない	何の件数か字から読めない
+c01852	kotsu-jiko	kotsu-jiko#99	別の数	事故10件のうち歩道がないところでの件数
+c02145	kotsu-jiko	kotsu-jiko#99	別の数	65歳以上の高齢運転者による交通事故の件数
+c03941	kotsu-jiko	kotsu-jiko#00	決められない	何の件数か字から読めない
+c04530	kotsu-jiko	kotsu-jiko#00	決められない	何の回数か字から読めない
+c05089	kotsu-jiko	kotsu-jiko#00	決められない	全国・県平均に対する倍率だが、何の数の倍率か字から読めない
+c05197	kotsu-jiko	kotsu-jiko#00	決められない	何の件数か字から読めない
+c05198	kotsu-jiko	kotsu-jiko#00	決められない	何の件数か字から読めない
+c06225	kotsu-jiko	kotsu-jiko#00	決められない	何の倍率か字から読めない
+c06434	kotsu-jiko	kotsu-jiko#99	別の数	国道307号の当該路線の自転車の絡む事故の事故率の倍率
+c07266	kotsu-jiko	kotsu-jiko#00	決められない	全国・県平均に対する倍率だが、何の数の倍率か字から読めない
+c12097	kotsu-jiko	kotsu-jiko#00	決められない	基準値と目標の件数だが、何の件数か字から読めない
+c12698	kotsu-jiko	kotsu-jiko#00	決められない	基準値と目標の件数だが、何の件数か字から読めない
+b1-170	kotsu-jiko	kotsu-jiko#01	読めない軸がある	
+b1-171	kotsu-jiko	kotsu-jiko#01；kotsu-jiko#02；kotsu-jiko#03	読めない軸がある	
+b1-172	kotsu-jiko	kotsu-jiko#01；kotsu-jiko#03	読めない軸がある	
+b1-173	kotsu-jiko	kotsu-jiko#02；kotsu-jiko#03	読めない軸がある	
+c01121	kotsu-jiko@soto	kotsu-jiko@soto#99	別の数	65歳以上ドライバーが第1当事者の事故の件数と死者数（県）
+c12672	kotsu-kaisu	kotsu-kaisu#00	決められない	基準値と目標の回/人だが、何の利用回数か字に無い
+b2-178	kotsu-kaisu	kotsu-kaisu#01；kotsu-kaisu#02；kotsu-kaisu#03	読めない軸がある	
+b2-179	kotsu-kaisu	kotsu-kaisu#01；kotsu-kaisu#02；kotsu-kaisu#03	読めない軸がある	
+b2-180	kotsu-kaisu	kotsu-kaisu#02；kotsu-kaisu#03	読めない軸がある	
+b2-181	kotsu-kaisu	kotsu-kaisu#04；kotsu-kaisu#05	読めない軸がある	
+c00130	kotsu-ryo	kotsu-ryo#01	そろう	
+c00131	kotsu-ryo	kotsu-ryo#00	決められない	何の割合か字から読めない
+c03377	kotsu-ryo	kotsu-ryo#02	そろう	
+c00726	kouki-iryo	kouki-iryo#08	読めない軸がある	
+c00727	kouki-iryo	kouki-iryo#08	読めない軸がある	
+c00729	kouki-iryo	kouki-iryo#99	別の数	保険料の軽減の見直しで影響を受ける人数
+c00730	kouki-iryo	kouki-iryo#99	別の数	軽減の見直しによる1人当たり年間の平均の保険料の増
+c08266	kouki-iryo	kouki-iryo#04；kouki-iryo#05	読めない軸がある	
+c08267	kouki-iryo	kouki-iryo#00	決められない	何の額か字から読めない
+c08823	kouki-iryo	kouki-iryo#99	別の数	9割軽減から7割軽減になることによる均等割の保険料の負担増
+c08824	kouki-iryo	kouki-iryo#99	別の数	保険料の軽減の割合（7割軽減）
+c09175	kouki-iryo	kouki-iryo#07	読めない軸がある	
+c09176	kouki-iryo	kouki-iryo#06；kouki-iryo#07	そろう	
+c09178	kouki-iryo	kouki-iryo#99	別の数	均等割の特例軽減の見直しの影響による保険料の増の率
+c09179	kouki-iryo	kouki-iryo#00	決められない	何の額か字から読めない
+c13556	kouki-iryo	kouki-iryo#01	そろう	
+c13557	kouki-iryo	kouki-iryo#99	別の数	後期高齢者医療特別会計の保険料の前年度からの増（決算）
+c13585	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+c13611	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+c13638	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+c13662	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+b3-174	kouki-iryo	kouki-iryo#03	読めない軸がある	給付件数・給付額・1人当り費用額の列もある
+b3-175	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+b3-176	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+b3-177	kouki-iryo	kouki-iryo#01；kouki-iryo#02	そろう	
+c12083	kouki-koreisha	kouki-koreisha#00	決められない	割合で、何の割合か字から読めない
+c12186	kouki-koreisha	kouki-koreisha#00	決められない	何の人数か字から読めない
+b1-174	kouki-koreisha	kouki-koreisha#03	読めない軸がある	
+b1-175	kouki-koreisha	kouki-koreisha#01；kouki-koreisha#02	そろう	
+c00700	kouki-koreisha@soto	kouki-koreisha@soto#01	読めない軸がある	
+c02977	koukyo-shisetsu	koukyo-shisetsu#00	決められない	何の割合か字から読めない
+c07184	koukyo-shisetsu	koukyo-shisetsu#99	別の数	整備から30年以上経過している公共建築物の割合
+c10236	koukyo-shisetsu	koukyo-shisetsu#99	別の数	「太陽の子」増築工事の延べ床面積
+c10511	koukyo-shisetsu	koukyo-shisetsu#99	別の数	大谷公園プールの本体部分と敷地の面積
+c12443	koukyo-shisetsu	koukyo-shisetsu#00	決められない	何の費用か字から読めない
+c12444	koukyo-shisetsu	koukyo-shisetsu#00	決められない	何の費用か字から読めない
+c12447	koukyo-shisetsu	koukyo-shisetsu#00	決められない	1人当たりの面積だが、何の面積か字から読めない
+c12448	koukyo-shisetsu	koukyo-shisetsu#00	決められない	何の費用か字から読めない
+c13187	koukyo-shisetsu	koukyo-shisetsu#00	決められない	基準値と目標の面積だが、何の面積か字から読めない
+b2-182	koukyo-shisetsu	koukyo-shisetsu#01；koukyo-shisetsu#02；koukyo-shisetsu#03；koukyo-shisetsu#04；koukyo-shisetsu#05	読めない軸がある	
+b2-183	koukyo-shisetsu	koukyo-shisetsu#01；koukyo-shisetsu#02	読めない軸がある	
+c02489	kouza	kouza#99	別の数	医療・介護・福祉の専門職の研修会（わたむきねっと）の頻度と参加者
+c03879	kouza	kouza#00	決められない	何の件数か字から読めない
+c03881	kouza	kouza#00	決められない	何の件数か字から読めない
+c04840	kouza	kouza#00	決められない	何の人数か字から読めない
+c04940	kouza	kouza#01	そろう	
+c05276	kouza	kouza#00	決められない	何の人数か字から読めない
+c05456	kouza	kouza#00	決められない	何の人数か字から読めない
+c05966	kouza	kouza#99	別の数	キャラバンメイトの受講者と連絡会で活動する人の数
+c06001	kouza	kouza#99	別の数	保育者のワークショップの参加者（延べ）
+c06065	kouza	kouza#99	別の数	おたっしゃ教室サポーター養成講座の受講者の累計と連絡会の人数
+c06416	kouza	kouza#00	決められない	何の人数・回数か字から読めない
+c07084	kouza	kouza#00	決められない	何の人数か字から読めない
+c07106	kouza	kouza#00	決められない	何の人数・回数か字から読めない
+c07278	kouza	kouza#02	読めない軸がある	
+c11433	kouza	kouza#00	決められない	何の人数か字から読めない
+c12087	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c12090	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12162	kouza	kouza#00	決められない	基準値と目標の数だが、何の数か字から読めない
+c12214	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12641	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12647	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c12648	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c12682	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12844	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12849	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12859	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12862	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c12864	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13103	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c13108	kouza	kouza#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+c13112	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c13113	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13142	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13155	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13160	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c13179	kouza	kouza#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13181	kouza	kouza#00	決められない	基準値と目標の回数だが、何の回数か字から読めない
+c13182	kouza	kouza#00	決められない	何の件数か字から読めない
+c13334	kouza	kouza#03；kouza#04	読めない軸がある	
+c13356	kouza	kouza#00	決められない	何の回数か字から読めない
+c13358	kouza	kouza#00	決められない	何の人数か字から読めない
+c13361	kouza	kouza#06；kouza#07	読めない軸がある	
+c13363	kouza	kouza#00	決められない	何の人数か字から読めない
+c13366	kouza	kouza#00	決められない	何の地区・自治会の数か字から読めない
+c13367	kouza	kouza#03	読めない軸がある	
+c13381	kouza	kouza#00	決められない	何の人数か字から読めない
+c13384	kouza	kouza#00	決められない	何の回数か字から読めない
+c13387	kouza	kouza#08；kouza#09	読めない軸がある	
+c13390	kouza	kouza#99	別の数	地域向けふるさと学習の実施の目標値に対する倍率
+c13391	kouza	kouza#05	読めない軸がある	「ぽけっと」などのセミナーと注にあり、「ぽけっと」の分か字から決まらない
+c13401	kouza	kouza#00	決められない	何の回数か字から読めない
+c13408	kouza	kouza#00	決められない	何の回数か字から読めない
+c13413	kouza	kouza#00	決められない	何の教室か字から読めない
+c13424	kouza	kouza#00	決められない	何の回数か字から読めない
+c13434	kouza	kouza#00	決められない	何の教室か字から読めない
+c13450	kouza	kouza#00	決められない	何の人数・回数か字から読めない
+c13452	kouza	kouza#00	決められない	何の地区・自治会の数か字から読めない
+c13455	kouza	kouza#00	決められない	何の回数か字から読めない
+c13502	kouza	kouza#99	別の数	文化財保存活用地域計画のワークショップの開催か所の数
+b3-178	kouza	kouza#10；kouza#11；kouza#12	そろう	
+b3-179	kouza	kouza#13；kouza#14；kouza#15	そろう	
+b3-180	kouza	kouza#16；kouza#17	読めない軸がある	
+b3-181	kouza	kouza#14；kouza#15	読めない軸がある	
+b3-182	kouza	kouza#18；kouza#19	読めない軸がある	
+c08988	koyosha-jiko	koyosha-jiko#00	決められない	何の件数か字から読めない
+c08989	koyosha-jiko	koyosha-jiko#00	決められない	何の件数か字から読めない
+c09904	koyosha-jiko	koyosha-jiko#01	読めない軸がある	
+c10902	koyosha-jiko	koyosha-jiko#00	決められない	何の件数か字から読めない
+c11742	koyosha-jiko	koyosha-jiko#00	決められない	何の件数か字から読めない
+c03297	kucho-josei	kucho-josei#01；kucho-josei#02	読めない軸がある	
+c03303	kucho-josei	kucho-josei#01；kucho-josei#02	読めない軸がある	一般行政職で参事以上の女性の数（三人）も同じ行にある
+c06649	kucho-josei	kucho-josei#00	決められない	何の人数か字から読めない
+c07531	kurikomi	kurikomi#00	決められない	何の額か字から読めない
+c09077	kurikomi	kurikomi#01	読めない軸がある	
+c09081	kurikomi	kurikomi#00	決められない	何の額か字から読めない
+c09082	kurikomi	kurikomi#01	読めない軸がある	
+c11078	kurikomi	kurikomi#00	決められない	何の額か字から読めない
+c11967	kurikomi	kurikomi#00	決められない	何の額か字から読めない
+b1-176	kurikomi	kurikomi#02；kurikomi#03；kurikomi#04；kurikomi#05	そろう	
+b1-177	kurikomi	kurikomi#06；kurikomi#07；kurikomi#08；kurikomi#09	そろう	
+b1-178	kurikomi	kurikomi#10	読めない軸がある	
+c07013	kurikoshi	kurikoshi#00	決められない	何の額か字から読めない
+c07811	kurikoshi	kurikoshi#02；kurikoshi#03	読めない軸がある	
+c07812	kurikoshi	kurikoshi#01	そろう	
+c09685	kurikoshi	kurikoshi#99	別の数	繰越明許する事業で購入する校務用パソコンの台数
+c09959	kurikoshi	kurikoshi#99	別の数	繰越明許費の件数
+b2-184	kurikoshi	kurikoshi#01	そろう	
+b2-185	kurikoshi	kurikoshi#01	そろう	
+c10685	kurikoshikin	kurikoshikin#00	決められない	何の額か字から読めない
+c11275	kurikoshikin	kurikoshikin#01	読めない軸がある	
+c11279	kurikoshikin	kurikoshikin#01	読めない軸がある	
+c11281	kurikoshikin	kurikoshikin#01	読めない軸がある	
+b3-183	kurikoshikin	kurikoshikin#03；kurikoshikin#04	読めない軸がある	
+b3-184	kurikoshikin	kurikoshikin#01；kurikoshikin#02	読めない軸がある	
+b3-185	kurikoshikin	kurikoshikin#01；kurikoshikin#02	読めない軸がある	会計の字はファイルに無い（DOCS_SCHEMA.md では普通会計の状況の表）
+c01888	kyoin	kyoin#00	決められない	何の人数か字から読めない
+c05635	kyoin	kyoin#00	決められない	何の人数か字から読めない
+c05636	kyoin	kyoin#00	決められない	何の学校の数か字から読めない
+c08253	kyoin	kyoin#00	決められない	何の人数か字から読めない
+c09638	kyoin	kyoin#00	決められない	何の人数か字から読めない
+c01647	kyoin-kinmu	kyoin-kinmu#01	そろう	
+c01817	kyoin-kinmu	kyoin-kinmu#01	読めない軸がある	
+c01819	kyoin-kinmu	kyoin-kinmu#99	別の数	時間外勤務が45時間を超える教職員の割合の目標
+c03160	kyoin-kinmu	kyoin-kinmu#99	別の数	教員の年次有給休暇の平均取得日数（小学校）
+c03161	kyoin-kinmu	kyoin-kinmu#02	そろう	
+c08201	kyoin-kinmu	kyoin-kinmu#01	そろう	
+c08202	kyoin-kinmu@soto	kyoin-kinmu@soto#00	決められない	何の割合か字から読めない
+c01640	kyoin@soto	kyoin@soto#99	別の数	時間外勤務が月45時間を超える教職員の割合（全国）
+c04098	kyoin@soto	kyoin@soto#99	別の数	高学年の教科担任を専科教員を使わずに・加配で実施している学校の割合（県）
+c01345	kyoryo	kyoryo#14	読めない軸がある	
+c07494	kyoryo	kyoryo#15	読めない軸がある	
+c11371	kyoryo	kyoryo#99	別の数	架け替える橋の道路の幅員と県・町の費用負担の割合
+c12449	kyoryo	kyoryo#00	決められない	何の割合か字から読めない
+c12499	kyoryo	kyoryo#00	決められない	基準値と目標の累計の箇所の数だが、何の数か字から読めない
+c12522	kyoryo	kyoryo#00	決められない	橋の数と割合だが、何の橋の数か字から読めない
+c12524	kyoryo	kyoryo#00	決められない	目標の橋の数だが、何の橋の数か字から読めない
+c12525	kyoryo	kyoryo#00	決められない	何の費用か字から読めない
+c12526	kyoryo	kyoryo#00	決められない	何の費用か字から読めない
+c12528	kyoryo	kyoryo#00	決められない	何の割合か字から読めない
+c12530	kyoryo	kyoryo#00	決められない	目標の橋の数だが、何の橋の数か字から読めない
+c12564	kyoryo	kyoryo#00	決められない	何の割合か字から読めない
+c12565	kyoryo	kyoryo#00	決められない	何の割合か字から読めない
+c12570	kyoryo	kyoryo#00	決められない	橋の数と割合だが、何の橋の数か字から読めない
+c12571	kyoryo	kyoryo#00	決められない	橋の数と割合だが、何の橋の数か字から読めない
+c12572	kyoryo	kyoryo#00	決められない	橋の数と割合だが、何の橋の数か字から読めない
+c12576	kyoryo	kyoryo#00	決められない	橋の数と割合だが、何の橋の数か字から読めない
+c12577	kyoryo	kyoryo#00	決められない	何の費用か字から読めない
+c12578	kyoryo	kyoryo#00	決められない	何の割合か字から読めない
+c12908	kyoryo	kyoryo#00	決められない	基準値と目標の橋の数だが、何の橋の数か字から読めない
+b1-179	kyoryo	kyoryo#01；kyoryo#02	読めない軸がある	橋ごとの健全性診断区分も同じ表にある
+b1-182	kyoryo	kyoryo#01；kyoryo#02	読めない軸がある	橋ごとの健全性診断区分も同じ表にある
+b1-183	kyoryo	kyoryo#01；kyoryo#02	読めない軸がある	橋ごとの健全性診断区分も同じ表にある
+b1-184	kyoryo	kyoryo#13	読めない軸がある	
+b1-185	kyoryo	kyoryo#13	読めない軸がある	
+b1-186	kyoryo	kyoryo#01	読めない軸がある	
+b1-187	kyoryo	kyoryo#03	読めない軸がある	橋ごとの判定も同じ表にある
+b1-188	kyoryo	kyoryo#04；kyoryo#06	読めない軸がある	管理延長も同じ表にある
+b1-189	kyoryo	kyoryo#04；kyoryo#05	そろう	
+b1-190	kyoryo	kyoryo#04；kyoryo#05	そろう	
+b1-191	kyoryo	kyoryo#04；kyoryo#05	そろう	
+b1-192	kyoryo	kyoryo#04；kyoryo#05	そろう	
+b1-193	kyoryo	kyoryo#10；kyoryo#11；kyoryo#12	そろう	
+b1-194	kyoryo	kyoryo#10；kyoryo#11；kyoryo#12	そろう	
+b1-195	kyoryo	kyoryo#12	そろう	
+b1-196	kyoryo	kyoryo#04	読めない軸がある	橋長による橋梁面積の分布も同じ表にある
+b1-197	kyoryo	kyoryo#09	そろう	
+b1-198	kyoryo	kyoryo#09	そろう	
+b1-199	kyoryo	kyoryo#09	そろう	
+b1-200	kyoryo	kyoryo#09	そろう	
+b1-201	kyoryo	kyoryo#09	そろう	
+b1-202	kyoryo	kyoryo#09	そろう	
+b1-203	kyoryo	kyoryo#07	読めない軸がある	判定区分Ⅲの橋梁一覧も同じ表にある
+b1-206	kyoryo	kyoryo#08	読めない軸がある	
+b1-208	kyoryo	kyoryo#08	読めない軸がある	対策の優先順位のグループも同じ表にある
+b1-209	kyoryo	kyoryo#01；kyoryo#04；kyoryo#07	そろう	数と費用で型が違う
+c00435	kyoryokutai	kyoryokutai#01	読めない軸がある	
+c06334	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c07538	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c09837	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c10851	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c13347	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c13355	kyoryokutai	kyoryokutai#00	決められない	何の人数か字から読めない
+c00434	kyoryokutai@soto	kyoryokutai@soto#99	別の数	任期終了後に創業して定住する隊員の割合（全国）
+c03476	kyoryokutai@soto	kyoryokutai@soto#00	決められない	何の数か字から読めない
+c00586	kyotei	kyotei#00	決められない	何の箇所の数か字から読めない
+c02156	kyotei	kyotei#00	決められない	何の社の数か字から読めない
+b2-186	kyotei	kyotei#01	読めない軸がある	
+c02717	kyufukin	kyufukin#01；kyufukin#02	そろう	
+c06662	kyufukin	kyufukin#03	そろう	
+c07550	kyufukin	kyufukin#00	決められない	何の人数か字から読めない
+c10129	kyufukin	kyufukin#04；kyufukin#05；kyufukin#06	読めない軸がある	
+c10429	kyufukin	kyufukin#07	読めない軸がある	
+c10564	kyufukin	kyufukin#00	決められない	何の世帯数か字から読めない
+c10581	kyufukin	kyufukin#10；kyufukin#11	読めない軸がある	
+c10955	kyufukin	kyufukin#08；kyufukin#09	読めない軸がある	町全体の世帯数（8,840世帯）も同じ行にある
+c11137	kyufukin	kyufukin#00	決められない	何の人数か字から読めない
+c11139	kyufukin	kyufukin#00	決められない	何の人数か字から読めない
+c00701	kyujin	kyujin#00	決められない	何の割合か字から読めない
+c13254	kyuka	kyuka#00	決められない	基準値と目標の日数だが、何の日数か字に無い
+c13255	kyuka	kyuka#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+b3-186	kyuka	kyuka#01；kyuka#02；kyuka#03	そろう	取得日数5日未満の職員の割合の行も同じ表にある
+c05288	kyuka-ikukyu	kyuka-ikukyu#00	決められない	何の人数・期間か字から読めない
+c07515	kyuka-ikukyu	kyuka-ikukyu#00	決められない	何の人数か字から読めない
+c08059	kyuka-ikukyu	kyuka-ikukyu#00	決められない	何の人数か字から読めない
+c10150	kyuka-ikukyu	kyuka-ikukyu#01	読めない軸がある	
+c10151	kyuka-ikukyu	kyuka-ikukyu#00	決められない	何の人数か字から読めない
+c10194	kyuka-ikukyu	kyuka-ikukyu#00	決められない	何の人数か字から読めない
+c13256	kyuka-ikukyu	kyuka-ikukyu#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+c13257	kyuka-ikukyu	kyuka-ikukyu#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+c13258	kyuka-ikukyu	kyuka-ikukyu#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+b1-210	kyuka-ikukyu	kyuka-ikukyu#10	読めない軸がある	
+b1-211	kyuka-ikukyu	kyuka-ikukyu#02；kyuka-ikukyu#03；kyuka-ikukyu#04；kyuka-ikukyu#05；kyuka-ikukyu#06；kyuka-ikukyu#07	そろう	
+b1-212	kyuka-ikukyu	kyuka-ikukyu#01；kyuka-ikukyu#08	読めない軸がある	n=6 が育児参加のための休暇か妻の出産補助休暇かの字は無い
+b1-213	kyuka-ikukyu	kyuka-ikukyu#02；kyuka-ikukyu#03；kyuka-ikukyu#04；kyuka-ikukyu#05；kyuka-ikukyu#06；kyuka-ikukyu#07	そろう	中部清掃組合の職員の分（n=2）も同じ表にある
+b1-214	kyuka-ikukyu	kyuka-ikukyu#01；kyuka-ikukyu#05；kyuka-ikukyu#08；kyuka-ikukyu#09	そろう	中部清掃組合の職員の分も同じファイルにある
+c13260	kyuka-ikukyu@soto	kyuka-ikukyu@soto#00	決められない	対象者数と目標の割合だが、何の割合か、どの地域の値か字から読めない
+c13261	kyuka-ikukyu@soto	kyuka-ikukyu@soto#00	決められない	対象者数と目標の割合だが、何の割合か、どの地域の値か字から読めない
+c13262	kyuka-ikukyu@soto	kyuka-ikukyu@soto#00	決められない	対象者数と目標の割合だが、何の割合か、どの地域の値か字から読めない
+c00855	kyushoku	kyushoku#00	決められない	月額の額だが、何の額か字から読めない
+c04653	kyushoku	kyushoku#01	読めない軸がある	
+c05242	kyushoku	kyushoku#02	読めない軸がある	型に疑い：議員が計算した額で、shurui は試算・計算の値、daicho は議員の調べ・試算と読める
+c08288	kyushoku	kyushoku#00	決められない	月額の額だが、何の額か字から読めない
+c08325	kyushoku	kyushoku#01	読めない軸がある	
+c00138	kyushoku-keihi	kyushoku-keihi#01	そろう	
+c00139	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c00140	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c00850	kyushoku-keihi	kyushoku-keihi#06	読めない軸がある	無償化した自治体の数（約60）も同じ行にある
+c00857	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c04138	kyushoku-keihi	kyushoku-keihi#99	別の数	学校給食のガス代の増
+c04436	kyushoku-keihi	kyushoku-keihi#07	読めない軸がある	
+c04448	kyushoku-keihi	kyushoku-keihi#07；kyushoku-keihi#08	読めない軸がある	
+c04602	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c04603	kyushoku-keihi	kyushoku-keihi#99	別の数	議員が提案する給食費の1人1食当たりの食材費
+c04605	kyushoku-keihi	kyushoku-keihi#06	読めない軸がある	
+c04656	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c04657	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c05245	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c06133	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c06139	kyushoku-keihi	kyushoku-keihi#01；kyushoku-keihi#02	読めない軸がある	
+c06569	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c06781	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c06968	kyushoku-keihi	kyushoku-keihi#00	決められない	何の数か字から読めない
+c06969	kyushoku-keihi	kyushoku-keihi#99	別の数	小学校の賄い材料費の1人当たりの額
+c07363	kyushoku-keihi	kyushoku-keihi#00	決められない	何の額か字から読めない
+c11184	kyushoku-keihi	kyushoku-keihi#99	別の数	給食の1食の献立の単価
+b2-187	kyushoku-keihi	kyushoku-keihi#04	そろう	
+b2-188	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-189	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-190	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-191	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-192	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-193	kyushoku-keihi	kyushoku-keihi#03	そろう	
+b2-194	kyushoku-keihi	kyushoku-keihi#05	そろう	
+c00132	kyushoku@soto	kyushoku@soto#99	別の数	無償化を実施している自治体の数（範囲の字なし、全国）
+c04441	kyushoku@soto	kyushoku@soto#99	別の数	給食費の無償化を実施している自治体の割合（全国）
+c04654	kyushoku@soto	kyushoku@soto#01	読めない軸がある	c04654 は「小中学校とも無償化」の字
+c06131	kyushoku@soto	kyushoku@soto#01	読めない軸がある	c04654 は「小中学校とも無償化」の字
+c06134	kyushoku@soto	kyushoku@soto#00	決められない	何の倍率か字から読めない
+c06769	kyushoku@soto	kyushoku@soto#02	読めない軸がある	
+c06777	kyushoku@soto	kyushoku@soto#02；kyushoku@soto#03	読めない軸がある	
+c06967	kyushoku@soto	kyushoku@soto#00	決められない	何の額か字から読めない
+c06579	kyuyo	kyuyo#01；kyuyo#02	そろう	
+c07440	kyuyo	kyuyo#00	決められない	何の割合か字から読めない
+c07445	kyuyo	kyuyo#00	決められない	何の割合か字から読めない
+c08141	kyuyo	kyuyo#01；kyuyo#03；kyuyo#04	読めない軸がある	
+c08142	kyuyo	kyuyo#05	読めない軸がある	
+c08143	kyuyo	kyuyo#06	読めない軸がある	
+c08145	kyuyo	kyuyo#08	読めない軸がある	
+c08146	kyuyo	kyuyo#09	読めない軸がある	
+c08277	kyuyo	kyuyo#11	読めない軸がある	
+c08609	kyuyo	kyuyo#16	読めない軸がある	
+c08610	kyuyo	kyuyo#05	読めない軸がある	
+c08611	kyuyo	kyuyo#07	読めない軸がある	
+c08612	kyuyo	kyuyo#07	読めない軸がある	
+c08622	kyuyo	kyuyo#12	そろう	
+c09491	kyuyo	kyuyo#14	読めない軸がある	
+c10109	kyuyo	kyuyo#99	別の数	私立保育園などの保育士・幼稚園教諭の処遇改善の率と月額
+c10180	kyuyo	kyuyo#00	決められない	何の割合か字から読めない
+c10531	kyuyo	kyuyo#04	読めない軸がある	
+c10532	kyuyo	kyuyo#04	読めない軸がある	
+c10540	kyuyo	kyuyo#15	読めない軸がある	
+c10548	kyuyo	kyuyo#15	読めない軸がある	
+c11466	kyuyo	kyuyo#00	決められない	何の倍率か字から読めない
+c11467	kyuyo	kyuyo#00	決められない	何の額か字から読めない
+c11853	kyuyo	kyuyo#10	読めない軸がある	
+c11855	kyuyo	kyuyo#13	読めない軸がある	
+b3-187	kyuyo	kyuyo#16；kyuyo#17	読めない軸がある	全国市平均・全国町村平均の行もある
+b3-188	kyuyo	kyuyo#99	別の数	職員の給与の男女の差異（男性の給与に対する女性の給与の割合）
+c07435	kyuyo@soto	kyuyo@soto#99	別の数	人事院勧告の民間のボーナスの支給月数
+c04730	lgbt	lgbt#00	決められない	何の割合か字から読めない
+c12678	machizukuri-keikaku	machizukuri-keikaku#00	決められない	基準値と目標の自治会の数だが、何の自治会の数か字から読めない
+c12928	machizukuri-keikaku	machizukuri-keikaku#00	決められない	基準値と目標の自治会の数だが、何の自治会の数か字から読めない
+b1-215	machizukuri-keikaku	machizukuri-keikaku#01；machizukuri-keikaku#02；machizukuri-keikaku#03	そろう	
+b1-216	machizukuri-keikaku	machizukuri-keikaku#02；machizukuri-keikaku#03	そろう	
+b1-217	machizukuri-keikaku	machizukuri-keikaku#02；machizukuri-keikaku#03	そろう	
+c03189	mikon-chosa	mikon-chosa#00	決められない	何の割合か字から読めない
+c04888	mikon-chosa	mikon-chosa#01	読めない軸がある	
+c11200	mikonritsu@soto	mikonritsu@soto#99	別の数	結婚支援などの決算の額の歳出全体に占める割合
+c05837	minsei	minsei#99	別の数	福祉協力員の配置の基準（おおむね20戸に1人）
+c02167	mokuteki-hi	mokuteki-hi#99	別の数	民生費の10年間の伸びの倍率
+c07641	mokuteki-hi	mokuteki-hi#01；mokuteki-hi#02	そろう	
+c09898	mokuteki-hi	mokuteki-hi#00	決められない	何の額・割合か字から読めない
+b2-195	mokuteki-hi	mokuteki-hi#01	そろう	補正額も同じ表にある
+b2-196	mokuteki-hi	mokuteki-hi#03；mokuteki-hi#04	そろう	
+b2-197	mokuteki-hi	mokuteki-hi#05；mokuteki-hi#06	そろう	
+c12657	mokuzai	mokuzai#00	決められない	基準値と目標の量だが、何の量か字から読めない
+c13369	mokuzai	mokuzai#04	読めない軸がある	
+c13393	mokuzai	mokuzai#04	読めない軸がある	
+b3-189	mokuzai	mokuzai#01；mokuzai#02；mokuzai#03	読めない軸がある	
+b3-190	mokuzai	mokuzai#01；mokuzai#02；mokuzai#03	読めない軸がある	
+b3-191	mokuzai	mokuzai#02；mokuzai#03	読めない軸がある	
+c08198	mushiba	mushiba#01	読めない軸がある	中学1年生の字。12歳児の表に「12歳（中1）」の字がある
+c08203	mushiba	mushiba#01	読めない軸がある	中学1年生の字。12歳児の表に「12歳（中1）」の字がある
+c12303	mushiba	mushiba#00	決められない	基準値と目標の本数だが、何の本数か字から読めない
+b1-218	mushiba	mushiba#01；mushiba#02；mushiba#03	読めない軸がある	
+b1-219	mushiba	mushiba#02；mushiba#03	読めない軸がある	
+c00761	mynumber	mynumber#01；mynumber#04	そろう	
+c01336	mynumber	mynumber#01；mynumber#02；mynumber#03	読めない軸がある	
+c01338	mynumber	mynumber#00	決められない	順位だが、何の順位か字から読めない
+c03857	mynumber	mynumber#99	別の数	マイナンバーカードの申請の山がある年代
+c03863	mynumber	mynumber#02；mynumber#03	読めない軸がある	全国の町村部の値も同じ行にある
+c09528	mynumber	mynumber#00	決められない	何の件数か字から読めない
+c09529	mynumber	mynumber#01	読めない軸がある	
+c09530	mynumber	mynumber#00	決められない	何の件数か字から読めない
+c09739	mynumber	mynumber#01	読めない軸がある	
+c09740	mynumber	mynumber#99	別の数	マイナンバーカードを受け取っていない人の枚数
+c13482	mynumber	mynumber#00	決められない	何の割合か字から読めない
+c13507	mynumber	mynumber#01	読めない軸がある	
+c13510	mynumber	mynumber#01	読めない軸がある	
+c05957	mynumber-hoyu	mynumber-hoyu#01；mynumber-hoyu#02	読めない軸がある	
+c07300	mynumber-hoyu	mynumber-hoyu#00	決められない	順位だが、何の順位か字から読めない
+c13533	mynumber-hoyu	mynumber-hoyu#01；mynumber-hoyu#03	読めない軸がある	
+c03812	nenryo	nenryo#01；nenryo#02	読めない軸がある	
+c05138	nenryo	nenryo#02；nenryo#03	読めない軸がある	
+c05141	nenryo	nenryo#03	読めない軸がある	
+c00607	ninchisho	ninchisho#01	読めない軸がある	介護サービスを受けている人の数（約1,000人）も同じ行にある
+c05965	ninchisho	ninchisho#02；ninchisho#03	読めない軸がある	
+c00702	ninchisho@soto	ninchisho@soto#01	読めない軸がある	増加の倍率（1.5倍）も同じ行にある
+c05961	ninchisho@soto	ninchisho@soto#02	読めない軸がある	
+c12194	ninchisho@soto	ninchisho@soto#00	決められない	何の割合か字から読めない
+c03974	nintei-noka	nintei-noka#00	決められない	何の組織の数か字から読めない
+c03975	nintei-noka	nintei-noka#04	読めない軸がある	
+c04318	nintei-noka	nintei-noka#00	決められない	何の団体の数か字から読めない
+c06393	nintei-noka	nintei-noka#05	読めない軸がある	
+c06905	nintei-noka	nintei-noka#00	決められない	何の団体の数か字から読めない
+c07737	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07741	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07745	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07749	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07753	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07757	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07761	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07765	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07769	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07773	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07777	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07781	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07785	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07789	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07793	nintei-noka	nintei-noka#01；nintei-noka#02；nintei-noka#03	読めない軸がある	
+c07840	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07848	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07856	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07864	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07872	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07880	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07888	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07896	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07904	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07912	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07920	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07928	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07936	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07944	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c07952	nintei-noka	nintei-noka#00	決められない	67名だが、何の人数か字から読めない
+c08371	nintei-noka	nintei-noka#01	読めない軸がある	
+c13335	nintei-noka	nintei-noka#99	別の数	その年に行った認定農業者・認定新規就農者の認定の件数
+c13392	nintei-noka	nintei-noka#00	決められない	何の件数か字から読めない
+c08940	nintei-ritsu	nintei-ritsu#01；nintei-ritsu#08	そろう	認定者数の事業計画の見込みとの差（58人）も同じ行にある
+c09506	nintei-ritsu	nintei-ritsu#99	別の数	認定率の実績と第7期の予測との差
+c10813	nintei-ritsu	nintei-ritsu#06；nintei-ritsu#13；nintei-ritsu#14	読めない軸がある	
+c13555	nintei-ritsu	nintei-ritsu#02；nintei-ritsu#06；nintei-ritsu#07；nintei-ritsu#09；nintei-ritsu#10；nintei-ritsu#11；nintei-ritsu#12	読めない軸がある	kaikei は行の額（介護保険特別会計）の分で、認定率・人数には当てはまらない
+c13582	nintei-ritsu	nintei-ritsu#02；nintei-ritsu#06；nintei-ritsu#07；nintei-ritsu#09；nintei-ritsu#10；nintei-ritsu#11；nintei-ritsu#12	読めない軸がある	kaikei は行の額（介護保険特別会計）の分で、認定率・人数には当てはまらない
+c13608	nintei-ritsu	nintei-ritsu#02；nintei-ritsu#06；nintei-ritsu#07；nintei-ritsu#09；nintei-ritsu#10；nintei-ritsu#11；nintei-ritsu#12	読めない軸がある	kaikei は行の額（介護保険特別会計）の分で、認定率・人数には当てはまらない
+c13636	nintei-ritsu	nintei-ritsu#02；nintei-ritsu#06；nintei-ritsu#07；nintei-ritsu#09；nintei-ritsu#10；nintei-ritsu#11；nintei-ritsu#12	読めない軸がある	kaikei は行の額（介護保険特別会計）の分で、認定率・人数には当てはまらない
+c13658	nintei-ritsu	nintei-ritsu#02；nintei-ritsu#07；nintei-ritsu#09；nintei-ritsu#11；nintei-ritsu#12	読めない軸がある	kaikei は行の額（介護保険特別会計）の分で、認定率・人数には当てはまらない
+b2-198	nintei-ritsu	nintei-ritsu#08	読めない軸がある	
+b2-199	nintei-ritsu	nintei-ritsu#01；nintei-ritsu#03；nintei-ritsu#04；nintei-ritsu#05；nintei-ritsu#08	そろう	日野町の認定率に65歳以上人口で除した値（9月末）と第2号被保険者を含む値（3月末）の2つがある
+b2-200	nintei-ritsu	nintei-ritsu#01；nintei-ritsu#04；nintei-ritsu#05	そろう	令和2年の日野町 16.2 は kaigo9 の R2 16.4 と字が違う
+c10814	nintei-sha	nintei-sha#04	そろう	
+c12188	nintei-sha	nintei-sha#00	決められない	人数と増減だが、何の人数か字から読めない
+b3-192	nintei-sha	nintei-sha#01；nintei-sha#03	そろう	
+b3-193	nintei-sha	nintei-sha#02	そろう	
+b3-194	nintei-sha	nintei-sha#01	読めない軸がある	割合の列も同じ表にある
+c02441	nintei-sha-suikei	nintei-sha-suikei#01	読めない軸がある	推計が介護保険事業計画のものかは字に無い。令和元年度の実績（1,092人）も同じ行にある
+c12193	nintei-sha-suikei	nintei-sha-suikei#00	決められない	何の人数か字から読めない
+b1-220	nintei-sha-suikei	nintei-sha-suikei#01；nintei-sha-suikei#02	そろう	
+c12200	nippachi	nippachi#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12451	nippachi	nippachi#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12912	nippachi	nippachi#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12914	nippachi	nippachi#99	別の数	公共交通の住民1人当たりの利用回数の基準値と目標
+b2-201	nippachi	nippachi#03；nippachi#04	読めない軸がある	
+b2-202	nippachi	nippachi#01；nippachi#02；nippachi#04	そろう	型に疑い：図の資料は近江鉄道㈱自動車部で、daicho は関係団体・民間の資料とも読める
+b2-203	nippachi	nippachi#03；nippachi#04	読めない軸がある	
+c13117	nochi-riyo	nochi-riyo#00	決められない	基準値と目標の割合だが、何の割合か字から読めない
+c02383	nogyo-futan	nogyo-futan#01；nogyo-futan#02	そろう	
+c03734	nogyo-futan	nogyo-futan#99	別の数	日野川流域土地改良区の電力料の経費
+c10914	nogyo-futan	nogyo-futan#00	決められない	何の額か字から読めない
+c03947	nogyo-jujisha	nogyo-jujisha#00	決められない	何の割合か字から読めない
+c04540	nogyo-jujisha	nogyo-jujisha#01；nogyo-jujisha#02	読めない軸がある	
+c01483	nogyo-sanshutsu	nogyo-sanshutsu#00	決められない	年ごとの額だが、何の額か字から読めない
+c02265	nogyo-sanshutsu	nogyo-sanshutsu#01	読めない軸がある	
+c02368	nogyo-sanshutsu@soto	nogyo-sanshutsu@soto#01；nogyo-sanshutsu@soto#02	読めない軸がある	型に疑い：603億5,000万円は県内の農業産出額で、shurui は実績と読める
+c02370	nogyo-sanshutsu@soto	nogyo-sanshutsu@soto#02	読めない軸がある	県内の値かどうかは字に無い
+c02375	nogyo-sanshutsu@soto	nogyo-sanshutsu@soto#00	決められない	何の割合か字から読めない
+c01079	nogyo-shikin	nogyo-shikin#99	別の数	農業体質基盤整備事業に取り組んだ箇所の数
+c06479	nogyo-shikin	nogyo-shikin#99	別の数	地区の活動組織の排水路の泥上げの路線・延長・経費
+c08986	nogyo-shikin	nogyo-shikin#00	決められない	何の箇所の数か字から読めない
+c09998	nogyo-shikin	nogyo-shikin#99	別の数	耕作条件改善事業の実施地区の数と農道舗装の延長
+c10034	nogyo-shikin	nogyo-shikin#00	決められない	何の割合か字から読めない
+c10673	nogyo-shikin	nogyo-shikin#00	決められない	何の件数か字から読めない
+c00880	nogyo-tamen	nogyo-tamen#01；nogyo-tamen#02；nogyo-tamen#04	読めない軸がある	
+c02124	nogyo-tamen	nogyo-tamen#05	読めない軸がある	
+c02385	nogyo-tamen	nogyo-tamen#00	決められない	何の組の数か字から読めない
+c02732	nogyo-tamen	nogyo-tamen#00	決められない	何の事業の対象集落か字から読めない
+c02803	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c02828	nogyo-tamen	nogyo-tamen#00	決められない	何の割合か字から読めない
+c02834	nogyo-tamen	nogyo-tamen#00	決められない	何の割合か字から読めない
+c02835	nogyo-tamen	nogyo-tamen#00	決められない	面積と集落の数だが、何の数か字から読めない
+c02889	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c03264	nogyo-tamen	nogyo-tamen#99	別の数	中山間地域等直接支払交付金事業の対象地域の急傾斜地の地区の数
+c03265	nogyo-tamen	nogyo-tamen#99	別の数	緩傾斜地に広げた場合の対象の集落の数と面積（机上での確認）
+c03460	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c03840	nogyo-tamen	nogyo-tamen#07	読めない軸がある	
+c04016	nogyo-tamen	nogyo-tamen#00	決められない	何の団体の数か字から読めない
+c04474	nogyo-tamen	nogyo-tamen#06	読めない軸がある	
+c04576	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c05767	nogyo-tamen	nogyo-tamen#00	決められない	何の組織の数か字から読めない
+c05814	nogyo-tamen	nogyo-tamen#01；nogyo-tamen#03	読めない軸がある	
+c06638	nogyo-tamen	nogyo-tamen#00	決められない	何の組の数か字から読めない
+c06804	nogyo-tamen	nogyo-tamen#07；nogyo-tamen#08	読めない軸がある	
+c06916	nogyo-tamen	nogyo-tamen#07	読めない軸がある	
+c07114	nogyo-tamen	nogyo-tamen#01；nogyo-tamen#02	読めない軸がある	
+c09647	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c09655	nogyo-tamen	nogyo-tamen#00	決められない	何の割合か字から読めない
+c09656	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c10969	nogyo-tamen	nogyo-tamen#00	決められない	何の組の数か字から読めない
+c10970	nogyo-tamen	nogyo-tamen#00	決められない	何の組織の数か字から読めない
+c13469	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+c13473	nogyo-tamen	nogyo-tamen#00	決められない	何の集落の数か字から読めない
+b3-195	nogyo-tamen	nogyo-tamen#09	そろう	
+c02888	nogyo-tamen@soto	nogyo-tamen@soto#00	決められない	県内の市町の数と面積だが、何の制度か字から読めない
+c01415	nohaku	nohaku#99	別の数	近江日野田舎体験で近江鉄道も利用して来た学校の数
+c01862	nohaku	nohaku#99	別の数	田舎体験の受け入れ校の数（平成30年度）
+c01864	nohaku	nohaku#99	別の数	田舎体験の受け入れ校の数（4月25日以後）
+c02011	nohaku	nohaku#00	決められない	何の人数か字から読めない
+c03031	nohaku	nohaku#05	読めない軸がある	
+c03032	nohaku	nohaku#00	決められない	何の割合か字から読めない
+c04172	nohaku	nohaku#00	決められない	何の件数か字から読めない
+c05301	nohaku	nohaku#05	読めない軸がある	
+c12206	nohaku	nohaku#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12671	nohaku	nohaku#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c12877	nohaku	nohaku#00	決められない	基準値と目標の人数だが、何の人数か字から読めない
+c13398	nohaku	nohaku#04	読めない軸がある	受け入れた学校・団体の数も同じ行にある
+c13419	nohaku	nohaku#04	読めない軸がある	受け入れた学校・団体の数も同じ行にある
+b1-221	nohaku	nohaku#01；nohaku#02；nohaku#03	読めない軸がある	
+b1-222	nohaku	nohaku#02；nohaku#03	読めない軸がある	
+b1-223	nohaku	nohaku#02；nohaku#03	読めない軸がある	
+b1-224	nohaku	nohaku#02；nohaku#03	読めない軸がある	
+c01675	noka-shotoku	noka-shotoku#00	決められない	何の額か字から読めない
+c00259	noka-shotoku@soto	noka-shotoku@soto#99	別の数	全国の販売農家の数と10年間の減少の率
+c01171	noka-su	noka-su#01；noka-su#05；noka-su#06	読めない軸がある	
+c01482	noka-su	noka-su#02	読めない軸がある	
+c01674	noka-su	noka-su#03	読めない軸がある	
+c02264	noka-su	noka-su#00	決められない	年ごとの戸数だが、何の戸数か字から読めない
+c03461	noka-su	noka-su#99	別の数	農家の経営面積の区分
+c03735	noka-su	noka-su#00	決められない	何の割合か字から読めない
+c03806	noka-su	noka-su#99	別の数	日野町の農業生産額
+c04003	noka-su	noka-su#03；noka-su#04	読めない軸がある	
+c04013	noka-su	noka-su#03；noka-su#04	読めない軸がある	
+c04319	noka-su	noka-su#01	読めない軸がある	
+c04849	noka-su	noka-su#01	読めない軸がある	
+c04850	noka-su	noka-su#00	決められない	年ごとの戸数だが、何の戸数か字から読めない
+c05114	noka-su	noka-su#00	決められない	年ごとの戸数だが、何の戸数か字から読めない
+c07178	noka-su	noka-su#00	決められない	何の年齢か字から読めない
+c12261	noka-su	noka-su#00	決められない	戸数と面積だが、何の数か字から読めない
+b2-204	noka-su	noka-su#03	読めない軸がある	
+b2-205	noka-su	noka-su#01；noka-su#02	読めない軸がある	
+b2-206	noka-su	noka-su#03	読めない軸がある	
+c02511	noka-su@soto	noka-su@soto#00	決められない	何の割合か字から読めない
+c04017	noka-su@soto	noka-su@soto#00	決められない	何の割合か字から読めない
+c03173	npo	npo#01	読めない軸がある	
+c03536	nyusatsu	nyusatsu#99	別の数	町道の路肩の除草の1平方メートル当たりの経費
+c04047	nyusatsu	nyusatsu#01；nyusatsu#02	読めない軸がある	
+c06048	nyusatsu	nyusatsu#99	別の数	小型動力ポンプの購入で補助の基準額を超えた件数
+c07477	nyusatsu	nyusatsu#01	読めない軸がある	
+c08056	nyusatsu	nyusatsu#00	決められない	何の箇所の数か字から読めない
+c08847	nyusatsu	nyusatsu#01；nyusatsu#02；nyusatsu#03	読めない軸がある	
+c08849	nyusatsu	nyusatsu#00	決められない	何の社の数か字から読めない
+c08850	nyusatsu	nyusatsu#01；nyusatsu#02	読めない軸がある	
+c08885	nyusatsu	nyusatsu#06；nyusatsu#07	読めない軸がある	
+c09351	nyusatsu	nyusatsu#07；nyusatsu#08	読めない軸がある	
+c09678	nyusatsu	nyusatsu#00	決められない	何の額か字から読めない
+c10086	nyusatsu	nyusatsu#00	決められない	何の割合か字から読めない
+c10167	nyusatsu	nyusatsu#00	決められない	何の額か字から読めない
+c10228	nyusatsu	nyusatsu#06	読めない軸がある	
+c10291	nyusatsu	nyusatsu#06	読めない軸がある	
+c10369	nyusatsu	nyusatsu#00	決められない	何の社の数か字から読めない
+c10387	nyusatsu	nyusatsu#00	決められない	何の件数か字から読めない
+c10388	nyusatsu	nyusatsu#00	決められない	何の件数か字から読めない
+c10397	nyusatsu	nyusatsu#00	決められない	何の件数か字から読めない
+c10398	nyusatsu	nyusatsu#00	決められない	何の件数か字から読めない
+c10407	nyusatsu	nyusatsu#01	読めない軸がある	
+c10408	nyusatsu	nyusatsu#00	決められない	何の社の数か字から読めない
+c11088	nyusatsu	nyusatsu#06	読めない軸がある	
+c11090	nyusatsu	nyusatsu#06	読めない軸がある	
+c11131	nyusatsu	nyusatsu#01；nyusatsu#03；nyusatsu#05	読めない軸がある	kaikei の事業の額は行の入札額の分で、業者の数には当てはまらない
+c11132	nyusatsu	nyusatsu#00	決められない	何の割合か字から読めない
+c11135	nyusatsu	nyusatsu#01；nyusatsu#03；nyusatsu#05	読めない軸がある	kaikei の事業の額は行の入札額の分で、業者の数には当てはまらない
+c11136	nyusatsu	nyusatsu#00	決められない	何の割合か字から読めない
+c11661	nyusatsu	nyusatsu#04	読めない軸がある	
+c11667	nyusatsu	nyusatsu#01；nyusatsu#02	読めない軸がある	辞退の割合（3分の2）も同じ行にある
+c11683	nyusatsu	nyusatsu#00	決められない	何の回数か字から読めない
+c12754	nyusatsu	nyusatsu#04	読めない軸がある	

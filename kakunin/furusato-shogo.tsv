@@ -1,4 +1,4 @@
-moto	basho	ji	toshi	aite_atai	aite_tani	komoku	kono_jiten	kono_atai	kono_tani	kekka	kijun	chu
+moto	basho	ji	toshi	aite_atai	aite_tani	shihyo	kono_jiten	kono_atai	kono_tani	kekka	kijun	chu
 hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.51 行 shu=nendo	ふるさと応援寄附の返礼品額	令和3年度	2867	千円	furusato-hiyo-chotatsu	令和3年度	2866169	円	千円未満の違い	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）831
 hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.59 行 shu=nendo	ふるさと応援寄附の寄附者数	令和3年度	348	人	furusato-ukeire-kensu	令和３年度	348	件	同じ	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
 hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r4-senryaku-kensho p.51 行 shu=nendo	ふるさと応援寄附の返礼品額	令和4年度	7512	千円	furusato-hiyo-chotatsu	令和４年度	6385215	円	違う	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）1126785

@@ -103,7 +103,7 @@ def join(parts):
     for p in [p for p in parts if p]: out += p if not out else ("" if out.endswith("。") else "。") + p
     return out
 def put(suji, chiiki, y, v, sid, basho, inyo, chu="", jotai="数値がある"):
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="" if v is None else str(v), shurui="資料の値", jotai=jotai,
+    atai.append(dict(shihyo=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="" if v is None else str(v), tsukurikata="資料の値", jotai=jotai,
                      shiryo="kokusei-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 
 # ---- 時系列 第１表（全国・都道府県の総数）
@@ -309,7 +309,7 @@ for sub, data in (("atai", atai), ("shutten", shutten)):
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
 print("値の行", len(atai), "出典の行", len(shutten))
 from collections import Counter
-print("項目ごとの行", dict(Counter(r["suji"] for r in atai)))
+print("項目ごとの行", dict(Counter(r["shihyo"] for r in atai)))
 print("状態ごとの行", dict(Counter(r["jotai"] for r in atai)))
 ng = [k for k in kekka if k["onaji"] == "違う"]
 print(f"表どうしの照合：{len(kekka)}組、同じ {len(kekka) - len(ng)}、違う {len(ng)}")
@@ -333,7 +333,7 @@ if PLANS:
         if re.search(r"65歳以上", t): return O65
         if re.fullmatch(r"(総人口|人口|人口\(人\)|総数|日野町の人口|人口\(国勢調査\)|人口\(年齢不詳を含む\)|総人口の推移\(年齢不詳を含む\))", t): return SOSU
         return None
-    mine = {(r["suji"], r["nendo"]): r["atai"] for r in atai if r["chiiki"] == "日野町" and r["atai"]}
+    mine = {(r["shihyo"], r["nendo"]): r["atai"] for r in atai if r["chiiki"] == "日野町" and r["atai"]}
     rows, skip = [], Counter()
     for fp in sorted(glob.glob(os.path.join(PLANS, "*.json"))):
         d = json.load(open(fp, encoding="utf-8")); pid = os.path.basename(fp)
@@ -375,13 +375,13 @@ if PLANS:
                     if y is None or "推計" in str(lab): skip["年が読めない・推計の欄"] += 1; continue
                     if y >= 2025 and "推計" in txt: skip["推計の欄"] += 1; continue
                     m_ = mine.get((k, y))
-                    if m_ is None: rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, komoku=k, kono_atai="", kekka="照らす相手が無い", chu=b.get("note", ""))); continue
+                    if m_ is None: rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, shihyo=k, kono_atai="", kekka="照らす相手が無い", chu=b.get("note", ""))); continue
                     same = str(v) == m_
                     alt = ""
                     if not same and k in HOKAN:
                         h = mine.get((HOKAN[k], y))
                         if h is not None and str(v) == h: alt = f"不詳補完値（{HOKAN[k]}）の {h} と同じ"
-                    rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, komoku=k, kono_atai=m_, kekka="同じ" if same else "違う", chu=(alt + "。" if alt else "") + str(b.get("note", ""))))
+                    rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, shihyo=k, kono_atai=m_, kekka="同じ" if same else "違う", chu=(alt + "。" if alt else "") + str(b.get("note", ""))))
     c = Counter(r["kekka"] for r in rows)
     print(f"計画ライブラリとの照合：{len(rows)}欄 {dict(c)}　除いた欄 {dict(skip)}")
     for r in rows:

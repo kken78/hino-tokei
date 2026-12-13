@@ -1,0 +1,259 @@
+wadai	repo	path	hantei	ji	doko	nen	shurui	chu
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r3.json	同じ数	認定こども園運営事業	pillars[].items[].amount（事業ごと。千円）。ji は事業の1つの例	令和3年度	予算	附表に載った155事業だけ
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r4.json	同じ数	認定こども園運営事業	pillars[].items[].amount（事業ごと。千円）。ji は事業の1つの例	令和4年度	予算	附表に載った166事業だけ
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r5.json	同じ数	認定こども園運営事業	pillars[].items[].amount（事業ごと。千円）。ji は事業の1つの例	令和5年度	予算	附表に載った168事業だけ
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r6.json	同じ数	認定こども園運営事業	pillars[].items[].amount（事業ごと。千円）。ji は事業の1つの例	令和6年度	予算	附表に載った177事業だけ
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r7.json	同じ数	認定こども園運営事業	pillars[].items[].amount（事業ごと。千円）。ji は事業の1つの例	令和7年度	予算	附表に載った184事業だけ
+tosho-gaku	shiga-hino-plans	data/fuhyo/fuhyo-r8.json	同じ数	認定こども園整備事業	pillars[0].items key=b010（認定こども園整備事業 228,421千円）ほか、事業ごとの amount	令和8年度	予算	附表に載った181事業だけ
+tosho-gaku	hino-zaisei	data.js	同じ数	認定こども園整備事業	BUDGET.items（fy・key・name・amount。1031件）	令和3〜8年度	予算	附表の JSON から作ったもの（fuhyo と同じ値）
+tosho-gaku	hino-context	teigi/atai.tsv	同じ数	yosan-tosho	suji=yosan-tosho（認定こども園整備事業、令和8年度 228,421）。yosan-uchiwake は事業の内訳の額	令和8年度	予算	認定こども園整備事業の1行だけ。yosan-uchiwake は内訳の額で、事業の額とは別（suji.tsv の注）
+anketo	shiga-hino-plans	data/plans/youho.json	同じ数	就学前児童の保護者アンケート	tabs id=katei（tab6）block8 見出し、block9〜（調査の概要、問①〜の chart。source honpen p.12〜）	令和6年3月の調査	実績	項目が調査を特定しないため、値ごとの対応は付けていない。ほかの計画のアンケートも同じ
+anketo	shiga-hino-plans	data/plans/bunkazai.json	同じ数	町民アンケート 回答数	tabs id=koe（tab3）block2 kpi_grid（source honpen-02 p.14）、block4 bullets「アンケートからわかったこと（調査結果の概要）」	R4.12〜R5.3	実績	回答数が構造化。回答の割合は bullets の文
+anketo	shiga-hino-plans	data/plans/kankyo.json	同じ数	★（町民アンケート）自然環境が10年前に比べて良くなったと回答した人の割合（％）	tabs id=shihyo（tab2）block4 表（honpen p.56）、block8 表（honpen p.69）「★（町民アンケート）日野町での暮らしに満足している人の割合（％）」	基準 R5・2023年度、目標 R12・2030年度	実績／目標値	項目 keikaku-anketo と同じ値
+anketo	shiga-hino-plans	data/plans/koutsu.json	同じ数	自家用車送迎に対する意向【送迎している方】（原典の並び順）	tabs id=chiiki（tab1）block20 表（honpen p.11。資料：住民アンケートによる移動ニーズ実態調査（令和３年８月））、block22・23 rank_bars（honpen p.12）	令和３年８月の調査	実績	
+anketo	shiga-hino-plans	data/plans/kaigo9.json	同じ数	①介護予防・日常生活圏域ニーズ調査	tabs id=chosa（tab2）block3 表（調査の概要、honpen p.12）、block6〜 chart「【ニーズ調査】…」など	令和5年の調査	実績	4種類の調査（ニーズ調査、在宅介護実態調査、事業所調査、介護支援専門員調査）
+anketo	shiga-hino-plans	data/plans/kenko-shokuiku4.json	同じ数	住民アンケートからみた現状	tabs id=chosa（tab2）block0 見出し、block2 kpi_grid（標本数・有効回収数・回収率、honpen p.22）、以下の chart	令和2年1月実施の調査	実績	
+anketo	shiga-hino-plans	data/hyo/kenko-shokuiku4/honpen-p35.json	同じ数	① アンケート調査結果	hyo n=1〜3（graph。ue_no_midashi「① アンケート調査結果」）		実績	入力の「data/hyo/kenko-shokuiku4 ほか」のうち、アンケートの字があるページの1つ。p36・p49〜p55 にも「アンケート」の字がある
+anketo	shiga-hino-plans	data/hyo/koutsu/honpen-p16.json	同じ数	図 14 自家用車送迎に対する意向【送迎している方】	hyo n=1・2（graph）、n=3（表 3 自家用車送迎の有無×今後の送迎意向）		実績	入力の「data/hyo/koutsu ほか」のうちの1つ。p15・p39 にも「アンケート」の字がある
+nogyo-tamen	shiga-hino-plans	data/plans/nogyo-tamen.json	基準が違う数	多面的機能支払（1号事業）で町が認定した計画（令和7年10月1日の公表分）	tabs id=summary block2〜4 kpi_grid（1号 38件 R7.10.1、2号 17件 R7.10.1、3号 5件 R7.8.7）、id=soshiki（tab3）block4〜11 表（地域・実施主体・実施期間）	R5.7.1〜R8.4.1の公表分	実績	公表の回ごとの、町が認定した計画の件数。取組組織の総数ではない（1号は他の公表分 1・6・2件が別）。面積は無い
+hinona	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	日野菜出荷量	shihyo=日野菜出荷量（doc hyoka-r3〜r7-senryaku-kensho、page 44・56）	基準値【R2・1】、令和3〜7年度	実績／目標値	出荷量だけ。生産者数は無い
+hinona	hino-senryaku-kensho	kensho.json	同じ数	日野菜出荷量	取り組み ID 2-2「農業生産・特産品の振興」の成果指標	基準値【R2・1】、R3〜R7	実績／目標	
+hinona	shiga-hino-plans	data/plans/sogo6.json	同じ数	日野菜出荷量(t)	tabs id=mokuhyo（tab3）block22 表（honpen-04 p.2）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	
+hinona	shiga-hino-plans	data/plans/senryaku2.json	同じ数	日野菜出荷量	tabs id=kpi（tab3）block15 targets（honpen p.17-19）	base R2、target R7	基準値・目標値	
+shussei	hino-dashboard	data/hino_vital_stats.csv	同じ数	出生数	列「出生数」、行のキー「年次」（平成26年〜令和6年）	平成26年〜令和6年	実績	列の見出しは「年次」。暦年かどうか（1〜12月か）の字はファイルに無い
+shussei	shiga-hino-plans	data/plans/youho.json	同じ数	出生数の推移	tabs id=genjo（tab4）block7 chart bars（honpen p.7）	H24〜R6	実績	年か年度かの字が無い（ラベルは H24〜H31、R2〜R6）。H26 190・H27 173 は hino_vital_stats.csv の平成26年・27年と同じ値
+shussei	shiga-hino-plans	data/plans/senryaku2.json	基準が違う数	出生数（住民基本台帳）過去3年平均	tabs id=summary block5・id=kpi（tab3）block5 targets（honpen p.14）。ほかに tab4 block23 表 fold「出生数（住民基本台帳）」（honpen p.4-5）	base R1、target R7。表は H27〜R1（見出し「年度」）	基準値・目標値／実績	targets は過去3年の平均。tab4 block23 の表は見出しが「年度」で、第1期の基準値・目標も入る
+noka-su	shiga-hino-plans	data/plans/kokudoriyou.json	同じ数	農家数（戸）	tabs id=kurashi（tab6）block16 表（shiryo p.18。出典：農林業センサス（資料編による））	H7〜R2	実績	総農家か販売農家かの字は無い。経営体数は無い
+noka-su	shiga-hino-plans	data/plans/seibutsu.json	同じ数	農家総数	tabs id=summary block1・id=genjo（tab1）block4 kpi_grid（honpen p.2。2010年世界農林業センサス）。「うち販売農家」1078戸もある	2010年	実績	2010年の1時点だけ
+noka-su	shiga-hino-plans	data/plans/toshimaster.json	同じ数	農家数(戸)	tabs id=genjo（tab1）block41 表（honpen-04 p.13。出典:農林業センサス）	平成7年〜令和2年	実績	入力の説明の「産業の表」はこの表。kokudoriyou の表と同じ年の範囲
+kikin-zaicho-torikuzushi	hino-town-docs	data/struct/hosei-kan.tsv	基準が違う数	基 金 繰 入 金	key=in-19-1（kai r3-ippan-01〜r8-ippan-04 の各回）。列 tosho・mae・hosei・hoseigo とそれぞれの _ippan	令和3〜8年度の補正の回	予算	基金繰入金の全体で、財政調整基金に限らない。財政調整基金の字は hosei-maru.tsv の「財政調整基金積立金」（積立ての補正額、r3）と zaisei-shihyo.tsv の zaicho（年度末の額）にある
+jinko-kokusei	hino-dashboard	data/hino_population.csv	同じ数	総数	列「総数」、行のキー「年」（昭和50年〜令和2年の5年ごと）	昭和50年〜令和2年	実績	国勢調査の字はファイルに無い（README に国勢調査の値とある）
+jinko-kokusei	shiga-hino-plans	data/plans/bosai.json	同じ数	人口の推移（国勢調査）	tabs id=saigai（tab1）block23 chart line（honpen-01 p.15）、block22 kpi_grid「人口（国勢調査）」R2.10.1	S22〜R2	実績	
+jinko-kokusei	shiga-hino-plans	data/plans/midori.json	同じ数	人口の推移（国勢調査）	tabs id=machi（tab6）block4 chart bars（honpen p.25。年齢不詳を含む人口）	H2〜R2	実績	
+jinko-kokusei	shiga-hino-plans	data/plans/bunkazai.json	同じ数	人口（国勢調査）	tabs id=tokusei（tab2）block8 kpi_grid（honpen-03 p.11）	R2	実績	入力の「ほか」の計画は特定できないので見ていない
+kosodate-shien	shiga-hino-plans	data/plans/kodomo.json	基準が違う数	(6)一時預かり事業(幼稚園型を除く)	tabs id=ryo（tab5）block20〜36 表（fold の題。(5)地域子育て支援拠点事業 block24、(6) block25・26、(7)病児保育 block27、(8)ファミリー・サポート・センター事業 block28。honpen p.68〜76）	R7〜R11	量の見込み・確保方策	計画の量の見込みと確保方策で、利用の実績ではない
+kosodate-shien	shiga-hino-plans	data/hyo/kodomo/honpen-p25.json	同じ数	⑥一時預かり事業	hyo n=2（⑤地域子育て支援拠点事業）、n=3・4（⑥一時預かり事業）、n=5（⑦病児保育事業…）。行「実績値」	2020年度（R2）〜2024年度（R6）の欄（実績値は R2〜R5 に字がある）	量の見込・実績値	第2期計画の評価の表。p24 に①〜③の事業の実績値。ファミリー・サポート・センターの実績の表は hyo/kodomo に見当たらない
+kosodate-shien	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	ファミリーサポートセンター会員数	shihyo=ファミリーサポートセンター会員数（doc hyoka-r3〜r7-senryaku-kensho）。ほかに 子育てサポーター数、子育てボランティア登録者数	基準値【R1】、令和3〜7年度	実績／目標値	会員数。利用者数は無い
+taiki-kuni	hino-context	teigi/atai.tsv	同じ数	taiki	suji=taiki、kubun 空（町全体）の行。kubun「うち0歳児」〜「うち5歳児」の行もある	平成30年4月〜令和7年4月（令和8年4月は値が空）、基準値・目標の行もある	実績／目標／基準値	資料（再編整備計画、子ども・子育て支援事業計画、総合戦略の検証など）ごとに同じ時点の行がある
+taiki-kuni	hino-context	teigi/suji.tsv	文字だけ	各年4月の、国の基準による保育所等の待機児童の数（町全体）	id=taiki の行（name 待機児童数）			項目の定義の行で、値は無い（値は atai.tsv）
+taiki-kuni	shiga-hino-plans	data/plans/kodomo.json	同じ数	待機児童	tabs id=genjo（tab1）block6 表（honpen p.13。各年度4月1日現在。資料：子ども支援課）、id=summary block3 kpi_grid「保育所 待機児童」R6.4.1	R2〜R6	実績	入力の説明のとおり
+taiki-kuni	shiga-hino-plans	data/plans/youho.json	同じ数	日野町の待機児童数の推移	tabs id=genjo（tab4）block4 表（honpen p.9。各年4月）、id=summary block2 kpi_grid「待機児童数」R7.4	H30.4〜R7.4	実績	待機児童数から除かれる者①〜③と小計の列もある
+taiki-kuni	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	保育所等待機児童数	shihyo=保育所等待機児童数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	単位は「件」。時点（4月1日など）の字は無い
+taiki-kuni	shiga-hino-plans	data/plans/sogo6.json	同じ数	保育所等待機児童数(件)	tabs id=mokuhyo（tab3）block5 表（honpen-03 p.6）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	
+taiki-kuni	shiga-hino-plans	data/plans/senryaku2.json	同じ数	保育所等待機児童数	tabs id=kpi（tab3）block8 targets（honpen p.14-15）	base R1、target R7	基準値・目標値	
+kyushoku-keihi	shiga-hino-plans	data/plans/jisshi.json	基準が違う数	学校給食事業	tabs id=hito（tab1）block6 programs「分野② 学校教育」items key=e030（学校給食事業）・e031（学校給食運営事業）の cost「概算事業費」	R8〜R10	概算事業費	3年分の概算の額（千円）。1年度の予算・決算ではない。食材費の総額は無い
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r3.json	同じ数	学校給食事業	pillars[0] key=b045（学校給食事業）、b046（学校給食運営事業）の amount	令和3年度	予算	当初予算。食材費の総額は無い
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r4.json	同じ数	学校給食事業	pillars[0] key=b049（学校給食事業）、b050（学校給食運営事業）の amount	令和4年度	予算	当初予算
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r5.json	同じ数	学校給食事業	pillars[0] key=b051（学校給食事業）、b052（学校給食運営事業）の amount	令和5年度	予算	当初予算
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r6.json	同じ数	学校給食事業	pillars[0] key=b052（学校給食事業）、b053（学校給食運営事業）の amount	令和6年度	予算	当初予算
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r7.json	同じ数	学校給食事業	pillars[0] key=b054（学校給食事業）、b055（学校給食運営事業）の amount	令和7年度	予算	当初予算
+kyushoku-keihi	shiga-hino-plans	data/fuhyo/fuhyo-r8.json	同じ数	学校給食事業	pillars[0] key=b056（学校給食事業）、b057（学校給食運営事業）の amount	令和8年度	予算	当初予算
+kyushoku-keihi	hino-town-docs	data/struct/hosei-maru.tsv	基準が違う数	学校給食事業	name=学校給食事業（kai r4-ippan-04、r5-ippan-01・07、r6-ippan-07・09、r7-ippan-03）、学校給食運営事業（r3-ippan-07、r5-ippan-03）	令和3〜7年度の補正の回	予算	その補正で増減した額で、事業の総額ではない
+jinko-nenrei	hino-dashboard	data/hino_age.csv	同じ数	年少人口	列「年少人口」「生産年齢人口」「老年人口」「高齢化率」、行のキー「年」	昭和50年〜令和2年	実績	
+jinko-nenrei	shiga-hino-plans	data/plans/midori.json	同じ数	年齢3区分別の人口（国勢調査、人）	tabs id=machi（tab6）block5 表（honpen p.25）。block10 は割合の推計（R7〜R32）	H2〜R2	実績	年齢不詳があるため3区分の和は人口と一致しない年がある（note）
+jinko-nenrei	shiga-hino-plans	data/plans/chiiki-fukushi4.json	同じ数	人口の推移（年齢3区分）	tabs id=genjo（tab1）block14 chart（honpen p.6。住民基本台帳10月1日）H28〜R2、block4 表「人口の年次推移（人）」H2〜R2、block5「年齢3区分別人口構造比の推移」H2〜R2	H2〜R2	実績	block4・5 は国勢調査（令和2年は住民基本台帳）。区分の字は「0～14歳」「15～64歳」「65歳以上」
+jinko-nenrei	shiga-hino-plans	data/plans/kaigo9.json	同じ数	人口の推移（表）	tabs id=genjo（tab1）block5 表（fold の題。honpen p.5）、block4 chart「年齢区分別の人口の推移」	H30〜R5（年度）	実績	区分は 0〜14歳・15〜39歳・40〜64歳・65歳以上ほかで、15〜64歳の行は無い。tab4 block5 に R6 以降の推計
+shinrin	shiga-hino-plans	data/plans/shinrin.json	同じ数	人工林面積	tabs id=summary block1 kpi_grid（honpen p.1。森林面積 6,100ha、人工林面積 1,703ha・人工林率27.9%）			時点の字が無い
+shinrin	shiga-hino-plans	data/plans/kokudoriyou.json	同じ数	森林の面積の目標	tabs id=summary block2 kpi_grid、id=mokuhyo（tab1）block2 表（honpen p.20。R3・R13）、id=genjo（tab5）block6 表の行「森林」（shiryo p.3。H23〜R2）	H23〜R2、R3、R13（目標）	実績／目標	森林の面積だけで、人工林は無い
+kessan-gaku	hino-context	teigi/atai.tsv	見つからない		suji=kessan の行（実際の支出額（認定こども園整備事業））。jotai「調べた範囲に見つからない」で atai は空			行はあるが値は無い。chu 欄に、決算の概要・決算審査意見書を「こども園整備」「基本構想策定」で探したとある
+jisshitsu-hiritsu	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	実質収支比率	key=jisshitsu-hiritsu（table soukatsu、単位％）	h27〜r6	実績	
+jisshitsu-hiritsu	hino-town-docs	data/struct/kessan-gaku.tsv	基準が違う数	jisshitsu	kai=h24-ippan〜r7-ippan、key=jisshitsu	h24〜r7	決算	実質収支の額で、比率ではない。単位は年度で違う（h24〜h28 万円、h29〜r1 百万円、r2〜r7 円）
+jisshitsu-hiritsu	hino-zaisei	data.js	同じ数	実質収支比率	BUDGET.kozo.shihyo.items key=jisshitsu-hiritsu	h27〜r6	実績	zaisei-shihyo.tsv から作ったもの
+shitei-kanri	hino-town-docs	data/struct/kansa-jiko.tsv	同じ数	町民会館指定管理料	doc=kansa-r7-20 n=1（92,008,000円。見出しのかっこ書き：令和6年度決算ベース）、doc=kansa-r7-18 n=1「グリム冒険の森指定管理料」（令和６年度指定管理料 9,100,000円）	令和6年度	決算	監査の事項に挙がった2施設だけ。委託料は kansa-r5-20「令和４年度体験型観光啓発及び新規開拓事業委託業務委託料」7,000,000円がある
+shitei-kanri	hino-zaisei	data.js	同じ数	町民会館指定管理料	BUDGET.kk.kansa.reports（doc kansa-r7-20・kansa-r7-18 の jiko）	令和6年度	決算	kansa-jiko.tsv と同じ値
+hoiku-moushikomi	shiga-hino-plans	data/plans/youho.json	同じ数	日野町の幼稚園・保育所等の定員、在籍数および施設の状況	tabs id=genjo（tab4）block2 表（honpen p.8。園ごと）、block8 表（保育所等。列「在籍人員 合計」）、block9 表（幼稚園。列「在籍人員」）、block6 chart「保育所入所者数と幼稚園入所者数の推移」	block8・9 は H22〜R6（年度）	実績	block2 は時点の字が無い
+hoiku-moushikomi	shiga-hino-plans	data/hyo/kodomo/honpen-p17.json	同じ数	各保育所・幼稚園・認定こども園の概要	hyo n=1（園ごとの定員・園児数。資料：子ども支援課（令和６年度４月１日・５月１日現在））、n=2「保育所の状況（全体）」（入所者数 2020年度〜2024年度）	令和6年度（n=1）、2020年度（R2）〜2024年度（R6）（n=2）	実績	
+hoiku-moushikomi	hino-context	teigi/atai.tsv	同じ数	zaiseki	suji=zaiseki（園児在籍数。施設ごと。doc:jigyo-shinkodomoen-kousou/14）	令和7年4月1日現在	実績	施設ごとの10行。利用率は無い
+hoiku-moushikomi	hino-dashboard	data/hino_childcare.csv	同じ数	在籍人員	列「定員」「在籍人員」、行のキー「年」	平成26年〜令和6年	実績	ファイルには保育所・認定こども園の字が無い（README に保育所・認定こども園とある）
+kasen-aigo	shiga-hino-plans	data/plans/sogo6.json	同じ数	河川愛護事業参加人数(人)	tabs id=mokuhyo（tab3）block47 表（honpen-04 p.26）	基準年度 R2（基準値(R2は見込み)）、目標値(R7)、目標値(R12)	基準値・目標値	R7 目標は 3,900（senryaku2 は 3,700）
+kasen-aigo	shiga-hino-plans	data/plans/senryaku2.json	同じ数	河川愛護事業参加人数	tabs id=kpi（tab3）block30 targets（honpen p.26-27）	base R2、target R7	基準値・目標値	
+kasen-aigo	shiga-hino-plans	data/plans/kankyo.json	同じ数	河川愛護事業参加人数（人）	tabs id=shihyo（tab2）block4 表（honpen p.56）	基準（R5・2023年度）、目標（R12・2030年度）	基準値・目標値	
+kasen-aigo	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	河川愛護事業参加人数	shihyo=河川愛護事業参加人数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1・2】、令和3〜7年度	実績／目標値	
+kofuzei-sochi	hino-context	teigi/atai.tsv	同じ数	juto	suji=juto（充当率 90）、suji=sochi（交付税の措置率 50）。それぞれ答弁（2026年3月9日）と国の資料（令和7年11月18日）の2行	資料の日付（2026年3月9日の答弁、国の資料（令和7年11月18日））	制度の率	公共施設等適正管理推進事業債の率だけ
+shorai-futan	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	将来負担比率	key=shorai-futan（soukatsu）。比べる値は hikaku-shorai-futan-tokai・-juni・-zenkoku・-ken、早期健全化基準は soki-shorai-futan	h27〜r6	実績	name の字の頭に全角の空白がある
+shorai-futan	hino-zaisei	data.js	同じ数	将来負担比率	BUDGET.kozo.shihyo.items key=shorai-futan（cmp に全国平均・滋賀県平均・類似団体内順位）、BUDGET.kk.kenzenka.items key=shorai-futan（r3〜r6）	h27〜r6	実績	
+shorai-futan	hino-dashboard	data/hino_finance_index.csv	同じ数	将来負担比率	列「将来負担比率」、行のキー「年度」	令和4年度〜令和6年度	実績	
+fukushi-iryo	shiga-hino-plans	data/plans/jisshi.json	基準が違う数	県単独福祉医療費助成事業	tabs id=hito（tab1）block5 programs「分野① 子ども・子育て」items key=e001（県単独）・e002（町単独福祉医療費助成事業）の cost「概算事業費」	R8〜R10	概算事業費	3年分の概算の額（千円）。対象は desc の文
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r3.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001（県単独）・b002（町単独福祉医療費助成事業）の amount	令和3年度	予算	当初予算。対象は desc の文
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r4.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001・b002 の amount	令和4年度	予算	当初予算
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r5.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001・b002 の amount	令和5年度	予算	当初予算
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r6.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001・b002 の amount	令和6年度	予算	当初予算
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r7.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001・b002 の amount	令和7年度	予算	当初予算
+fukushi-iryo	shiga-hino-plans	data/fuhyo/fuhyo-r8.json	同じ数	県単独福祉医療費助成事業	pillars[0] key=b001・b002 の amount	令和8年度	予算	当初予算
+fukushi-iryo	hino-town-docs	data/struct/hosei-maru.tsv	基準が違う数	町単独福祉医療費助成事業	name=県単独福祉医療費助成事業（kai r5-ippan-04 m006）、町単独福祉医療費助成事業（r5-ippan-04 m007、r8-ippan-01 m002）	令和5年度・令和8年度の補正の回	予算	その補正で増減した額で、事業の総額ではない
+keijo-shushi	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	経常収支比率	key=keijo（soukatsu）。keijo-1「　　(※1)」は別の算定。比べる値は hikaku-keijo-tokai・-juni・-zenkoku・-ken	h27〜r6	実績	
+keijo-shushi	hino-zaisei	data.js	同じ数	経常収支比率	BUDGET.kozo.shihyo.items key=keijo（cmp に全国平均・滋賀県平均・類似団体内順位）	h27〜r6	実績	
+keijo-shushi	hino-dashboard	data/hino_finance_index.csv	同じ数	経常収支比率	列「経常収支比率」、行のキー「年度」	令和4年度〜令和6年度	実績	
+keijo-shushi	shiga-hino-plans	data/plans/sogo6.json	同じ数	経常収支比率の推移	tabs id=suishin（tab5）block14 chart bars（honpen-06 p.5）	H12〜R1（H12・H15・H18・H21・H24〜R1）	実績	年か年度かの字は無い
+shussei-nendo	shiga-hino-plans	data/plans/youho.json	基準が違う数	出生数の推移	tabs id=genjo（tab4）block7 chart bars（honpen p.7）	H24〜R6	実績	年度の字が無い（ラベル H24〜H31、R2〜R6）。H26・H27 の値は hino_vital_stats.csv の年次の値と同じ。年度の出生数は senryaku2.json tab4 block23 の表「出生数（住民基本台帳）」（見出し「年度」、H27〜R1）にある
+hoikushi	shiga-hino-plans	data/plans/youho.json	同じ数	日野町の保育士(正規職員)の採用者数の推移	tabs id=genjo（tab4）block12 表（honpen p.8）、block8 表の列「保育士職員数 合計」「保育士職員数 公立」「保育士職員数 私立」、block9 表の列「幼稚園教諭職員数」（honpen p.7）	採用者数 R元年度〜R7年度、職員数 H22〜R6	実績	職員数はフルタイム・パートタイムを含む延べ人数（note）。不足の数は無い
+jinko-tenbo	shiga-hino-plans	data/plans/senryaku2.json	同じ数	将来展望人口（めざす人口）	tabs id=summary block3 kpi_grid、id=jinko（tab1）block9 kpi_grid「将来展望人口」、block11 chart「日野町の人口の将来展望」（honpen p.7-8）	令和7（2025）〜令和42（2060）	目標（将来展望）	R12 に19,500人、R42 に16,000人の維持。chart の R12 は 19,799
+jinko-tenbo	shiga-hino-plans	data/plans/midori.json	同じ数	将来展望人口（第6次日野町総合計画）	tabs id=machi（tab6）block9 chart line「将来人口推計」（honpen p.26）	R7〜R32	目標（将来展望）	
+jinko-tenbo	shiga-hino-plans	data/plans/kokyo-kanri.json	同じ数	R12（将来展望）	tabs id=zaisei（tab2）block1 表（honpen p.4）	R12・R42	目標（将来展望）	将来展望人口は第6次日野町総合計画による（note）
+kensui	shiga-hino-plans	data/plans/suido2.json	基準が違う数	平成29年度費用内訳	tabs id=keiei（tab4）block7 chart rank_bars（honpen p.29）の行「受水費」	平成29年度	決算	費用に占める受水費の割合（％）で、受水費の額・契約水量・受水量は無い
+shokuin-ido	shiga-hino-plans	data/plans/tokutei-jigyo.json	同じ数	女性職員の採用割合（令和6年度）	tabs id=genjo（tab4）block4 表（honpen p.4。合計（人）の行）、id=suii（tab5）block5〜15 表（H28.7〜R8.7 公表。行「女性職員の採用割合」の合計（人））	平成26年4月1日付け〜令和7年4月1日付け採用者	実績	採用者数だけ（女性割合の表の合計の欄）。退職・休職・年齢構成は plans には無い
+shokuin-ido	shiga-hino-plans	data/hyo/tokutei-jigyo/honpen-p4.json	同じ数	●女性職員の採用割合（令和６年度）	hyo n=1（採用）、n=3「離職率（令和６年度）」（職員数・離職者数）、n=4「離職者の年代別割合（令和６年度）」	令和6年度	実績	入力の「data/hyo/tokutei-jigyo/」のうち採用の表のあるページ。離職者数（退職）の表もこのページにある。病気休職の数は無い
+gyakutai	shiga-hino-plans	data/plans/youho.json	同じ数	児童虐待相談件数(件)	tabs id=katei（tab6）block7 表（honpen p.12。行「合計」「新規」「継続」と種別）	R1〜R5	実績	新規の行がある
+gyakutai	shiga-hino-plans	data/hyo/kodomo/honpen-p14.json	同じ数	（６）児童虐待相談件数	hyo n=3（ue_no_midashi「（６）児童虐待相談件数」。行「合計」、新規／継続「新規」、虐待種別）	2019年度（R1）〜2023年度（R5）	実績	資料：子ども支援課（各年度３月末現在）
+kaigo-jinzai	shiga-hino-plans	data/plans/kaigo9.json	基準が違う数	【事業所調査】介護職員の数は適切か	tabs id=chosa（tab2）block33 chart rank_bars（honpen p.15。n=9）	令和5年の調査	実績	事業所数で数えた回答の分布で、介護職員の人数・不足の人数ではない。ほかに「介護職員初任者研修の受講者数」（tab3 block18、tab6 block9）
+koreika	hino-dashboard	data/hino_age.csv	同じ数	高齢化率	列「高齢化率」、行のキー「年」	昭和50年〜令和2年	実績	国勢調査の字はファイルに無い
+koreika	shiga-hino-plans	data/plans/chiiki-fukushi4.json	同じ数	高齢化率の推移	tabs id=genjo（tab1）block15 chart line（honpen p.6。資料：各年住民基本台帳（10月1日））、id=summary block3 kpi_grid「高齢化率」R2.10.1	H28〜R2	実績	
+koreika	shiga-hino-plans	data/plans/kaigo9.json	同じ数	65歳以上の割合（%）	tabs id=genjo（tab1）block5 表「人口の推移（表）」の行（honpen p.5）、id=summary block3 kpi_grid「高齢化率」R5年度、block17 chart「高齢化率の県内比較（令和2年）」（国勢調査）	H30〜R5（年度）、令和2年（県内比較）	実績	県内比較のグラフは国勢調査で、全国・滋賀県・ほかの市町の値もある
+suido-ryokin	shiga-hino-plans	data/plans/suido2.json	同じ数	給水原価	tabs id=keiei（tab4）block12 表（honpen p.30。上水道事業。行「料金回収率」「給水原価」、列 類似団体 H29）、block15 表（honpen p.31。平子・熊野地区簡易水道事業）	H27〜H29	決算	給水原価・料金回収率だけ。料金の額、県内市町との比べ、改定、供給単価は無い
+suido-ryokin	shiga-hino-plans	data/hyo/suido2/honpen-p34.json	同じ数	① 上水道事業の経営比較分析	hyo n=1（ue_no_midashi。行「料金回収率」「給水原価」ほか）	H27〜H29、類似団体 H29	決算	入力の「data/hyo/suido2/」のうちの1つ。簡易水道は honpen-p35.json「② 平子・熊野地区簡易水道事業の経営比較分析」
+chiseki-chiku	shiga-hino-plans	data/plans/kyojin.json	同じ数	地籍調査実施地区数	tabs id=kpi（tab4）block4 targets、block7 表「個別・横断的施策分野別重要業績指標（KPI）一覧」（honpen p.40-41）、block10 表「前の計画の重要業績指標（KPI）一覧」	現況 R6、目標 R11（前の計画は R1・R6）	実績／目標	
+jutaku-tokei	shiga-hino-plans	data/plans/jyuseikatsu.json	同じ数	空き家 総数	tabs id=jutaku（tab2）block3 表（honpen p.25。行「住宅数」「空き家 総数」ほか。資料：住宅・土地統計調査）	平成15年〜平成30年	実績	空き家率の行は無い（住宅数と空き家数）
+keikaku-anketo	shiga-hino-plans	data/plans/kankyo.json	同じ数	★（町民アンケート）自然環境が10年前に比べて良くなったと回答した人の割合（％）	tabs id=shihyo（tab2）block4 表（honpen p.56）、block8 表「★（町民アンケート）日野町での暮らしに満足している人の割合（％）」（honpen p.69）	基準（R5・2023年度）、目標（R12・2030年度）	基準値・目標値	調査の年の字は無い（基準の年度 R5 だけ）
+kogyo-danchi	shiga-hino-plans	data/plans/sogo6.json	同じ数	企業用地区画数(件)	tabs id=mokuhyo（tab3）block28 表（honpen-04 p.8）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	目標値は「｢基準値+0件｣」「｢基準値+8件｣」の字。面積・価格は無い
+shakai-zogen	hino-dashboard	data/hino_vital_stats.csv	同じ数	社会増加	列「転入」「転出」「社会増加」、行のキー「年次」	平成26年〜令和6年	実績	月ごとの値は無い
+shakai-zogen	shiga-hino-plans	data/plans/kokudoriyou.json	同じ数	社会動態	tabs id=kurashi（tab6）block7 表（shiryo p.16。行「社会動態」。出典：住民基本台帳（資料編による））	H23〜R2	実績	社会増減だけで、転入・転出の数は無い。年か年度かの字は無い
+toshokan	hino-dashboard	data/hino_library.csv	同じ数	来館者数	列「来館者数」「利用冊数」、行のキー「年度」	平成30年度〜令和6年度	実績	貸出冊数ではなく「利用冊数」の字
+toshokan	shiga-hino-plans	data/plans/sogo6.json	同じ数	利用者1人当たりの年間貸出数(冊)	tabs id=mokuhyo（tab3）block13 表（honpen-03 p.15。行「利用者1人当たりの年間貸出数(冊)」「図書館を利用(貸出)した町民の割合(%)」「幼保・学校への貸出冊数(冊)」）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	「幼保・学校への貸出冊数」は団体への貸出で、町全体の貸出冊数とは別
+toshokan	hino-town-docs	data/struct/senryaku-kpi.tsv	基準が違う数	図書館を利用（貸出）した町民の割合	shihyo=図書館を利用（貸出）した町民の割合（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	町民に占める利用者の割合（％）で、来館者数・貸出冊数ではない
+bosai-app	shiga-hino-plans	data/plans/kyojin.json	同じ数	防災アプリ登録者数	tabs id=kpi（tab4）block7 表「個別・横断的施策分野別重要業績指標（KPI）一覧」（honpen p.40-41）	現況 R5	実績	目標は空（指標の目標は全世帯 R11、note）。同じ表にひのメール・戸別受信機の行もある
+gesuido-shisetsu	shiga-hino-plans	data/plans/kokyo-kanri.json	同じ数	下水道管路（総延長）	tabs id=genjo（tab1）block12 表（honpen p.11-13。行「下水道管路（総延長）」「下水道施設（農業集落排水処理施設）」）	令和2年度末時点（note）	実績	材質・資産の額は無い
+gesuido-shisetsu	shiga-hino-plans	data/plans/kyojin.json	文字だけ	下水道施設の防災対策の推進	tabs id=jigyo（tab5）block6 表（honpen p.42。事業名・事業期間・担当部署）			事業の一覧で、施設の数・延長の値は無い。入力の説明の「防災対策の指標」は KPI の表に無い
+iryohi@soto	shiga-hino-plans	data/plans/kenko-shokuiku4.json	同じ数	1人当たり療養諸費費用額（国民健康保険）（円）	tabs id=genjo（tab1）block19 表（honpen p.14。列 日野町・東近江圏域・滋賀県）	平成25年〜平成30年	実績	国保の療養諸費。全国の値・医療費総額・後期高齢者医療は無い
+kouki-koreisha	shiga-hino-plans	data/plans/kaigo9.json	同じ数	75歳以上の人口	tabs id=summary block3 kpi_grid（R5年度 3,531人）、id=genjo（tab1）block4 chart「年齢区分別の人口の推移」の系列「後期高齢者（75歳以上）」、id=service（tab4）block6 表の行「75歳以上（人）」（honpen p.48）	H30〜R5（実績）、R6〜R22（推計）	実績／推計	tab4 block6 は R3〜R5 実績、R6 以降推計（各年度10月1日）
+kouki-koreisha	hino-dashboard	data/hino_nursing_care.csv	基準が違う数	後期高齢者	列「後期高齢者」、行のキー「年度」	令和2年度〜令和6年度	実績	介護保険の第1号被保険者のうちの後期高齢者（README）で、住民基本台帳の75歳以上人口とは対象が違うことがある
+ruiji	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	人口1,000人当たり職員数 類似団体内順位	table=hikaku の行（財政力指数・経常収支比率・人口1,000人当たり職員数・実質公債費比率・将来負担比率・ラスパイレス指数・人口1人当たり人件費・物件費等決算額の、tokai・juni・zenkoku・ken）	h27〜r6	実績	ラスパイレス指数は全国市平均・全国町村平均
+ruiji	hino-zaisei	data.js	同じ数	類似団体内順位	BUDGET.kozo.shihyo.items の cmp（全国平均・滋賀県平均・類似団体内順位）	h27〜r6	実績	財政力指数・経常収支比率・実質公債費比率・将来負担比率など。職員数・ラスパイレス指数の比べは見当たらない
+shuno-zei	shiga-hino-plans	data/plans/sogo6.json	同じ数	町税収納率(現年度分)(%)	tabs id=mokuhyo（tab3）block74 表（honpen-05 p.26。行「町税収納率(滞納繰越分)(%)」もある）	基準年度 R1、目標値(R7)、目標値(R12)	基準値・目標値	
+shuno-zei	hino-town-docs	data/text/kansa-r5-03.txt	文字だけ	現年課税分の合計収納	「６．監 査 の 結 果」の段落（令和４年度の現年課税分の合計収納率 99.12％）	令和4年度	実績	行の折り返しで「収納⏎率」と切れている
+shuno-zei	hino-town-docs	data/text/kansa-r6-03.txt	文字だけ	現年課税分の合計収納率が	「６．監 査 の 結 果」の段落（令和５年度の現年課税分の合計収納率 99.13％）	令和5年度	実績	
+shuno-zei	hino-town-docs	data/text/kessan-r4-ikensho.txt	見つからない		「町税の収納状況」の表と本文			「収納率」で探した。町税の収納率の値は無く、表は決算額と構成比。国民健康保険税（87.06％）と介護保険料（99.12％）の収納率はある
+shuno-zei	hino-town-docs	data/text/kessan-r6-ikensho.txt	見つからない		「町税の収納状況」の表と本文			「収納率」で探した。町税の収納率の値は無く、国民健康保険税（86.8％）と介護保険料（99.14％）の収納率だけ
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r3.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b065 の amount	令和3年度	予算	
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r4.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b070 の amount	令和4年度	予算	
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r5.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b075 の amount	令和5年度	予算	
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r6.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b076 の amount	令和6年度	予算	
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r7.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b078 の amount	令和7年度	予算	
+a-319	shiga-hino-plans	data/fuhyo/fuhyo-r8.json	同じ数	多面的機能支払交付金事業	pillars[1] key=b077 の amount	令和8年度	予算	
+a-319	shiga-hino-plans	data/plans/jisshi.json	基準が違う数	多面的機能支払交付金事業	tabs id=shigoto（tab2）block5 programs「分野⑨ 農業」items key=e067 の cost「概算事業費」	R8〜R10	概算事業費	3年分の概算の額。支出額（決算）は無い
+a-319	hino-zaisei	data.js	同じ数	多面的機能支払交付金事業	BUDGET.items（name=多面的機能支払交付金事業、fy 3〜8）	令和3〜8年度	予算	附表から作ったもの
+chika	shiga-hino-plans	data/plans/jyuseikatsu.json	同じ数	滋賀日野-1	tabs id=jutaku（tab2）block33 表（地価公示。標準地番号 滋賀日野-1〜9-1。honpen p.39）、block34 表（滋賀県地価調査。基準地番号）	平成30年〜令和4年	実績	価格は1㎡当りの円。地価公示は各年1月1日、地価調査は各年7月1日
+hinomail	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	「日野め～る」の登録者数	shihyo=「日野め～る」の登録者数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R2】、令和3〜7年度	実績／目標値	入力の説明の字「日野め〜る」（〜 U+301C）は、ファイルでは「日野め～る」（～ U+FF5E）
+hinomail	shiga-hino-plans	data/plans/senryaku2.json	同じ数	「日野め～る」の登録者数	tabs id=kpi（tab3）block22 targets（honpen p.21-22）	base R2、target R7	基準値・目標値	
+hinomail	shiga-hino-plans	data/plans/sogo6.json	同じ数	「日野め～る」の登録者数(人)	tabs id=mokuhyo（tab3）block64 表（honpen-05 p.16）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	
+hinomail	hino-senryaku-kensho	kensho.json	同じ数	「日野め～る」の登録者数	取り組み の成果指標（指標名「「日野め～る」の登録者数」）	基準値【R2】、R3〜R7	実績／目標	LINE・SNS の登録者数は無い
+kigyo-ricchi	shiga-hino-plans	data/plans/sogo6.json	同じ数	新規企業立地数(件)	tabs id=mokuhyo（tab3）block28 表（honpen-04 p.8）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	目標値は「｢基準値+2件｣」「｢基準値+5件｣」の字
+kigyo-ricchi	shiga-hino-plans	data/plans/senryaku2.json	同じ数	新規企業立地数	tabs id=kpi（tab3）block15 targets（honpen p.17-19）	base R2、target R7	基準値・目標値	
+kigyo-ricchi	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	新規企業立地数	shihyo=新規企業立地数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R2】、令和3〜7年度	実績／目標値	
+kominkan	shiga-hino-plans	data/plans/sogo6.json	同じ数	公民館利用者数(人)	tabs id=mokuhyo（tab3）block11 表（honpen-03 p.13）、block67 表（honpen-05 p.18。R1・R7・R12）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	同じ指標が2か所にある
+kominkan	shiga-hino-plans	data/plans/senryaku2.json	同じ数	公民館利用者数	tabs id=kpi（tab3）block11 targets（honpen p.15-16）、block26 targets（honpen p.23-24）	base R1、target R7	基準値・目標値	同じ指標が2か所にある
+kominkan	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	公民館利用者数	shihyo=公民館利用者数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	地区公民館と中央公民館の別は無い
+mokuteki-hi	hino-town-docs	data/struct/zaisei-futsu.tsv	同じ数	民生費	key=mokuteki-001（議会費）〜（目的別）。col=gaku「決算額 (A)」・kosei「構成比」ほか	h27〜r6	決算	普通会計
+mokuteki-hi	hino-town-docs	data/struct/kessan-uchiwake.tsv	同じ数	mokuteki	group=mokuteki の行（name 民生費ほか。value 万円、ratio）	h24〜h28（kai h24-ippan〜h28-ippan）	決算	一般会計の決算の概要の円グラフの項目。h27・h28 は9項目、h24〜h26 は12項目。r2 以降の目的別の行は無い
+mokuteki-hi	hino-town-docs	data/struct/hosei-kan.tsv	基準が違う数	民 生 費	key=out-01（議 会 費）〜out-13、out-total（kai r3-ippan-01〜r8-ippan-04）。列 tosho・mae・hosei・hoseigo	令和3〜8年度の補正の回	予算	補正予算の資料の款の歳出（予算）で、決算ではない。name の字は1字ずつ空白をはさむ
+zaimu-shorui	hino-town-docs	data/struct/kotei-shisan.tsv	基準が違う数	gensho_ruikei	doc=zaisei-r6-kotei の行（資産ごと。列 shutoku_kagaku・gensho_ruikei・kimatsu）	令和6年度末	実績	固定資産台帳の資産ごとの額で、財務書類の指標（純資産比率など）や負債は無い
+zaimu-shorui	hino-shisan	data.js	同じ数	統一的な基準に基づく令和6年度財務書類4表（一般会計・全体・連結）	SHISAN.meisai（附属明細書の有形固定資産の額と台帳の和の照合）、SHISAN.rate.gaiyou（有形固定資産減価償却率 令和3〜6年度）	令和6年度（rate.gaiyou は令和3〜6年度）	実績	有形固定資産の額と減価償却累計額だけ。純資産比率・負債は無い
+zaimu-shorui	hino-town-docs	data/text/zaisei-h28-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成28年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-h29-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成28〜29年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-h30-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成28〜30年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r1-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成28年度〜令和元年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r2-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成29年度〜令和２年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r3-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	平成30年度〜令和３年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r4-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	令和元年度〜令和４年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r5-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	令和２〜５年度	実績	財務書類の概要の文字
+zaimu-shorui	hino-town-docs	data/text/zaisei-r6-zaimu-gaiyou.txt	文字だけ	純資産比率	「純資産比率」の段（算式・数値）	令和３〜６年度	実績	財務書類の概要の文字
+genka-shokyaku	shiga-hino-plans	data/plans/kokyo-kanri.json	同じ数	有形固定資産減価償却率の推移	tabs id=zaisei（tab2）block6 chart line（honpen p.6）、id=summary block2 kpi_grid「有形固定資産減価償却率」R元年度	H28〜R元	実績	類似団体内の順位、全国平均・滋賀県内団体平均は note の文
+genka-shokyaku	hino-shisan	data.js	同じ数	gaiyou	SHISAN.rate.gaiyou（令和3年度〜令和6年度。財務書類の概要 21ページの値）、SHISAN.rate（台帳から数えた ruikei・kimatsu）	令和3年度〜令和6年度	実績	台帳から計算した率は値として持たず、減価償却累計額などの和を持つ
+genka-shokyaku	hino-town-docs	data/text/zaisei-h28-zaimu-gaiyou.txt	文字だけ	減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成28年度	実績	財務書類の概要の文字。h28 は「有形固定資産」と「減価償却率」の間に改行がある
+genka-shokyaku	hino-town-docs	data/text/zaisei-h29-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成28〜29年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-h30-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成28〜30年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r1-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成28年度〜令和元年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r2-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成29年度〜令和２年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r3-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	平成30年度〜令和３年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r4-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	令和元年度〜令和４年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r5-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	令和２〜５年度	実績	財務書類の概要の文字
+genka-shokyaku	hino-town-docs	data/text/zaisei-r6-zaimu-gaiyou.txt	文字だけ	有形固定資産減価償却率	「有形固定資産減価償却率」の段（算式・数値）	令和３〜６年度	実績	財務書類の概要の文字
+hyojun-zaisei	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	標準財政規模	key=hyojun（soukatsu、千円）	h27〜r6	実績	
+kurikoshi	hino-town-docs	data/struct/hosei-jiko.tsv	同じ数	kurikoshi	kind=kurikoshi の行（103行。kai r3-ippan-07〜r7-ippan-09、r3-noshu-01、r4-noshu-03）	令和3〜7年度の補正の回	予算	繰越明許費の補正予算で定めた額（上限）で、実際に繰り越した額ではない。事故繰越は無い
+kurikoshi	hino-context	teigi/atai.tsv	同じ数	kurikoshi	suji=kurikoshi（認定こども園整備事業 令和7年度12月補正・3月補正 27,500、日野町認定こども園整備基本構想策定委託業務 令和6年度3月補正 15,840）	令和6年度・令和7年度	予算	認定こども園の事業の3行だけ
+fujohi	hino-town-docs	data/struct/zaisei-futsu.tsv	同じ数	扶助費	key=seishitsu-004（name「　扶助費」。col gaku 決算額・kosei 構成比・ippan・keijo・keijo_hiritsu）	h27〜r6	決算	普通会計
+fujohi	hino-town-docs	data/struct/kessan-uchiwake.tsv	同じ数	扶助費	group=seishitsu、name=扶助費（kai h27-ippan・h28-ippan、r2-ippan〜r6-ippan。万円）	h27・h28、r2〜r6	決算	一般会計の決算の概要
+fujohi	shiga-hino-plans	data/plans/sogo6.json	同じ数	義務的経費の傾向	tabs id=suishin（tab5）block10 chart stacked_bars（honpen-06 p.4。系列「扶助費」、単位 千万円）	H12〜R1（H12・H15・H18・H21・H24〜R1）	実績	年か年度かの字は無い
+tannendo-shushi	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	単年度収支	key=tannendo（単年度収支）、key=jisshitsu-tannendo（実質単年度収支）。soukatsu、千円	h27〜r6	実績	
+rinzai	hino-town-docs	data/struct/hosei-kan.tsv	同じ数	うち臨時財政対策債	key=in-22-u（kai r3-ippan-01〜r8-ippan-04。列 tosho・mae・hosei・hoseigo）	令和3〜8年度の補正の回	予算	発行額の予算。残高は無い
+rinzai	hino-town-docs	data/struct/hosei-jiko.tsv	同じ数	臨時財政対策債	kind=chihosai、name=臨時財政対策債（kai r3-ippan-04・10、r4-ippan-05、r5-ippan-03・08、r6-ippan-05・10）	令和3〜6年度の補正の回	予算	地方債の補正（変更・廃止）の額
+rinzai	hino-town-docs	data/struct/zaisei-futsu.tsv	同じ数	うち臨時財政対策債	key=sainyu-031（name「　うち臨時財政対策債」。col gaku 決算額・kosei 構成比）	h27〜r6	決算	普通会計の歳入（発行額）。残高は無い
+tabako-zei	hino-town-docs	data/struct/zaisei-futsu.tsv	同じ数	市町村たばこ税	key=chihozei-011（name「　　市町村たばこ税」。col gaku 収入済額・kosei 構成比・choka 超過課税分）	h27〜r6	決算	見込みの額は無い。決算審査意見書の文字（kessan-r4-ikensho など）にも町たばこ税の額がある
+tabako-zei	hino-dashboard	data/hino_tobacco.csv	基準が違う数	消費量	列「消費量」、行のキー「年度」	令和2年度〜令和6年度	実績	たばこの消費量（千本。README）で、税収の額ではない
+toshi-keihi	hino-town-docs	data/struct/kessan-uchiwake.tsv	同じ数	普通建設事業費	group=seishitsu、name=普通建設事業費（kai r2-ippan〜r6-ippan）。name=投資的経費（h27 は group=seishitsu、h28・r2〜r6 は group=seishitsu-naka）。万円	h27・h28、r2〜r6	決算	一般会計の決算の概要。普通建設事業費の行は r2〜r6 だけ
+toshi-keihi	hino-town-docs	data/struct/zaisei-futsu.tsv	同じ数	普通建設事業費	key=seishitsu-021（普通建設事業費）、key=seishitsu-019（投資的経費計）。col gaku 決算額・kosei 構成比・ippan	h27〜r6	決算	普通会計
+satellite	shiga-hino-plans	data/plans/senryaku2.json	同じ数	サテライトオフィス等施設を利用する企業の数（累計）	tabs id=kpi（tab3）block15 targets（honpen p.17-19。「サテライトオフィス等の設置」base R2 0件・target R7 1件、「サテライトオフィス等施設を利用する企業の数（累計）」base R2 0・target R7 6）、id=susume（tab5）block23 表（r6-3taisyouhyou p.1）	base R2、target R7	基準値・目標値	
+satellite	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	サテライトオフィス等施設を利用する企業の増加数	shihyo=サテライトオフィス等の設置（doc hyoka-r3〜r7。実績は令和3・4年度）、shihyo=サテライトオフィス等施設を利用する企業の増加数（doc hyoka-r5〜r7。実績は令和5〜7年度）	基準値【R2】、令和3〜7年度	実績／目標値	指標名は senryaku2.json の「…企業の数（累計）」と違い「…企業の増加数」
+sports	shiga-hino-plans	data/plans/senryaku2.json	同じ数	ミニスポーツ教室参加者数	tabs id=kpi（tab3）block8 targets（honpen p.14-15）	base R1、target R7	基準値・目標値	参加する子どもの割合は無い
+sports	shiga-hino-plans	data/plans/sogo6.json	同じ数	ミニスポーツ教室参加者数(人)	tabs id=mokuhyo（tab3）block9 表（honpen-03 p.11）、block11 表（honpen-03 p.13）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	同じ指標が2か所にある
+sports	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	ミニスポーツ教室参加者数	shihyo=ミニスポーツ教室参加者数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	
+a-356	shiga-hino-plans	data/plans/senryaku2.json	同じ数	定住に関する相談件数	tabs id=kpi（tab3）block22 targets（honpen p.21-22）	base R1、target R7	基準値・目標値	R7 目標は 27（sogo6 は R7 25・R12 30）
+a-356	shiga-hino-plans	data/plans/sogo6.json	同じ数	定住に関する相談件数(件)	tabs id=mokuhyo（tab3）block69 表（honpen-05 p.20）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	
+a-356	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	定住に関する相談件数	shihyo=定住に関する相談件数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	
+chiiki-hokatsu	shiga-hino-plans	data/plans/kaigo9.json	同じ数	高齢者への相談対応件数	tabs id=shisaku（tab3）block10 targets（honpen p.33。base R4 1,271・target R8 1,600）、id=hyoka（tab6）block9 表「地域包括支援センターによる高齢者への訪問相談件数（年間）【総合計画共通】」（R2現状値・R5目標値・R4実績）	R2、R4、R5（目標）、R8（目標）	実績／目標値	入力の説明の「40指標の達成度」の表は R5目標値 1,640 で、R8目標 1,600 は tab3 の targets にある
+chiiki-hokatsu	shiga-hino-plans	data/hyo/kaigo9/honpen-p25.json	同じ数	地域包括支援センターによる高齢者への訪問相談件数（年間）【総合計画共通】	hyo n=1（ue_no_midashi「【参考：指標の達成度一覧】」）の行	R2現状値・R5目標値・R4実績の欄	実績／目標値	このページに R8 の目標は無い
+chiiki-hokatsu	shiga-hino-plans	data/plans/sogo6.json	同じ数	高齢者への相談対応件数(件)	tabs id=mokuhyo（tab3）block41 表（honpen-04 p.20）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	
+jumyo@soto	shiga-hino-plans	data/plans/kenko-shokuiku4.json	同じ数	平均寿命（平成27年）（歳）	tabs id=genjo（tab1）block9 表（列 日野町・滋賀県・全国）、block10 表「平均寿命と平均自立期間（平成27年）」、block8 kpi_grid（honpen p.6）	平成27年	実績	平均自立期間は日野町の値だけ（県・全国の値は無い）
+kinkyu-tsuho	shiga-hino-plans	data/plans/kaigo9.json	同じ数	緊急通報システムの設置数	tabs id=shisaku（tab3）block14 targets（honpen p.37）	base R4、target R8	実績／目標値	設置数（件）。利用者数は無い
+shogai-techo	shiga-hino-plans	data/hyo/shogai-keikaku/honpen-p15.json	同じ数	■障害者手帳所持者数の推移	hyo n=1（graph）	平成29年度〜令和４年度	実績	各年度末。n=2 は総人口に占める割合
+shogai-techo	shiga-hino-plans	data/plans/shogai-keikaku.json	同じ数	障害者手帳所持者数の推移	tabs id=genjo（tab1）block4 chart stacked_bars（honpen p.7）、id=summary block1 kpi_grid	H29〜R4（各年度末）	実績	
+shogai-techo	shiga-hino-plans	data/hyo/shogai-fukushi7/honpen-p7.json	同じ数	■日野町の障害者手帳所持者数	hyo n=1（等級別）	令和２年度〜令和４年度	実績	
+a-212	shiga-hino-plans	data/plans/kyojin.json	同じ数	上水道管路の耐震化率	tabs id=summary block3・id=kpi（tab4）block4 targets、block7 表（R5 6.4・R10 11.9）、block10 表「前の計画の重要業績指標（KPI）一覧」（H29 1.7・R10 11.9）	現況 R5（前の計画 H29）、目標 R10	実績／目標	
+a-212	shiga-hino-plans	data/plans/suido2.json	同じ数	管路の耐震化率	tabs id=summary block4 targets（honpen p.46-48。base H29年度末 1.7、target R10年度 11.9。「基幹管路耐震化率」もある）、id=shihyo（tab5）block10 表「施設整備での事故災害対策についてのPI」（管路の耐震化率＊(B605) H26〜H28）	H26〜H29年度末、R10年度（目標）	実績／目標	水道用ポリエチレン管を含む（note）
+hinoeki	hino-dashboard	data/hino_railway.csv	同じ数	乗降客数	列「乗降客数」、行のキー「年度」	令和2年度〜令和6年度	実績	駅名の字はファイルに無い（README に近江鉄道日野駅とある）
+hinoeki	shiga-hino-plans	data/plans/koutsu.json	同じ数	①近江鉄道線日野駅利用者数	tabs id=mokuhyo（tab6）block3 表「表15」（honpen p.42）、id=summary block4 targets、id=genjo（tab2）block7 chart「近江鉄道日野駅乗降客数の推移（年度）」（定期・定期外。honpen p.14）	現状値 令和4年度、目標値（令和10年度）、chart H26〜R4	実績／目標値	
+hinoeki	shiga-hino-plans	data/plans/kankyo.json	同じ数	近江鉄道線日野駅	tabs id=shihyo（tab2）block2 表（honpen p.51。「地域公共交通の年間利用者数」の内訳の行）	基準（R5・2023年度）、目標（R12・2030年度）	基準値・目標値	行の名前の頭に全角の空白がある
+nippachi	shiga-hino-plans	data/plans/koutsu.json	同じ数	①近江鉄道バス日八線利用者数	tabs id=mokuhyo（tab6）block3 表「表15」（honpen p.42。現状値 令和4年度 198,786）、id=summary block4 targets、id=genjo（tab2）block10 chart「近江鉄道バス日八線乗客数の推移（年度）」（H28〜R4。R4 は 207,435）	現状値 令和4年度、目標値（令和10年度）、chart H28〜R4	実績／目標値	chart の各年度は前年10月1日〜9月30日の集計。R4 の値が表15 と違う（note に原典に説明なしとある）
+nippachi	shiga-hino-plans	data/plans/kankyo.json	同じ数	近江鉄道バス日八線	tabs id=shihyo（tab2）block2 表（honpen p.51）	基準（R5・2023年度）、目標（R12・2030年度）	基準値・目標値	行の名前の頭に全角の空白がある
+nippachi	shiga-hino-plans	data/plans/sogo6.json	同じ数	「近江バス(日八線)」の利用者数(人)	tabs id=mokuhyo（tab3）block56 表（honpen-05 p.8）	基準年度 R1、目標値(R7)、目標値(R12)	基準値・目標値	
+a-262	shiga-hino-plans	data/plans/koutsu.json	同じ数	③近江鉄道バス日八線の収支率	tabs id=mokuhyo（tab6）block3 表「表15」（honpen p.42。③日八線・日野町営バス・ＡＩオンデマンド交通の収支率）	現状値 令和4年度（ＡＩオンデマンド交通は令和5年度）、目標値（令和10年度）	実績／目標値	
+a-359	shiga-hino-plans	data/plans/kankyo.json	同じ数	家庭エコ診断の受診件数（件）	tabs id=shihyo（tab2）block2 表（honpen p.51）	基準（R5・2023年度）は「―」、目標（R12・2030年度）	目標値	基準値は「―」で値が無い
+co2	shiga-hino-plans	data/plans/kankyo.json	同じ数	★二酸化炭素（CO2）排出量の削減量（2013年比・％削減）	tabs id=shihyo（tab2）block2 表（honpen p.51）	基準（R5・2023年度）、目標（R12・2030年度）	基準値・目標値	削減率だけで、排出量（t-CO2）は無い
+hotei-koyoritsu	shiga-hino-plans	data/plans/katsuyaku-cho.json	同じ数	第2期計画で上回ることを目標とした法定雇用率（町長部局と教育委員会部局の合算）	tabs id=mokuhyo（tab1）block6 kpi_grid（honpen p.1）	目標の基準日 R7.6.1	目標	
+hotei-koyoritsu	shiga-hino-plans	data/plans/katsuyaku-kyo.json	同じ数	目標とする法定雇用率（町長部局・教育委員会部局の合算）	tabs id=mokuhyo（tab1）block2 kpi_grid（honpen p.3。3.0%）、block4 kpi_grid「第2期計画の目標とした法定雇用率（町長部局・教育委員会部局の合算）」（honpen p.1。2.8%、R7.6.1時点）	R7.6.1時点、計画期間中の各年6月1日	目標	入力の説明では katsuyaku-cho・katsuyaku-kyo の2つに分けていないが、3.0% は katsuyaku-kyo にある
+jisatsu	shiga-hino-plans	data/plans/inochi2.json	同じ数	自殺者数・自殺死亡率の実績と目標	tabs id=mokuhyo（tab4）block4 表（honpen p.44）、id=summary block3 kpi_grid（日野町・全国・滋賀県の自殺死亡率 H30〜R4）、block4 targets（R5〜R7）	H25〜H29、H30〜R4（5年の合計）、目標 R5〜R7	実績／目標値	5年間の合計の自殺者数と、その期間の自殺死亡率
+jisatsu	shiga-hino-plans	data/hyo/inochi2/honpen-p50.json	同じ数	【自殺者数・自殺死亡率】	hyo n=1（ue_no_midashi）	自殺統計（H25~H29）、目標値（H30～R4）、自殺統計【実績】（H30~R4）、目標値（R5～R7）	実績／目標値	
+keikan	shiga-hino-plans	data/plans/sogo6.json	同じ数	近隣景観形成協定に取り組む地域数(件)	tabs id=mokuhyo（tab3）block62 表（honpen-05 p.14）	基準値(R1)、目標値(R7)、目標値(R12)	基準値・目標値	
+machizukuri-keikaku	shiga-hino-plans	data/plans/sogo6.json	同じ数	まちづくり計画の策定自治会数(累計)(自治会)	tabs id=mokuhyo（tab3）block67 表（honpen-05 p.18）	R1・R7・R12（基準・中間・期末）	基準値・目標値	
+machizukuri-keikaku	shiga-hino-plans	data/plans/senryaku2.json	同じ数	まちづくり計画の策定自治会数（累計）	tabs id=kpi（tab3）block26 targets（honpen p.23-24）、id=susume（tab5）block24 表（r6-3taisyouhyou p.1。目標値（自治会））	base R1、target R7	基準値・目標値	
+machizukuri-keikaku	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	まちづくり計画の策定自治会数	shihyo=まちづくり計画の策定自治会数（累計）（doc hyoka-r3〜r5）、shihyo=まちづくり計画の策定自治会数（doc hyoka-r6・r7）	基準値【R1】、令和3〜7年度	実績／目標値	年度の報告書で指標名の字が違う（「（累計）」の有無）
+shokuin-kenshu	shiga-hino-plans	data/plans/sogo6.json	同じ数	派遣型研修 参加率(%)	tabs id=mokuhyo（tab3）block72 表（honpen-05 p.24。行「独自研修開催数(回)」もある）	基準値(R2見込み)、目標値(R7)、目標値(R12)	基準値・目標値	
+shokuin-kenshu	shiga-hino-plans	data/plans/inochi2.json	基準が違う数	第2期計画の目標（令和6年度～令和8年度）	tabs id=mokuhyo（tab4）block9 表（行「職員研修」目標回数「年間1回」）、block8 表「第1期計画の実績」（R1〜R5「実施」）	R1〜R5、令和6年度～令和8年度	実績／目標	自殺対策のゲートキーパーなどの職員研修で、町の職員研修全体の開催数・参加率ではない。値は「実施」「年間1回」の字
+shokuin-kenshu	shiga-hino-plans	data/hyo/inochi2/honpen-p50.json	基準が違う数	【人材育成】	hyo n=2（行「職員研修」）	R1〜R5、令和 6 年度～令和 8 年度	実績／目標	同上
+chiiki-care	shiga-hino-plans	data/plans/kaigo9.json	基準が違う数	地域ケア個別会議の開催回数	tabs id=shisaku（tab3）block10 targets（honpen p.33）、id=hyoka（tab6）block8 表（「地域ケア個別会議の開催回数（年間）」「地域ケア推進会議の開催数（年間）」）	base R4、target R8（表は R2現状値・R5目標値・R4実績）	実績／目標値	地域ケア個別会議の回数。地域ケア会議の全体（推進会議を含む）の回数ではない。推進会議の数は tab6 block8 にある
+kaigo-tekisei-totsugo	shiga-hino-plans	data/plans/kaigo9.json	同じ数	医療情報との突合・縦覧点検の実施割合（介護給付適正化事業）	tabs id=shisaku（tab3）block18 targets（honpen p.41）	base R4、target R8	実績／目標値	
+gankenshin@soto	shiga-hino-plans	data/plans/kenko-shokuiku4.json	基準が違う数	がん検診受診率の推移	tabs id=genjo（tab1）block35 chart line（honpen p.20。胃・大腸・肺・子宮頸・乳）、id=mokuhyo（tab4）block17 表、id=hyoka（tab5）block16 表	H24年度〜H30年度	実績	日野町の値だけで、県の値は無い（入力の説明と違う）。資料：滋賀県健康づくり支援資料。資料の表 hyo/kenko-shokuiku4/honpen-p26.json の「がん検診受診率の推移」も日野町の値だけ
+kenko-ishiki	shiga-hino-plans	data/plans/kenko-shokuiku4.json	同じ数	身体活動・運動の指標（単位の記載がない値は％）	tabs id=mokuhyo（tab4）block5「栄養・食生活（食育計画）の指標…」・block7・block11「たばこの指標…」・block13「アルコールの指標…」（honpen p.56〜65）、id=hyoka（tab5）block4〜14「…の評価」（honpen p.44〜49）、id=chosa（tab2）の chart	策定値（H26年度）、現状値（R2年度）、目標値（R8年度）	実績／目標値	
+kenko-ishiki	shiga-hino-plans	data/hyo/kenko-shokuiku4/honpen-p50.json	同じ数	４－１ 栄養・食生活（食育計画）	hyo n=2（ue_no_midashi）	前回計画策定値（平成26年度）、目標値（令和２年度）、現状値（令和２年度）	実績／目標値	入力の「data/hyo/kenko-shokuiku4/」を4ページに分けた1つ（p50・p51・p53・p54）
+kenko-ishiki	shiga-hino-plans	data/hyo/kenko-shokuiku4/honpen-p51.json	同じ数	４－２ 身体活動・運動	hyo n=1（ue_no_midashi）	前回計画策定値（平成26年度）、目標値（令和２年度）、現状値（令和２年度）	実績／目標値	運動習慣者の現状値は「アンケートの質問内容が前回と異なり比較できず」の字
+kenko-ishiki	shiga-hino-plans	data/hyo/kenko-shokuiku4/honpen-p53.json	同じ数	４－４ たばこ	hyo n=1（ue_no_midashi）	前回計画策定値（平成26年度）、目標値（令和２年度）、現状値（令和２年度）	実績／目標値	
+kenko-ishiki	shiga-hino-plans	data/hyo/kenko-shokuiku4/honpen-p54.json	同じ数	４－５ アルコール	hyo n=1（ue_no_midashi）	前回計画策定値（平成26年度）、目標値（令和２年度）、現状値（令和２年度）	実績／目標値	
+josei-kanri	shiga-hino-plans	data/plans/tokutei-jigyo.json	同じ数	管理職の女性職員割合（町長部局等）	tabs id=summary block1・id=mokuhyo（tab1）block3 targets（honpen p.12。base R6年度 23.9、target R11年度末 25）、id=hyoka（tab3）block3 表「前計画の数値目標の達成状況」（R2（基準）21.4〜R6、R7 目標「25％以上」）、id=suii（tab5）各表の行「管理的地位に占める女性職員の割合」	R2〜R6、R11年度末（目標）。公表 H28.7〜R8.7	実績／目標	入力の説明の「R2基準 23.9%・R7目標 25%」は違う。23.9% は R6年度の値で新しい計画の基準、R2 の基準は 21.4%
+josei-kanri	shiga-hino-plans	data/hyo/tokutei-jigyo/honpen-p2.json	同じ数	②管理職の女性職員割合	hyo n=1（ue_no_midashi「３．前計画における数値目標の達成状況等」）の行	Ｒ２（基準）、Ｒ４〜Ｒ６、Ｒ７(目標達成年度)	実績／目標	入力の「data/hyo/tokutei-jigyo/」のうちの1つ
+josei-kanri	shiga-hino-plans	data/hyo/partner/honpen-04-p3.json	同じ数	町職員（管理職）	hyo n=1（ue_no_midashi「□政策・方針決定や各種団体等における女性の参画状況について」）の列「町職員（管理職）」（日野町 32人中4人 12.5%）		実績	時点の字はこのページの表に無い（partner.json の note は令和5年4月1日現在）。郡部のほかの町の値もある
+josei-kanri	shiga-hino-plans	data/plans/partner.json	同じ数	町職員の管理職に占める女性の比率	tabs id=summary block3 kpi_grid（R5.4.1）、id=genjo（tab1）block9 chart、block11 表（honpen-04 p.3）	R5.4.1	実績	管理職＝課長相当職以上（note）。tokutei-jigyo の値（町長部局等、R6 23.9%）とは範囲・時点が違う
+seizohin	shiga-hino-plans	data/plans/toshimaster.json	同じ数	製造品出荷額等	tabs id=genjo（tab1）block37 chart bars（honpen-04 p.11。出典:工業統計、経済センサス）	H22〜R2（H28 は無い）	実績	付加価値額は無い
+seizohin	shiga-hino-plans	data/plans/kokudoriyou.json	同じ数	製造品出荷額等の推移	tabs id=kurashi（tab6）block20 chart bars（shiryo p.19）	H22〜R2（H28 は無い）	実績	付加価値額は無い。toshimaster と同じ値
+ohmi-tetsudo	shiga-hino-plans	data/plans/shasi-koutsu.json	同じ数	近江鉄道線の年間利用者数	tabs id=summary block2 targets、id=mokuhyo（tab3）block3 表（honpen p.1。「1 近江鉄道線の年間利用者数」）	当初現況値(R6年度当初)、中間目標値(R8年度末)、最終目標値(R10年度末)	実績／目標値	
+gyakutai-tsuho	shiga-hino-plans	data/plans/youho.json	基準が違う数	児童虐待相談件数(件)	tabs id=katei（tab6）block7 表（honpen p.12）	R1〜R5	実績	相談件数で、通報の件数ではない
+gyakutai-tsuho	shiga-hino-plans	data/hyo/kodomo/honpen-p14.json	基準が違う数	（６）児童虐待相談件数	hyo n=3	2019年度（R1）〜2023年度（R5）	実績	相談件数で、通報の件数ではない
+jinko-juki	hino-population	data/population.json	同じ数	districts	total（hh・m・f・t。町全体の合計）、districts（7地区：日野・東桜谷・西桜谷・鎌掛・南比都佐・必佐・西大路）。months・labels が月	2025-10〜2026-10（R7.10〜R8.10）の月末	実績	ファイルの中に住民基本台帳・月末の字は無い（README に住民基本台帳にもとづく各月末とある）
+jinko-juki	shiga-hino-plans	data/plans/kodomo.json	同じ数	総人口	tabs id=summary block2 kpi_grid（honpen p.4-5。R6.4.1 20,761人、delta に令和2年 21,422人）	R6.4.1（delta の文に令和2年）	実績	R2〜R6 の推移の値は構造に無い（R6 の1点と、delta の文の令和2年）。住民基本台帳の字は tab1 block0 の見出し（18歳未満人口）にある
+jinko-juki	shiga-hino-plans	data/plans/youho.json	同じ数	日野町の人口の推移(年齢3区分)	tabs id=jinko（tab5）block2 chart（honpen p.3。total 列。住民基本台帳(各年4月1日時点)）、block10 表「総人口と18歳未満人口の推移(実績と推計)」の行「総人口」	R2〜R6（実績）、R7〜R11（推計）	実績／推計	
+josei-shunin	shiga-hino-plans	data/plans/tokutei-jigyo.json	同じ数	主任級以上の女性職員割合（町長部局等）	tabs id=summary block1・id=mokuhyo（tab1）block3 targets（base R6年度 34.1、target R11年度末 37）、id=hyoka（tab3）block3 表（R2（基準）32.2〜R6、R7 目標「37％以上」）、id=suii（tab5）block14「R7.6 公表」ほか各表の行	R2〜R6、R11年度末（目標）。公表 H28.7〜R8.7	実績／目標	公表の表の時点の欄は「（記載なし）」。R8.7 公表は 32.2%
+josei-shunin	shiga-hino-plans	data/hyo/tokutei-jigyo/honpen-p2.json	同じ数	①主任級以上の女性職員割合	hyo n=1（ue_no_midashi「３．前計画における数値目標の達成状況等」）の行	Ｒ２（基準）、Ｒ４〜Ｒ６、Ｒ７(目標達成年度)	実績／目標	係長級以上の割合は無い
+kochi	hino-dashboard	data/hino_farming_area.csv	同じ数	樹園地	列「田」「畑」「樹園地」、行のキー「年」	平成7年〜令和2年	実績	単位の字はファイルに無い。経営耕地面積の字もファイルに無い（README に経営耕地面積とある）
+kochi	shiga-hino-plans	data/plans/kokudoriyou.json	同じ数	経営耕地面積（a）	tabs id=kurashi（tab6）block16 表（shiryo p.18。出典：農林業センサス）	H7〜R2	実績	田・畑の別は無い（合計だけ）
+kyuka	shiga-hino-plans	data/plans/tokutei-jigyo.json	同じ数	職員の年次休暇の平均取得日数（町長部局等）	tabs id=summary block1・id=mokuhyo（tab1）block3 targets（base R6年の実績 10.7、target R11年度末 12）、id=hyoka（tab3）block3・block6（R2〜R6。暦年）、id=genjo（tab4）block24 表「年次有給休暇取得日数等（令和6年1月1日～12月31日）」	R2〜R6（暦年）、R11年度末（目標）	実績／目標	取得率は無い（取得日数5日未満の職員割合はある）
+shorai-futan@soto	hino-town-docs	data/struct/zaisei-shihyo.tsv	同じ数	将来負担比率 全国平均	key=hikaku-shorai-futan-zenkoku・-ken（滋賀県平均）・-juni（類似団体内順位）・-tokai（当該団体）	h27〜r6	実績	ほかの市町の個別の値は無い
+shorai-futan@soto	hino-zaisei	data.js	同じ数	滋賀県平均	BUDGET.kozo.shihyo.items key=shorai-futan の cmp（全国平均・滋賀県平均・類似団体内順位）	h27〜r6	実績	
+taiki-senzai	hino-context	teigi/atai.tsv	同じ数	nozoku	suji=nozoku（待機児童数から除かれる者の小計）の行、suji=kakure（いわゆる隠れ待機児童。令和6年度「40程度」、答弁）	平成30年4月〜令和7年4月（nozoku）、令和6年度（kakure）	実績／見込み	nozoku は再編整備計画などの表の①〜③の小計。kakure は答弁の数で、jotai は「数値がある」
+taiki-senzai	hino-context	teigi/suji.tsv	文字だけ	待機児童数から除かれる者の小計	id=nozoku・kakure・taiki の行			項目の定義の行で、値は無い（値は atai.tsv）。nozoku の言い方に「潜在的待機児童数（再編整備…）」がある
+taiki-senzai	shiga-hino-plans	data/plans/youho.json	同じ数	小計(①+②+③)	tabs id=genjo（tab4）block4 表「日野町の待機児童数の推移」（honpen p.9。列 ①求職活動を中止している方、②特定の保育園等を希望している方、③育児休業中の方、小計(①+②+③)）	H30.4〜R7.4	実績	待機児童数から除かれる者の数。隠れ待機児童の字は無い
+yuki-nogyo	shiga-hino-plans	data/plans/nogyo-tamen.json	基準が違う数	環境保全型農業直接支払（3号事業）で町が認定した計画	tabs id=summary block4 kpi_grid（x3-r7 p.1。5件、R7.8.7）、id=soshiki（tab3）block11 表（令和7年8月7日公表。地域・実施主体・実施期間）	R7.8.7	実績	計画の件数で、取組の面積は無い
+yuki-nogyo	shiga-hino-plans	data/plans/jisshi.json	基準が違う数	環境保全型農業直接支援対策事業	tabs id=shigoto（tab2）block5 programs「分野⑨ 農業」items key=e056 の cost「概算事業費」	R8〜R10	概算事業費	事業費（千円）で、取組の面積ではない
+a-482	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	住宅リフォーム等促進事業による空き家リフォーム助成件数	shihyo=住宅リフォーム等促進事業による空き家リフォーム助成件数（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R2】、令和3〜7年度	実績／目標値	
+a-482	shiga-hino-plans	data/plans/senryaku2.json	同じ数	住宅リフォーム等促進事業による空き家リフォーム助成件数	tabs id=kpi（tab3）block20 targets（honpen p.20-21）	base R2、target R7	基準値・目標値	
+a-527	shiga-hino-plans	data/plans/kyojin.json	同じ数	農業集落排水処理施設の機能診断実施処理区数	tabs id=kpi（tab4）block7 表（現況「全9処理区」、目標「継続して実施」）、block10 表（前の計画）	時点の欄は空	実績／目標	値は「全9処理区」の字。経過年数は無い
+a-527	shiga-hino-plans	data/plans/kokyo-kanri.json	同じ数	下水道施設（農業集落排水処理施設）	tabs id=genjo（tab1）block12 表（honpen p.11-13。9施設、経過年数の状況「―」）	令和2年度末時点（note）	実績	施設の数だけ。経過年数・機能診断は無い
+a-443	hino-town-docs	data/struct/senryaku-kpi.tsv	同じ数	生ごみ処理容器購入件数（年間）	shihyo=生ごみ処理容器購入件数（年間）（doc hyoka-r3〜r7-senryaku-kensho）	基準値【R1】、令和3〜7年度	実績／目標値	単位は「台」。補助の額は無い
+a-443	shiga-hino-plans	data/plans/senryaku2.json	同じ数	生ごみ処理容器購入件数（年間）	tabs id=kpi（tab3）block30 targets（honpen p.26-27。base R1 10、target R7 10）	base R1、target R7	基準値・目標値	単位は「台」

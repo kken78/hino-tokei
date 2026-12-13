@@ -59,7 +59,7 @@ def check_wareki(hrow, ys, what):
 
 atai, kekka = [], []
 def put(suji, chiiki, y, v, shiryo, basho, inyo, chu="", jotai="数値がある", jiten=None, shurui="資料の値"):
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten or gengo(y), nendo=y, atai="" if v is None else str(v), shurui=shurui, jotai=jotai,
+    atai.append(dict(shihyo=suji, chiiki=chiiki, jiten=jiten or gengo(y), nendo=y, atai="" if v is None else str(v), tsukurikata=shurui, jotai=jotai,
                      shiryo=shiryo, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def cmp(what, a, b, where):
     kekka.append(dict(naiyo=what, a=a, b=b, onaji="同じ" if a == b else "違う", basho=where)); return a == b
@@ -264,7 +264,7 @@ for sub, data in (("atai", atai), ("shutten", shutten)):
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
 print("版", HAN_JI, "年度", y0, "～", y1)
 print("値の行", len(atai), "出典の行", len(shutten))
-print("項目ごとの行", dict(Counter(r["suji"] for r in atai)))
+print("項目ごとの行", dict(Counter(r["shihyo"] for r in atai)))
 print("状態ごとの行", dict(Counter(r["jotai"] for r in atai)))
 ng = [k_ for k_ in kekka if k_["onaji"] == "違う"]
 print(f"表どうしの照合：{len(kekka)}組、同じ {len(kekka) - len(ng)}、違う {len(ng)}")
@@ -274,7 +274,7 @@ for k_ in ng: print("   違う", k_)
 def kangxi(t): return "".join(unicodedata.normalize("NFKC", c) if 0x2F00 <= ord(c) <= 0x2FDF or 0x2E80 <= ord(c) <= 0x2EFF else c for c in t)
 if TEXT:
     rows = []
-    mine = {(r["suji"], r["chiiki"], r["nendo"]): r["atai"] for r in atai if r["atai"]}
+    mine = {(r["shihyo"], r["chiiki"], r["nendo"]): r["atai"] for r in atai if r["atai"]}
     for fp in sorted(glob.glob(os.path.join(TEXT, "*", "*.txt"))):
         t = kangxi(open(fp, encoding="utf-8").read()); rel = os.path.relpath(fp, TEXT)
         for m in re.finditer(r"産業類型別町内総生産の推移", t):
@@ -290,7 +290,7 @@ if TEXT:
                 chiiki = "滋賀県" if nen and sanko else "日野町"
                 kono = mine.get((S_SOU, chiiki, int(yy)), "")
                 rows.append(dict(keikaku=f"shiga-hino-plans data/text/{rel}（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）", keiretsu=f"町内総生産（{chiiki}）",
-                                 toshi=yy + (nen or ""), keikaku_atai=v, komoku=S_SOU, chiiki=chiiki, kono_atai=kono,
+                                 toshi=yy + (nen or ""), keikaku_atai=v, shihyo=S_SOU, chiiki=chiiki, kono_atai=kono,
                                  kekka="照らす相手が無い" if not kono else ("同じ" if v.replace(",", "") == kono else "違う"),
                                  chu=f"図の縦軸の単位の字は「({unit})」（計画ライブラリの source_issues では百万円の誤りとみている）。図の年は西暦4桁で「年度」の字は無く、この表の同じ西暦の年度と照らした。図の値と年の組は、テキストの並びの順で決め、原典の PDF の -layout のテキストで同じ組であることを見た。図が使った推計の版は図に書かれていない"))
     print(f"計画ライブラリとの照合：{len(rows)}欄 {dict(Counter(r['kekka'] for r in rows))}")

@@ -131,7 +131,7 @@ def put(suji, chiiki, jiten, nendo, c, sid, basho, inyo, chu=""):
         inyo += f" 欄の字「{txt(c)}」"
     sp = lambda x: re.sub(r"[\t\r\n]+", " ", x)  # 資料の字の中の改行は空白1つにして持つ
     basho, inyo, chu = sp(basho), sp(inyo), sp(chu)
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, shurui="資料の値", jotai=jotai,
+    atai.append(dict(shihyo=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, tsukurikata="資料の値", jotai=jotai,
                      shiryo="furusato-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def join(parts): return "。".join(p.rstrip("。") for p in parts if p)
 
@@ -190,7 +190,7 @@ for chiiki, (i, lab) in J["rows"].items():
             if yt in J7["years"]:
                 c7 = cell(J7["rs"], J7["rows"][chiiki][0], J7["years"][yt] + (0 if suji == UKEIRE_GAKU else 1))
                 same = fmt(txt(c7)) == fmt(txt(c))
-                kekka_han.append(dict(komoku=suji, chiiki=chiiki, jiten=yt, r8=fmt(txt(c)), r7=fmt(txt(c7)), kekka="同じ" if same else "違う"))
+                kekka_han.append(dict(shihyo=suji, chiiki=chiiki, jiten=yt, r8=fmt(txt(c)), r7=fmt(txt(c7)), kekka="同じ" if same else "違う"))
                 if not same: ch.append(f"前の版（令和7年度調査、furusato-ukeire-jikei-r7）では {fmt(txt(c7))}")
             put(suji, chiiki, yt, y, c, "ukeire-jikei-r8", f"シート「各団体一覧」{i + 1}行 {jj + 1}列（{yt} {tani}）", f"{lab} …{yt} {tani} {txt(c)}", join(ch))
 
@@ -311,7 +311,7 @@ write(os.path.join(OUT, "kakunin", "furusato-han.tsv"), kekka_han)
 write(os.path.join(OUT, "kakunin", "furusato-hyo.tsv"), kekka_hyo)
 from collections import Counter
 print("値の行", len(atai), "出典の行", len(shutten))
-print("項目ごとの行", dict(Counter(r["suji"] for r in atai)))
+print("項目ごとの行", dict(Counter(r["shihyo"] for r in atai)))
 print("状態ごとの行", dict(Counter(r["jotai"] for r in atai)))
 print("前の版との照合", dict(Counter(k["kekka"] for k in kekka_han)))
 for k in kekka_han:
@@ -322,7 +322,7 @@ for k in kekka_hyo:
 
 # ---- 7. 既存のリポジトリ・材料との照合（読むだけ）
 if REPOS:
-    mine = {(r["suji"], r["chiiki"], r["nendo"]): r for r in atai if r["atai"]}
+    mine = {(r["shihyo"], r["chiiki"], r["nendo"]): r for r in atai if r["atai"]}
     def kangxi(s): return "".join(unicodedata.normalize("NFKC", ch) if 0x2F00 <= ord(ch) <= 0x2FDF or 0x2E80 <= ord(ch) <= 0x2EFF else ch for ch in s)
     def add(moto, basho, ji, toshi, nendo, aite, aite_tani, suji, kijun, chu=""):
         r = mine.get((suji, HINO, nendo))
@@ -334,7 +334,7 @@ if REPOS:
             b = Decimal(kono) * {"円": 1, "千円": 1000, "件": 1}[tani]
             kk = "同じ" if a == b else ("千円未満の違い" if aite_tani == "千円" and abs(a - b) < 1000 else "違う")
             if kk != "同じ" and tani in ("円", "千円") and aite_tani in ("円", "千円"): chu = join([chu, f"差（円）{a - b}"])
-        shogo.append(dict(moto=moto, basho=basho, ji=ji, toshi=toshi, aite_atai=aite, aite_tani=aite_tani, komoku=suji, kono_jiten=r["jiten"] if r else "", kono_atai=kono, kono_tani=tani, kekka=kk, kijun=kijun, chu=chu))
+        shogo.append(dict(moto=moto, basho=basho, ji=ji, toshi=toshi, aite_atai=aite, aite_tani=aite_tani, shihyo=suji, kono_jiten=r["jiten"] if r else "", kono_atai=kono, kono_tani=tani, kekka=kk, kijun=kijun, chu=chu))
     # 7.1 町の公開資料の総合戦略の検証の KPI（第2期）
     p = os.path.join(REPOS, "hino-town-docs", "data", "struct", "senryaku-kpi.tsv")
     for r in csv.DictReader(open(p, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE):
@@ -397,7 +397,7 @@ if ZAIRYO:
         ("c10695", "必要経費が1,200万", 2022, [(HIYO_GOKEI, 12000000, "円")]),
         ("c03120", "令和元年度、日野町で他の自治体にふるさと納税された額は3,465万円", 2020, [(KOJO_KIFU, 34650000, "円")]),
     ]
-    mine = {(r["suji"], r["chiiki"], r["nendo"]): r for r in atai if r["atai"]}
+    mine = {(r["shihyo"], r["chiiki"], r["nendo"]): r for r in atai if r["atai"]}
     for gid, ji, y, items in HATSU:
         row = g.get(gid)
         if not row or ji not in "".join(row.get(k, "") for k in row if k.startswith("値の字")): stop(f"材料の行 {gid} に字が無い {ji}")
@@ -408,7 +408,7 @@ if ZAIRYO:
             kk = "同じ" if Decimal(v) == b else ("万円未満の違い" if tani == "円" and abs(Decimal(v) - b) < 10000 else "違う")
             chu = "発言の字は万円の単位までのことがある（概数）。" + (f"差（円）{Decimal(v) - b}" if kk != "同じ" and tani == "円" else "")
             if suji == KOJO_KIFU: chu += "。照らしたのは令和2年度課税（令和元年中の寄附）の日野町の住民の寄附金額（市町村民税の欄）。発言の「令和元年度」が暦年の令和元年か年度かは確かめていない"
-            shogo.append(dict(moto=f"材料 gyo2.tsv {gid}（{row['項目のID']}）", basho="値の字", ji=ji, toshi=str(y), aite_atai=v, aite_tani=tani, komoku=suji,
+            shogo.append(dict(moto=f"材料 gyo2.tsv {gid}（{row['項目のID']}）", basho="値の字", ji=ji, toshi=str(y), aite_atai=v, aite_tani=tani, shihyo=suji,
                               kono_jiten=r["jiten"], kono_atai=r["atai"], kono_tani=tn, kekka=kk, kijun="発言された数", chu=chu))
 if shogo:
     write(os.path.join(OUT, "kakunin", "furusato-shogo.tsv"), shogo)

@@ -55,7 +55,7 @@ def add_src(sid, name, yy, sub, fn, ym):
     return p
 def put(suji, chiiki, ym, v, shurui, sid, basho, inyo, chu=""):
     jiten, nendo = NEN[ym]
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, shurui=shurui, jotai="数値がある",
+    atai.append(dict(shihyo=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, tsukurikata=shurui, jotai="数値がある",
                      shiryo=sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def wari(a, b):  # ツールが割った値。小数第1位に四捨五入
     return str((Decimal(a) * 100 / Decimal(b)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
@@ -151,8 +151,8 @@ print("値の行", len(atai), "出典の行", len(shutten))
 # 検査：ツールが割った全国の値が、結果の概要の値と同じか
 ng = 0
 for yy in sorted(NEN):
-    a = [r for r in atai if r["suji"] == "ninteiritsu-1go" and r["chiiki"] == "全国" and r["jiten"] == NEN[yy][0]]
-    d = {r["shurui"]: r["atai"] for r in a}
+    a = [r for r in atai if r["shihyo"] == "ninteiritsu-1go" and r["chiiki"] == "全国" and r["jiten"] == NEN[yy][0]]
+    d = {r["tsukurikata"]: r["atai"] for r in a}
     if d["資料の値"] == "": print(NEN[yy][0], "全国 資料の値なし ツール", d["ツールが割った値"]); continue
     ok = d["資料の値"] == d["ツールが割った値"]; ng += not ok
     print(NEN[yy][0], "全国 資料", d["資料の値"], "ツール", d["ツールが割った値"], "同じ" if ok else "違う")
@@ -167,7 +167,7 @@ if len(sys.argv) > 4:
     chigai = 0; n = 0
     for row in tb[0]["rows"]:
         for chiiki, v in zip(tb[0]["head"][1:], row[1:]):
-            mine = [r["atai"] for r in atai if r["suji"] == "ninteiritsu-1go" and r["chiiki"] == chiiki and r["jiten"] == row[0] + "9月末" and r["shurui"] == "ツールが割った値"]
+            mine = [r["atai"] for r in atai if r["shihyo"] == "ninteiritsu-1go" and r["chiiki"] == chiiki and r["jiten"] == row[0] + "9月末" and r["tsukurikata"] == "ツールが割った値"]
             if len(mine) != 1: stop(f"照らす相手が無い {row[0]} {chiiki}")
             n += 1; same = Decimal(mine[0]) == Decimal(str(v)); chigai += not same
             if not same: print("計画と違う", row[0], chiiki, "計画", v, "ツール", mine[0])

@@ -1,6 +1,6 @@
 # 米の生産（作物統計調査の水稲）と価格（米の相対取引価格の年産別平均価格）を、取得したファイルから取り出して、値の表・出典の台帳・項目の表を作る。
 # 使い方：python3 -I tools/kome.py <取得したファイルのフォルダ> <出力のフォルダ> <取得した日>
-#   出力：<出力>/data/atai/kome.tsv、<出力>/data/shutten/kome.tsv、<出力>/teigi/komoku-kome.tsv、<出力>/kakunin/kome-hyo.tsv（表どうしの照合）
+#   出力：<出力>/data/atai/kome.tsv、<出力>/data/shutten/kome.tsv、<出力>/teigi/shihyo-kome.tsv、<出力>/kakunin/kome-hyo.tsv（表どうしの照合）
 # 取得は tools/kome_shutoku.py。表の題と見出しの字を確かめてから値を取る。行は地域コードと名前（市町村は都道府県コード・市町村コード・名前）で決め、1行に決まらなければ止める。
 # 値は表の欄の字のまま持つ（数の欄は Excel の数を整数の字にする）。計算はしない。
 import sys, os, re, csv, hashlib, zipfile, subprocess, unicodedata
@@ -116,7 +116,7 @@ def put(suji, chiiki, y, jiten, v, sid, basho, inyo, chu=""):
     if v == "": jotai, a = "欄が空", ""
     elif isnum(v): jotai, a = "数値がある", v
     else: jotai, a = "数値を示さない説明がある", ""
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=y, atai=a, shurui="資料の値", jotai=jotai,
+    atai.append(dict(shihyo=suji, chiiki=chiiki, jiten=jiten, nendo=y, atai=a, tsukurikata="資料の値", jotai=jotai,
                      shiryo="kome-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def cmp(naiyo, a, b, where):
     hyo.append(dict(naiyo=naiyo, a=a, b=b, onaji="同じ" if a == b else "違う", basho=where))
@@ -377,7 +377,7 @@ for mg, k in MEIGARA.items():
     yy = SEEN.get(mg, [])
     kk(f"kome-kakaku-shiga-{k}", f"米の相対取引価格 滋賀 {mg}（年産の通年平均）", f"同じ表の産地「滋賀」・品種銘柄「{mg}」の価格。主食用１等、円／玄米60Kg（税込）。報告の対象の銘柄は年産で違い、表に行の無い年産がある", "円／玄米60kg", "年産（通年平均）",
        f"滋賀県産（表に行がある年産：{gengo(min(yy))}産～{gengo(max(yy))}産のうち {len(yy)} 年産）" if yy else "滋賀県産（行が無い）")
-ids = {r["suji"] for r in atai}
+ids = {r["shihyo"] for r in atai}
 for r in K:
     if r["id"] not in ids: stop(f"項目 {r['id']} に値の行が無い")
 for s in ids:
@@ -403,11 +403,11 @@ for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
 write(os.path.join(OUT, "data", "atai", "kome.tsv"), atai)
 write(os.path.join(OUT, "data", "shutten", "kome.tsv"), shutten)
-write(os.path.join(OUT, "teigi", "komoku-kome.tsv"), K)
+write(os.path.join(OUT, "teigi", "shihyo-kome.tsv"), K)
 write(os.path.join(OUT, "kakunin", "kome-hyo.tsv"), hyo)
 from collections import Counter
 print("値の行", len(atai), "出典の行", len(shutten), "項目", len(K))
-print("項目ごとの行", dict(Counter(r["suji"] for r in atai)))
+print("項目ごとの行", dict(Counter(r["shihyo"] for r in atai)))
 print("地域ごとの行", dict(Counter(r["chiiki"] for r in atai)))
 print("状態ごとの行", dict(Counter(r["jotai"] for r in atai)))
 ng = [k for k in hyo if k["onaji"] == "違う"]

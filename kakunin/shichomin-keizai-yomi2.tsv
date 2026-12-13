@@ -1,4 +1,4 @@
-ban	suji	chiiki	jiten	atai	jotai	hyo	basho	torikata	chu
+ban	shihyo	chiiki	jiten	atai	jotai	hyo	basho	torikata	chu
 1	sou-seisan	日野町	平成23年度	107335	数値がある	r05-soseisan-shicho.xlsx	シート「日野町」D27（行の見出し B27「経済活動別市町内総生産額（17＋18-19）」、列の見出し D3「平成23年度」）	表の欄	Excel の表示は桁区切りあり（書式 #,##0）
 2	sou-seisan	滋賀県	平成23年度	5950473	数値がある	r05-soseisan-nendo.xlsx	シート「平成23年度」W5（行の見出し A5「滋賀県」、列の見出し W3「経済活動別市町内総生産」）	表の欄	Excel の表示は桁区切りあり（書式 #,##0_);[Red](#,##0)）
 3	sou-seisan-1ji	日野町	平成23年度	1298	数値がある	r05-soseisan-shicho.xlsx	シート「日野町」D28（行の見出し C28「(参考)　第一次産業」、列の見出し D3「平成23年度」）	表の欄	Excel の表示は桁区切りあり（書式 #,##0）

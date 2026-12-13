@@ -1,4 +1,4 @@
-# 項目の案（teigi/komoku-noka.tsv）と取り込みの手順（teigi/torikomi-noka.tsv）を書く。
+# 項目の案（teigi/shihyo-noka.tsv）と取り込みの手順（teigi/torikomi-noka.tsv）を書く。
 # 使い方：python3 -I tools/noka_teigi.py <teigi フォルダ>
 import sys, os, csv
 T = sys.argv[1]; os.makedirs(T, exist_ok=True)
@@ -15,7 +15,7 @@ K = [
  ("noka-kochi-hanbai", "販売農家の経営耕地面積", "経営耕地のある農家数と経営耕地面積の表の、販売農家の「面積」。全国の2005〜2020年は累年統計の表5-13（販売農家）の経営耕地総面積（2020年は「計」の「面積」）。2005・2010年の都道府県別統計書の表には単位の字が無いが、滋賀県の値は累年統計の値と同じ", "ha", "各回の調査期日（2月1日現在）", "日野町、滋賀県、全国。" + CH),
  ("noka-kochi-keieitai", "農業経営体の経営耕地面積", "農業経営体の経営耕地の状況の表の「経営耕地総面積」（2020・2025年は「計」の「面積」）。全国の2005〜2020年は累年統計の表2-8。総農家・販売農家の経営耕地面積とは別の数", "ha", "各回の調査期日（2月1日現在）", "日野町、滋賀県、全国。" + CH),
 ]
-with open(os.path.join(T, "komoku-noka.tsv"), "w", encoding="utf-8", newline="") as f:
+with open(os.path.join(T, "shihyo-noka.tsv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE)
     w.writerow(["id", "name", "nani", "tani", "toki", "chiiki", "kettei"])
     for r in K: w.writerow(list(r) + ["案"])

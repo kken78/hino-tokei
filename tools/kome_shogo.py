@@ -1,19 +1,19 @@
 # 取った値と、既存のリポジトリ・引き継ぎの材料にある数を照らす。どちらが正しいかは決めない。
-# 使い方：python3 -I tools/kome_shogo.py <値の表 kome.tsv> <hino-tokei の teigi/sashi.tsv> <材料のフォルダ> <repos のフォルダ> <出力の TSV>
+# 使い方：python3 -I tools/kome_shogo.py <値の表 kome.tsv> <hino-tokei の teigi/hyo-machi.tsv> <材料のフォルダ> <repos のフォルダ> <出力の TSV>
 # 計画ライブラリ・町の公開資料の字は、康熙部首の字（U+2F00～U+2FDF、U+2E80～U+2EFF）だけを NFKC で普通の漢字に直してから比べる。もとのファイルは直さない。
 import sys, os, re, csv, glob, unicodedata
 ATAI, SASHI, ZAIRYO, REPOS, OUTP = sys.argv[1:6]
 def rd(p): return list(csv.DictReader(open(p, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
 def kx(s): return "".join(unicodedata.normalize("NFKC", c) if 0x2F00 <= ord(c) <= 0x2FDF or 0x2E80 <= ord(c) <= 0x2EFF else c for c in s)
 atai = rd(ATAI)
-mine = {(r["suji"], r["chiiki"], r["nendo"]): r for r in atai}
+mine = {(r["shihyo"], r["chiiki"], r["nendo"]): r for r in atai}
 out = []
 def row(komoku, chiiki, nendo, waga, aite, aite_basho, hantei, chu):
-    out.append(dict(komoku=komoku, chiiki=chiiki, nendo=nendo, waga=waga, aite=aite, aite_basho=aite_basho, hantei=hantei, chu=chu))
+    out.append(dict(shihyo=komoku, chiiki=chiiki, nendo=nendo, waga=waga, aite=aite, aite_basho=aite_basho, hantei=hantei, chu=chu))
 
-# 1) 既存のリポジトリを指す表（sashi.tsv）
-s = [r for r in rd(SASHI) if r["komoku"] in ("kome", "kome@soto")]
-row("kome・kome@soto", "", "", "", "", "hino-tokei teigi/sashi.tsv", "照らす相手が無い", f"sashi.tsv に kome・kome@soto の行は {len(s)} 行")
+# 1) 既存のリポジトリを指す表（hyo-machi.tsv）
+s = [r for r in rd(SASHI) if r["wadai"] in ("kome", "kome@soto")]
+row("kome・kome@soto", "", "", "", "", "hino-tokei teigi/hyo-machi.tsv", "照らす相手が無い", f"hyo-machi.tsv に kome・kome@soto の行は {len(s)} 行")
 # 2) 材料の basho.tsv の判定
 for r in rd(os.path.join(ZAIRYO, "basho.tsv")):
     if r["項目のID"] in ("kome", "kome@soto"):

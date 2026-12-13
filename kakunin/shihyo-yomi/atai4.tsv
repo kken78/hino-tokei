@@ -1,0 +1,576 @@
+id	wadai	shihyo	yomite_kankei	riyu
+c08900	ijime	ijime#01	読めない軸がある	
+c08901	ijime	ijime#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c00104	ijuu	ijuu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c01592	ijuu	ijuu#00	決められない	何の世帯数か字が無い（前後の文なし）
+c02869	ijuu	ijuu#04	読めない軸がある	
+c12674	ijuu	ijuu#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c12932	ijuu	ijuu#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c13183	ijuu	ijuu#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+b2-083	ijuu	ijuu#01；ijuu#02；ijuu#03	読めない軸がある	
+b2-084	ijuu	ijuu#02；ijuu#03	読めない軸がある	
+b2-085	ijuu	ijuu#02；ijuu#03	読めない軸がある	
+c03292	ikukyu-kigyo	ikukyu-kigyo#00	決められない	人数だけで、育児休業の取得者か読めない（前後の文なし）
+c06119	ippan-kessan	ippan-kessan#99	別の数	一般会計の歳出総額の前年度からの増（増減の数）
+b3-090	ippan-kessan	ippan-kessan#01	そろう	
+b3-091	ippan-kessan	ippan-kessan#02	読めない軸がある	
+b3-092	ippan-kessan	ippan-kessan#01	そろう	
+c02538	iryo-kanketsu	iryo-kanketsu#01	読めない軸がある	
+c00938	iryohi	iryohi#99	別の数	医療費の伸び率の見込み
+c01091	iryohi	iryohi#99	別の数	県内の1人当たり療養諸費費用額の最大と最少の比（市町間の倍率）
+c01783	iryohi	iryohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c03315	iryohi	iryohi#99	別の数	1人の方の1か月の医療費
+c11306	iryohi	iryohi#00	決められない	国保連から1年間に使う額とあるが、医療費の総額か読めない。会計の字も無い
+b1-082	iryohi	iryohi#01；iryohi#02	読めない軸がある	
+b1-083	iryohi	iryohi#03	読めない軸がある	
+c00506	iryohi@soto	iryohi@soto#99	別の数	滋賀県内の医療費水準の格差の倍率
+c00830	iryohi@soto	iryohi@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c01785	iryohi@soto	iryohi@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b2-086	iryohi@soto	iryohi@soto#01；iryohi@soto#02	読めない軸がある	
+c11621	ishi	ishi#99	別の数	ワクチンの基本型接種施設とする病院の数（滋賀県）
+c01984	ishiki-chosa	ishiki-chosa#02	読めない軸がある	
+c01985	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c01992	ishiki-chosa	ishiki-chosa#99	別の数	住民意識調査の抽出人数と回収率
+c01993	ishiki-chosa	ishiki-chosa#99	別の数	回答者のうち60代と70代の割合（回答者の年代構成）
+c01994	ishiki-chosa	ishiki-chosa#03	読めない軸がある	
+c02084	ishiki-chosa	ishiki-chosa#00	決められない	何の割合か字が無い（前後の文なし。台帳は意識調査とされている）
+c04078	ishiki-chosa	ishiki-chosa#01	読めない軸がある	
+c06617	ishiki-chosa	ishiki-chosa#04	そろう	
+c12929	ishiki-chosa	ishiki-chosa#00	決められない	基準値と目標の割合だが、何の割合か字が無い（前後の文なし）
+c12940	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12941	ishiki-chosa	ishiki-chosa#00	決められない	「と聞けば」という言い方で、調査の結果か読めない（前後の文なし）
+c12943	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12945	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12946	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12947	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12948	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12949	ishiki-chosa	ishiki-chosa#00	決められない	回数の言い方で割合の数でない。何の数か読めない（前後の文なし）
+c12950	ishiki-chosa	ishiki-chosa#00	決められない	回数の言い方で割合の数でない。何の数か読めない（前後の文なし）
+c12951	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13074	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13075	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13076	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13078	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13082	ishiki-chosa	ishiki-chosa#00	決められない	回数の言い方で割合の数でない。何の数か読めない（前後の文なし）
+c13083	ishiki-chosa	ishiki-chosa#00	決められない	回数の言い方で割合の数でない。何の数か読めない（前後の文なし）
+c13301	ishiki-chosa	ishiki-chosa#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b3-093	ishiki-chosa	ishiki-chosa#01	そろう	
+b3-094	ishiki-chosa	ishiki-chosa#05	そろう	
+b3-095	ishiki-chosa	ishiki-chosa#01	そろう	
+c03989	jaf	jaf#01	読めない軸がある	
+c03511	jichikai	jichikai#00	決められない	区の数だけで、自治会の数か読めない（前後の文なし）
+c00628	jido-seito	jido-seito#02	読めない軸がある	
+c01128	jido-seito	jido-seito#99	別の数	西大路小学校の柔軟化児童の数と割合
+c07069	jido-seito	jido-seito#99	別の数	入学予定の男児または女児が2人以下となる年齢の件数
+c07070	jido-seito	jido-seito#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c08031	jido-seito	jido-seito#02	読めない軸がある	
+c08123	jido-seito	jido-seito#99	別の数	日野小学校区の4歳児の数
+c10351	jido-seito	jido-seito#99	別の数	卒業する中学3年生と中学校に入学する子どもの数
+c11498	jido-seito	jido-seito#01	読めない軸がある	
+c00122	jigyohi	jigyohi#02	読めない軸がある	
+c00544	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c00568	jigyohi	jigyohi#10	読めない軸がある	
+c00775	jigyohi	jigyohi#01	読めない軸がある	
+c00780	jigyohi	jigyohi#01	読めない軸がある	
+c01244	jigyohi	jigyohi#01	読めない軸がある	
+c02126	jigyohi	jigyohi#01	読めない軸がある	
+c02689	jigyohi	jigyohi#11	読めない軸がある	
+c02724	jigyohi	jigyohi#99	別の数	特別定額給付金の対象世帯数と申請の割合
+c02850	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02852	jigyohi	jigyohi#01	読めない軸がある	
+c03405	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c04209	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c04464	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c04522	jigyohi	jigyohi#03	読めない軸がある	
+c04585	jigyohi	jigyohi#09	読めない軸がある	
+c04624	jigyohi	jigyohi#02	読めない軸がある	
+c05004	jigyohi	jigyohi#00	決められない	「1台当たり」の字だけで、何の額か字が無い（前後の文なし）
+c05547	jigyohi	jigyohi#04	そろう	
+c05768	jigyohi	jigyohi#06	読めない軸がある	
+c06335	jigyohi	jigyohi#01	読めない軸がある	
+c06473	jigyohi	jigyohi#08	読めない軸がある	
+c07453	jigyohi	jigyohi#04	読めない軸がある	
+c07464	jigyohi	jigyohi#09	読めない軸がある	
+c07466	jigyohi	jigyohi#09	読めない軸がある	
+c07484	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c07485	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c07502	jigyohi	jigyohi#01	読めない軸がある	
+c07609	jigyohi	jigyohi#99	別の数	一時借入金の限度額と利子の計算に使う金利
+c08348	jigyohi	jigyohi#06	読めない軸がある	
+c08349	jigyohi	jigyohi#12	読めない軸がある	
+c08427	jigyohi	jigyohi#07	読めない軸がある	
+c08463	jigyohi	jigyohi#12	読めない軸がある	
+c08476	jigyohi	jigyohi#99	別の数	共同購入でパソコンを安く導入できた額の合計（前回との差）
+c08477	jigyohi	jigyohi#99	別の数	プリンターの金額が前回より高くなった額
+c08806	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c08811	jigyohi	jigyohi#13	読めない軸がある	型に疑い：交付金のついた額で、契約・取得・価格より配分・割当てに近い
+c08812	jigyohi	jigyohi#13	読めない軸がある	型に疑い：交付金のついた額で、契約・取得・価格より配分・割当てに近い
+c09037	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09467	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09575	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09801	jigyohi	jigyohi#05	読めない軸がある	
+c09838	jigyohi	jigyohi#12	読めない軸がある	
+c09989	jigyohi	jigyohi#06	読めない軸がある	
+c10028	jigyohi	jigyohi#01	読めない軸がある	
+c10077	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10295	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10327	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10328	jigyohi	jigyohi#99	別の数	桜谷小学校で確保された額と残りの額（集めた資金）
+c10367	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10490	jigyohi	jigyohi#05	読めない軸がある	
+c10518	jigyohi	jigyohi#99	別の数	スポーツ協会から1団体への部活動費の限度額
+c10735	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10846	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10871	jigyohi	jigyohi#04	読めない軸がある	
+c11149	jigyohi	jigyohi#99	別の数	地域経済緊急支援事業の申請件数と申請の額
+c11553	jigyohi	jigyohi#99	別の数	先進地のガスのエアコン代（1時間当たり）
+c11559	jigyohi	jigyohi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c00351	jigyohi@soto	jigyohi@soto#99	別の数	ほかの市の不育症治療の助成の件数
+c01519	jigyohi@soto	jigyohi@soto#99	別の数	滋賀県の財源不足の見込みと事業の項目数
+c01520	jigyohi@soto	jigyohi@soto#01	読めない軸がある	
+c01521	jigyohi@soto	jigyohi@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02201	jigyohi@soto	jigyohi@soto#02	読めない軸がある	
+c07328	jigyohi@soto	jigyohi@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c03510	jigyosho	jigyosho#01	読めない軸がある	
+c13462	jigyosho	jigyosho#00	決められない	事業所の数の減少だけで、何の事業所か・いつからかの字が無い（前後の文なし）
+b1-084	jigyosho	jigyosho#03	読めない軸がある	
+b1-085	jigyosho	jigyosho#02	読めない軸がある	
+c08620	jikangai	jikangai#99	別の数	時間外勤務手当の1人当たりの支給額
+c13259	jikangai	jikangai#00	決められない	基準値と目標の時間数だが、1人当たりか、何の時間か字が無い（前後の文なし）
+b2-087	jikangai	jikangai#01；jikangai#02	読めない軸がある	
+c00220	jikangai-choka	jikangai-choka#09	読めない軸がある	
+c00221	jikangai-choka	jikangai-choka#06	読めない軸がある	
+c00223	jikangai-choka	jikangai-choka#08	そろう	
+c01643	jikangai-choka	jikangai-choka#00	決められない	時間の区切りと人数が並ぶが、前後の文は法の上限の話で、何の人数か読めない
+c01645	jikangai-choka	jikangai-choka#01	そろう	
+c01816	jikangai-choka	jikangai-choka#02	そろう	
+c02657	jikangai-choka	jikangai-choka#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02658	jikangai-choka	jikangai-choka#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c03714	jikangai-choka	jikangai-choka#07	そろう	
+c05484	jikangai-choka	jikangai-choka#03	そろう	
+c08796	jikangai-choka	jikangai-choka#06	読めない軸がある	
+c10441	jikangai-choka	jikangai-choka#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b3-096	jikangai-choka	jikangai-choka#99	別の数	各月の職員1人当たり平均の超過勤務時間（人数・割合でない）
+b3-100	jikangai-choka	jikangai-choka#04；jikangai-choka#05	そろう	
+b3-101	jikangai-choka	jikangai-choka#05	そろう	
+b3-103	jikangai-choka	jikangai-choka#04；jikangai-choka#05	そろう	
+c13263	jikangai@soto	jikangai@soto#00	決められない	基準値と目標の時間数だが、何の時間か、どこの値か字が無い（前後の文なし）
+b1-086	jikangai@soto	jikangai@soto#01；jikangai@soto#02	そろう	
+c07611	jinkenhi-yosan	jinkenhi-yosan#02	そろう	
+c10538	jinkenhi-yosan	jinkenhi-yosan#00	決められない	一般会計の総額とその4分の1の字だけで、値の字が無い
+c10539	jinkenhi-yosan	jinkenhi-yosan#01	そろう	
+c10546	jinkenhi-yosan	jinkenhi-yosan#00	決められない	一般会計の総額とその4分の1の字だけで、値の字が無い
+c10547	jinkenhi-yosan	jinkenhi-yosan#01	そろう	
+b2-088	jinkenhi-yosan	jinkenhi-yosan#01	そろう	
+b2-089	jinkenhi-yosan	jinkenhi-yosan#03	そろう	
+c00310	jinko	jinko#00	決められない	人数と年だけで、何の人数か字が無い
+c01180	jinko	jinko#02	読めない軸がある	
+c12390	jinko	jinko#00	決められない	何の人数か字が無い（前後の文なし）
+c13068	jinko	jinko#00	決められない	何の人数か字が無い（前後の文なし）
+c13294	jinko	jinko#00	決められない	何の人数か字が無い（前後の文なし）
+b3-104	jinko	jinko#01	読めない軸がある	
+b3-105	jinko	jinko#01	読めない軸がある	
+b3-106	jinko	jinko#01	読めない軸がある	
+b3-107	jinko	jinko#01；jinko#03	読めない軸がある	
+c00816	jinko-chiku	jinko-chiku#99	別の数	近所の団地の小さな子どもの数
+c02226	jinko-chiku	jinko-chiku#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13302	jinko-chiku	jinko-chiku#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13303	jinko-chiku	jinko-chiku#00	決められない	人口の減少の割合だが、どこの人口か字が無い（前後の文なし）
+c13304	jinko-chiku	jinko-chiku#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b1-087	jinko-chiku	jinko-chiku#01	読めない軸がある	
+b2-090	jinko-juki	jinko-juki#01	そろう	
+b2-091	jinko-juki	jinko-juki#01	読めない軸がある	
+b2-092	jinko-juki	jinko-juki#01；jinko-juki#02	読めない軸がある	
+c07395	jinko-kokusei	jinko-kokusei#02	そろう	同じ行の「集落別人口の前年比の減少」は別の数
+c07607	jinko-kokusei	jinko-kokusei#02	そろう	
+c12019	jinko-kokusei	jinko-kokusei#01	読めない軸がある	
+c12621	jinko-kokusei	jinko-kokusei#00	決められない	「同調査」が何か読めず、何の人数か決まらない（前後の文なし）
+c13464	jinko-kokusei	jinko-kokusei#02	読めない軸がある	
+b3-108	jinko-kokusei	jinko-kokusei#01	読めない軸がある	
+b3-109	jinko-kokusei	jinko-kokusei#01	そろう	
+b3-110	jinko-kokusei	jinko-kokusei#01	そろう	
+b3-111	jinko-kokusei	jinko-kokusei#01	そろう	
+c03902	jinko-nenrei	jinko-nenrei#08	読めない軸がある	
+c05885	jinko-nenrei	jinko-nenrei#01；jinko-nenrei#07	読めない軸がある	0歳以上15歳未満の人数を01に、18歳以上40歳未満の人数を07に入れた
+c07254	jinko-nenrei	jinko-nenrei#06	そろう	
+c12722	jinko-nenrei	jinko-nenrei#05	読めない軸がある	
+c13069	jinko-nenrei	jinko-nenrei#00	決められない	割合が2つ並ぶが、どの年齢区分の割合か字が無い（前後の文なし）
+b1-088	jinko-nenrei	jinko-nenrei#02；jinko-nenrei#04	読めない軸がある	台帳はファイルに無く README の字（国勢調査）による
+b1-089	jinko-nenrei	jinko-nenrei#01；jinko-nenrei#02；jinko-nenrei#03；jinko-nenrei#04	そろう	
+b1-090	jinko-nenrei	jinko-nenrei#01；jinko-nenrei#03	そろう	
+b1-091	jinko-nenrei	jinko-nenrei#02	読めない軸がある	
+c04955	jinko-nenrei@soto	jinko-nenrei@soto#01	読めない軸がある	
+c06100	jinko-suikei	jinko-suikei#01；jinko-suikei#02	読めない軸がある	
+c12070	jinko-suikei	jinko-suikei#00	決められない	2050年の人数と高齢化率だが、推計か目標か、何の人数か字が無い（前後の文なし）
+c12391	jinko-suikei	jinko-suikei#00	決められない	見込みの人数だが、何の人数か字が無い（前後の文なし）
+c12721	jinko-suikei	jinko-suikei#99	別の数	戦略の策定時の見込みとの差の人数
+b2-093	jinko-suikei	jinko-suikei#03；jinko-suikei#04	読めない軸がある	
+b2-094	jinko-suikei	jinko-suikei#03；jinko-suikei#04	読めない軸がある	
+b2-095	jinko-suikei	jinko-suikei#07；jinko-suikei#08	読めない軸がある	
+b2-096	jinko-suikei	jinko-suikei#03；jinko-suikei#04；jinko-suikei#05；jinko-suikei#06	読めない軸がある	
+c01179	jinko-suikei-shajinken	jinko-suikei-shajinken#99	別の数	ある日（2018年5月1日）の町の人口で、推計でない
+c03348	jinko-suikei-shajinken	jinko-suikei-shajinken#01	読めない軸がある	
+c12598	jinko-suikei-shajinken	jinko-suikei-shajinken#01；jinko-suikei-shajinken#03	読めない軸がある	
+c12723	jinko-suikei-shajinken	jinko-suikei-shajinken#02	読めない軸がある	
+c13070	jinko-suikei-shajinken	jinko-suikei-shajinken#02	読めない軸がある	
+c13295	jinko-suikei-shajinken	jinko-suikei-shajinken#04	読めない軸がある	
+b3-112	jinko-suikei-shajinken	jinko-suikei-shajinken#01	そろう	
+b3-113	jinko-suikei-shajinken	jinko-suikei-shajinken#02	そろう	
+b3-114	jinko-suikei-shajinken	jinko-suikei-shajinken#02	そろう	
+b3-115	jinko-suikei-shajinken	jinko-suikei-shajinken#01；jinko-suikei-shajinken#05	そろう	
+c03059	jinko-tenbo	jinko-tenbo#01；jinko-tenbo#02	読めない軸がある	
+c03188	jinko-tenbo	jinko-tenbo#01；jinko-tenbo#03	読めない軸がある	
+c05173	jinko-tenbo	jinko-tenbo#01	読めない軸がある	
+c11201	jinko-tenbo	jinko-tenbo#01	読めない軸がある	
+c12701	jinko-tenbo	jinko-tenbo#01；jinko-tenbo#04	読めない軸がある	
+c12724	jinko-tenbo	jinko-tenbo#00	決められない	年ごとの人数と「維持」の字だけで、何の人数か字が無い（前後の文なし）
+c12726	jinko-tenbo	jinko-tenbo#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12834	jinko-tenbo	jinko-tenbo#01；jinko-tenbo#04	読めない軸がある	
+c13071	jinko-tenbo	jinko-tenbo#03	読めない軸がある	前後の文は無いが「合計特殊出生率」の字がある
+c13271	jinko-tenbo	jinko-tenbo#00	決められない	目標の人数だが、何の人数か字が無い（前後の文なし）
+b1-092	jinko-tenbo	jinko-tenbo#01	読めない軸がある	
+b1-093	jinko-tenbo	jinko-tenbo#01	読めない軸がある	
+b1-094	jinko-tenbo	jinko-tenbo#01	読めない軸がある	
+c13087	jinko@soto	jinko@soto#00	決められない	どこの人口か字が無い（前後の文なし）
+c12084	jisatsu	jisatsu#03；jisatsu#04	読めない軸がある	
+c12085	jisatsu	jisatsu#00	決められない	基準値と目標の値だが、何の率か字が無い（前後の文なし）
+c12108	jisatsu	jisatsu#00	決められない	全国・滋賀県と並ぶ値だが、何の数か字が無い（前後の文なし）
+c12112	jisatsu	jisatsu#00	決められない	自殺者数・自殺死亡率の字はあるが、基準値・実績・目標のどれか字が無く、目標の値も並ぶ（前後の文なし）
+c12297	jisatsu	jisatsu#03；jisatsu#05；jisatsu#06；jisatsu#08	読めない軸がある	
+b2-097	jisatsu	jisatsu#01；jisatsu#02；jisatsu#04；jisatsu#07	そろう	
+b2-098	jisatsu	jisatsu#01；jisatsu#02；jisatsu#04；jisatsu#07	そろう	
+b3-116	jisatsu@soto	jisatsu@soto#01	読めない軸がある	
+c00323	jishubo	jishubo#01	読めない軸がある	
+c00324	jishubo	jishubo#01	そろう	
+c12700	jishubo	jishubo#03；jishubo#04	読めない軸がある	
+c12906	jishubo	jishubo#03；jishubo#04	読めない軸がある	
+c13162	jishubo	jishubo#03；jishubo#04	読めない軸がある	
+b1-095	jishubo	jishubo#02；jishubo#03；jishubo#04	そろう	
+b1-096	jishubo	jishubo#03；jishubo#04	そろう	
+b1-097	jishubo	jishubo#03；jishubo#04	そろう	
+c03486	jishubo-anketo	jishubo-anketo#01	そろう	
+c13508	jishubo-anketo	jishubo-anketo#01	読めない軸がある	
+c13535	jishubo-anketo	jishubo-anketo#01	読めない軸がある	
+c06122	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c07015	jisshitsu-hiritsu	jisshitsu-hiritsu#01；jisshitsu-hiritsu#03	読めない軸がある	
+c08008	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	値の字だけで何の数か字が無い（前後の文なし。shurui は決算とされている）
+c08009	jisshitsu-hiritsu	jisshitsu-hiritsu#03	読めない軸がある	
+c08010	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10136	jisshitsu-hiritsu	jisshitsu-hiritsu#05	読めない軸がある	型に疑い：比率は決算の額でないが、shurui が決算とされている
+c10483	jisshitsu-hiritsu	jisshitsu-hiritsu#02	読めない軸がある	
+c13537	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	額だけで、何の額か字が無い（前後の文なし）
+c13538	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13568	jisshitsu-hiritsu	jisshitsu-hiritsu#01；jisshitsu-hiritsu#02；jisshitsu-hiritsu#04	読めない軸がある	型に疑い：比率は決算の額でないが、行の shurui が決算とされている（行のほかの額についての型）
+c13569	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13601	jisshitsu-hiritsu	jisshitsu-hiritsu#01；jisshitsu-hiritsu#02；jisshitsu-hiritsu#03；jisshitsu-hiritsu#04	読めない軸がある	型に疑い：比率は決算の額でないが、行の shurui が決算とされている（行のほかの額についての型）
+c13625	jisshitsu-hiritsu	jisshitsu-hiritsu#02；jisshitsu-hiritsu#04	読めない軸がある	
+c13626	jisshitsu-hiritsu	jisshitsu-hiritsu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13653	jisshitsu-hiritsu	jisshitsu-hiritsu#02；jisshitsu-hiritsu#04	読めない軸がある	
+b2-099	jisshitsu-hiritsu	jisshitsu-hiritsu#02	そろう	
+b2-100	jisshitsu-hiritsu	jisshitsu-hiritsu#01	そろう	
+b2-101	jisshitsu-hiritsu	jisshitsu-hiritsu#01	そろう	
+c02468	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c05012	jisshitsu-kosaihi	jisshitsu-kosaihi#07	読めない軸がある	
+c06580	jisshitsu-kosaihi	jisshitsu-kosaihi#08	読めない軸がある	
+c07969	jisshitsu-kosaihi	jisshitsu-kosaihi#01	読めない軸がある	型に疑い：比率は決算の額でないが、shurui が決算とされている
+c07971	jisshitsu-kosaihi	jisshitsu-kosaihi#01	読めない軸がある	
+c08096	jisshitsu-kosaihi	jisshitsu-kosaihi#07	読めない軸がある	
+c08102	jisshitsu-kosaihi	jisshitsu-kosaihi#07	読めない軸がある	
+c08108	jisshitsu-kosaihi	jisshitsu-kosaihi#07	読めない軸がある	
+c08511	jisshitsu-kosaihi	jisshitsu-kosaihi#03	読めない軸がある	型に疑い：比率の増減は決算の額でないが、shurui が決算とされている
+c08925	jisshitsu-kosaihi	jisshitsu-kosaihi#01	読めない軸がある	
+c09437	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10875	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	上昇の幅だけで何の数か字が無い（前後の文なし）
+c13565	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13596	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	比率と増減の値だが、前後の文に値の字が無く何の比率か読めない
+c13620	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	比率と増減の値だが、前後の文に値の字が無く何の比率か読めない
+c13648	jisshitsu-kosaihi	jisshitsu-kosaihi#00	決められない	比率と増減の値だが、前後の文に値の字が無く何の比率か読めない
+c13672	jisshitsu-kosaihi	jisshitsu-kosaihi#02；jisshitsu-kosaihi#03	読めない軸がある	型に疑い：「過去３カ年平均」の字があり kako は平均が当たる。低下の幅の toki は年度の差
+b3-117	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04；jisshitsu-kosaihi#05；jisshitsu-kosaihi#06	読めない軸がある	
+b3-118	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	読めない軸がある	
+b3-119	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	読めない軸がある	
+b3-120	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	そろう	
+b3-121	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	読めない軸がある	
+b3-122	jisshitsu-kosaihi	jisshitsu-kosaihi#02；jisshitsu-kosaihi#04	読めない軸がある	toki の期間・kako の平均は3か年平均の比率についての型で、基準の値の型は読めない
+b3-123	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	読めない軸がある	
+b3-124	jisshitsu-kosaihi	jisshitsu-kosaihi#02；jisshitsu-kosaihi#04	読めない軸がある	toki の期間・kako の平均は3か年平均の比率についての型で、基準の値の型は読めない
+b3-125	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04	読めない軸がある	
+b3-126	jisshitsu-kosaihi	jisshitsu-kosaihi#02；jisshitsu-kosaihi#04	読めない軸がある	toki の期間・kako の平均は3か年平均の比率についての型で、基準の値の型は読めない
+b3-127	jisshitsu-kosaihi	jisshitsu-kosaihi#02；jisshitsu-kosaihi#04	読めない軸がある	toki の期間・kako の平均は3か年平均の比率についての型で、基準の値の型は読めない
+b3-128	jisshitsu-kosaihi	jisshitsu-kosaihi#01；jisshitsu-kosaihi#04；jisshitsu-kosaihi#05；jisshitsu-kosaihi#06	読めない軸がある	
+b1-098	jisshitsu-kosaihi@soto	jisshitsu-kosaihi@soto#01；jisshitsu-kosaihi@soto#02；jisshitsu-kosaihi@soto#03	読めない軸がある	
+b1-099	jisshitsu-kosaihi@soto	jisshitsu-kosaihi@soto#01；jisshitsu-kosaihi@soto#02；jisshitsu-kosaihi@soto#03	読めない軸がある	
+c02214	jisshitsu-shushi	jisshitsu-shushi#99	別の数	実質単年度収支の額
+c05361	jisshitsu-shushi	jisshitsu-shushi#01	読めない軸がある	
+c06121	jisshitsu-shushi	jisshitsu-shushi#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c07012	jisshitsu-shushi	jisshitsu-shushi#01	読めない軸がある	
+b2-102	jisshitsu-shushi	jisshitsu-shushi#01	そろう	
+b2-103	jisshitsu-shushi	jisshitsu-shushi#02	そろう	
+b2-104	jisshitsu-shushi	jisshitsu-shushi#01	そろう	
+c12622	josei-kanri	josei-kanri#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13253	josei-kanri	josei-kanri#00	決められない	基準値と目標の割合だが、何の割合か字が無い（前後の文なし）
+b3-129	josei-kanri	josei-kanri#01	そろう	
+b3-130	josei-kanri	josei-kanri#02；josei-kanri#03；josei-kanri#04	読めない軸がある	
+b3-131	josei-kanri	josei-kanri#01	そろう	
+b3-132	josei-kanri	josei-kanri#02；josei-kanri#03；josei-kanri#04；josei-kanri#05	そろう	
+c13252	josei-shunin	josei-shunin#00	決められない	基準値と目標の割合だが、何の割合か字が無い（前後の文なし）
+c13270	josei-shunin	josei-shunin#01	読めない軸がある	種類の字は無いが、人数（31人／91人）から計算した割合
+b1-100	josei-shunin	josei-shunin#01；josei-shunin#02；josei-shunin#03	そろう	
+b1-101	josei-shunin	josei-shunin#01；josei-shunin#02；josei-shunin#03	そろう	
+c12649	josei-shuro	josei-shuro#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c12650	josei-shuro	josei-shuro#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c13414	josei-shuro	josei-shuro#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13435	josei-shuro	josei-shuro#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b2-105	josei-shuro	josei-shuro#01；josei-shuro#02；josei-shuro#03；josei-shuro#04；josei-shuro#05；josei-shuro#06	読めない軸がある	
+b2-106	josei-shuro	josei-shuro#02；josei-shuro#03；josei-shuro#05；josei-shuro#06	読めない軸がある	
+c08879	josuido-minou	josuido-minou#01	読めない軸がある	型に疑い：未納額は決算の額でないが、shurui が決算とされている
+c13465	josuido-minou	josuido-minou#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13478	josuido-minou	josuido-minou#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13485	josuido-minou	josuido-minou#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13486	josuido-minou	josuido-minou#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13524	josuido-minou	josuido-minou#99	別の数	水道事業の工事負担金の未収金（過年度分）
+c13552	josuido-minou	josuido-minou#02	読めない軸がある	
+c13590	josuido-minou	josuido-minou#01	読めない軸がある	
+c13594	josuido-minou	josuido-minou#03	読めない軸がある	
+c01484	jugai	jugai#02	そろう	
+c02266	jugai	jugai#01	そろう	
+c06699	jugai	jugai#01	読めない軸がある	
+c06700	jugai	jugai#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02067	jugai-hokaku	jugai-hokaku#99	別の数	猿の群れを減らす目標の頭数と残りの頭数
+c02125	jugai-hokaku	jugai-hokaku#01	そろう	
+c02128	jugai-hokaku	jugai-hokaku#03	読めない軸がある	
+c02191	jugai-hokaku	jugai-hokaku#99	別の数	侵入防止柵の総延長
+c02311	jugai-hokaku	jugai-hokaku#01；jugai-hokaku#04	読めない軸がある	
+c02312	jugai-hokaku	jugai-hokaku#02	そろう	
+c02313	jugai-hokaku	jugai-hokaku#05；jugai-hokaku#06	読めない軸がある	
+c04543	jugai-hokaku	jugai-hokaku#99	別の数	水稲の有害鳥獣による被害額
+c04577	jugai-hokaku	jugai-hokaku#02	そろう	
+c07064	jugai-hokaku	jugai-hokaku#07	読めない軸がある	
+c07573	jugai-hokaku	jugai-hokaku#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c08742	jugai-hokaku	jugai-hokaku#05	読めない軸がある	
+c08743	jugai-hokaku	jugai-hokaku#08	読めない軸がある	
+c11207	jugai-hokaku	jugai-hokaku#01	そろう	
+c12501	jugai-hokaku	jugai-hokaku#00	決められない	基準値と目標の頭数だが、何の頭数か字が無い（前後の文なし）
+c13468	jugai-hokaku	jugai-hokaku#08	読めない軸がある	
+b3-133	jugai-hokaku	jugai-hokaku#01；jugai-hokaku#07	読めない軸がある	
+c06943	jugai-hokaku@soto	jugai-hokaku@soto#99	別の数	滋賀県に生息するツキノワグマの頭数の推定
+c07972	jugai-saku	jugai-saku#00	決められない	「総延長」の字だけで、何の延長か字が無い（前後の文なし）
+c10768	jugai-saku	jugai-saku#01	読めない軸がある	
+c10788	jugai-saku	jugai-saku#00	決められない	「総延長」の字だけで、前後の文に柵の字が無い
+c02169	juminzei	juminzei#99	別の数	法人税割の税率を引き下げた場合の減収の試算
+c02747	juminzei	juminzei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02754	juminzei	juminzei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02827	juminzei	juminzei#00	決められない	減額補正の割合だけで、何の税か字が無い（前後の文なし）
+c03177	juminzei	juminzei#05	読めない軸がある	
+c04483	juminzei	juminzei#99	別の数	均等割の1人当たりの額（税率の定め）
+c07519	juminzei	juminzei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c08297	juminzei	juminzei#04	読めない軸がある	
+c08578	juminzei	juminzei#09	読めない軸がある	
+c08805	juminzei	juminzei#01	読めない軸がある	
+c09396	juminzei	juminzei#05	読めない軸がある	
+c09408	juminzei	juminzei#99	別の数	経済が5割落ち込んだ場合の税収の割合（仮定の話）
+c09409	juminzei	juminzei#00	決められない	社の数と年度だけで、何の数か字が無い（前後の文なし）
+c09472	juminzei	juminzei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09473	juminzei	juminzei#99	別の数	寡婦・寡夫・未婚のひとり親の控除の改正による住民税の減収の見込み
+c10908	juminzei	juminzei#03	読めない軸がある	
+c10911	juminzei	juminzei#03	読めない軸がある	
+c10993	juminzei	juminzei#99	別の数	給与所得控除の見直しによる町税の減収の見込み
+c11234	juminzei	juminzei#99	別の数	特定親族特別控除による影響額の推計
+c11364	juminzei	juminzei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13548	juminzei	juminzei#06	読めない軸がある	
+c13632	juminzei	juminzei#07	読めない軸がある	
+b1-102	juminzei	juminzei#08	そろう	
+b1-103	juminzei	juminzei#01；juminzei#02；juminzei#04	そろう	
+c01324	jumyo	jumyo#01	読めない軸がある	
+b2-107	jumyo	jumyo#02；jumyo#03	読めない軸がある	
+b3-134	jumyo@soto	jumyo@soto#01；jumyo@soto#02	読めない軸がある	
+b1-104	jutaku	jutaku#01；jutaku#02	読めない軸がある	
+c02074	jutaku-reform	jutaku-reform#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c02112	jutaku-reform	jutaku-reform#01；jutaku-reform#02	読めない軸がある	
+c02113	jutaku-reform	jutaku-reform#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09766	jutaku-reform	jutaku-reform#99	別の数	8月末の時点の住宅リフォームの予算の残り
+c12659	jutaku-reform	jutaku-reform#00	決められない	基準値と目標の額だが、何の額か字が無い（前後の文なし）
+c13125	jutaku-reform	jutaku-reform#00	決められない	基準値と目標の額だが、何の額か字が無い（前後の文なし）
+c13372	jutaku-reform	jutaku-reform#01	読めない軸がある	
+c13395	jutaku-reform	jutaku-reform#00	決められない	件数と額だけで、何の件数か字が無い（前後の文なし）
+c13416	jutaku-reform	jutaku-reform#01	読めない軸がある	
+c13448	jutaku-reform	jutaku-reform#01；jutaku-reform#03	読めない軸がある	助成対象工事の額を03に、商品券交付の額を01に入れた
+b2-108	jutaku-reform	jutaku-reform#03；jutaku-reform#04；jutaku-reform#05；jutaku-reform#06；jutaku-reform#07；jutaku-reform#08	読めない軸がある	
+b2-109	jutaku-reform	jutaku-reform#03；jutaku-reform#04；jutaku-reform#05；jutaku-reform#06；jutaku-reform#07；jutaku-reform#08	読めない軸がある	
+b2-110	jutaku-reform	jutaku-reform#04；jutaku-reform#05；jutaku-reform#07；jutaku-reform#08	読めない軸がある	
+c00196	jutaku-tokei	jutaku-tokei#01	読めない軸がある	
+c00199	jutaku-tokei	jutaku-tokei#02	読めない軸がある	
+c01569	jutaku-tokei	jutaku-tokei#04	読めない軸がある	
+c01972	jutaku-tokei	jutaku-tokei#04	読めない軸がある	
+c05691	jutaku-tokei	jutaku-tokei#04；jutaku-tokei#05	読めない軸がある	
+c12133	jutaku-tokei	jutaku-tokei#99	別の数	漏水修理委託業務等の委託料の対前年度比の増
+c12136	jutaku-tokei	jutaku-tokei#00	決められない	住宅の割合だが、何の割合か字が無い（前後の文なし）
+b3-135	jutaku-tokei	jutaku-tokei#03	そろう	
+c02422	kaigo-chosa	kaigo-chosa#99	別の数	令和2年1月の在宅介護実態調査とニーズ調査の対象者の数
+b1-105	kaigo-chosa	kaigo-chosa#01	そろう	
+b1-106	kaigo-chosa	kaigo-chosa#02	読めない軸がある	
+c00987	kaigo-hokenryo	kaigo-hokenryo#01	そろう	
+c00989	kaigo-hokenryo	kaigo-hokenryo#01	読めない軸がある	
+c00990	kaigo-hokenryo	kaigo-hokenryo#99	別の数	所得段階（11段階・12段階）ごとの人口比
+c08814	kaigo-hokenryo	kaigo-hokenryo#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c08820	kaigo-hokenryo	kaigo-hokenryo#99	別の数	第1号被保険者の数と軽減の対象者の数
+c10636	kaigo-hokenryo	kaigo-hokenryo#01；kaigo-hokenryo#02	読めない軸がある	
+c10637	kaigo-hokenryo	kaigo-hokenryo#01	そろう	
+c11215	kaigo-hokenryo	kaigo-hokenryo#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c11217	kaigo-hokenryo	kaigo-hokenryo#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12196	kaigo-hokenryo	kaigo-hokenryo#00	決められない	月額と年額の字だけで、何の額か字が無い（前後の文なし）
+b2-111	kaigo-hokenryo	kaigo-hokenryo#03	読めない軸がある	
+b2-112	kaigo-hokenryo	kaigo-hokenryo#01；kaigo-hokenryo#03	そろう	
+c01201	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#01	読めない軸がある	
+c05575	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#99	別の数	訪問介護の利益率
+c05579	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#04	読めない軸がある	
+c10634	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#03	読めない軸がある	
+c10780	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#03；kaigo-hoshu-kaitei#04	読めない軸がある	
+c10783	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10784	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#04	読めない軸がある	
+c10948	kaigo-hoshu-kaitei	kaigo-hoshu-kaitei#02	読めない軸がある	
+c01200	kaigo-jinzai	kaigo-jinzai#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c01204	kaigo-jinzai	kaigo-jinzai#01；kaigo-jinzai#02；kaigo-jinzai#03	読めない軸がある	
+c01205	kaigo-jinzai	kaigo-jinzai#99	別の数	町内の介護職員の非正規職員の割合
+c01207	kaigo-jinzai	kaigo-jinzai#99	別の数	介護の正規職員の給与水準（月額）と県平均
+c02443	kaigo-jinzai	kaigo-jinzai#99	別の数	1つの訪問介護の事業所の職員の平均年齢と年代ごとの人数
+c02488	kaigo-jinzai	kaigo-jinzai#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c09169	kaigo-jinzai	kaigo-jinzai#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c10947	kaigo-jinzai	kaigo-jinzai#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b3-136	kaigo-jinzai	kaigo-jinzai#99	別の数	事業所調査の「介護職員の数は適切か」の回答の分布
+c01202	kaigo-jinzai@soto	kaigo-jinzai@soto#01	読めない軸がある	
+c02442	kaigo-jinzai@soto	kaigo-jinzai@soto#99	別の数	60歳以上の訪問介護職員の割合
+c02821	kaigo-jinzai@soto	kaigo-jinzai@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c05580	kaigo-jinzai@soto	kaigo-jinzai@soto#99	別の数	全国の介護の事業所の倒産の件数
+c08635	kaigo-kyufu	kaigo-kyufu#07	読めない軸がある	
+c08790	kaigo-kyufu	kaigo-kyufu#06	読めない軸がある	
+c10812	kaigo-kyufu	kaigo-kyufu#03	読めない軸がある	型に疑い：比率は決算の額でないが、shurui が決算とされている。当初予算額との差も並ぶ
+c11018	kaigo-kyufu	kaigo-kyufu#01	読めない軸がある	
+c11331	kaigo-kyufu	kaigo-kyufu#01；kaigo-kyufu#02；kaigo-kyufu#03	読めない軸がある	型に疑い：daicho・shurui は決算の資料の額についての型で、推計と比率の型と食い違う
+c12189	kaigo-kyufu	kaigo-kyufu#00	決められない	割合だが、何の割合か字が無い（前後の文なし）
+c13472	kaigo-kyufu	kaigo-kyufu#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13504	kaigo-kyufu	kaigo-kyufu#03	読めない軸がある	
+c13514	kaigo-kyufu	kaigo-kyufu#02；kaigo-kyufu#03；kaigo-kyufu#04	読めない軸がある	
+c13521	kaigo-kyufu	kaigo-kyufu#02；kaigo-kyufu#03；kaigo-kyufu#04	読めない軸がある	
+c13583	kaigo-kyufu	kaigo-kyufu#03	読めない軸がある	
+c13609	kaigo-kyufu	kaigo-kyufu#03	読めない軸がある	
+c13659	kaigo-kyufu	kaigo-kyufu#03	読めない軸がある	
+b1-107	kaigo-kyufu	kaigo-kyufu#01；kaigo-kyufu#02；kaigo-kyufu#03	読めない軸がある	計画比率の shurui・daicho は行の型に無い（行の型は額についてのもの）
+b1-108	kaigo-kyufu	kaigo-kyufu#01；kaigo-kyufu#02；kaigo-kyufu#03	読めない軸がある	計画比率の shurui は行の型に無い（行の型は額についてのもの）
+b1-109	kaigo-kyufu	kaigo-kyufu#01；kaigo-kyufu#02；kaigo-kyufu#03	読めない軸がある	計画比率の shurui は行の型に無い（行の型は額についてのもの）
+b1-110	kaigo-kyufu	kaigo-kyufu#05	読めない軸がある	
+c00985	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#01；kaigo-kyufu-keikaku#02	読めない軸がある	
+c00986	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#01	読めない軸がある	
+c06690	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#05	読めない軸がある	
+c10635	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#01	読めない軸がある	
+c12195	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	額だけで、何の額か字が無い（前後の文なし）
+c13498	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#03；kaigo-kyufu-keikaku#08；kaigo-kyufu-keikaku#09	読めない軸がある	
+c13503	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#03；kaigo-kyufu-keikaku#07；kaigo-kyufu-keikaku#08；kaigo-kyufu-keikaku#09	読めない軸がある	行に3年間の合計と年度の値が並び、toki は数ごとに違う
+c13553	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	3年間の額と年額が並ぶが、何の額か字が無い（前後の文なし）
+c13581	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	3年間の額と年額が並ぶが、何の額か字が無い（前後の文なし）
+c13607	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	3年間の額と年額が並ぶが、何の額か字が無い（前後の文なし）
+c13635	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	3年間の額と年額が並ぶが、何の額か字が無い（前後の文なし）
+c13657	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#00	決められない	3年間の額と年額が並ぶが、何の額か字が無い（前後の文なし）
+b2-113	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#99	別の数	総給付費の計画値に対する実績の比率（計画書の表）
+b2-114	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#04	読めない軸がある	
+b2-115	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#04	読めない軸がある	
+b2-116	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#03	読めない軸がある	
+b2-117	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#06	読めない軸がある	
+b2-118	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#05	読めない軸がある	
+b2-119	kaigo-kyufu-keikaku	kaigo-kyufu-keikaku#03；kaigo-kyufu-keikaku#04；kaigo-kyufu-keikaku#06；kaigo-kyufu-keikaku#10	読めない軸がある	
+c08789	kaigo-kyufu-yosan	kaigo-kyufu-yosan#99	別の数	第7期の事業計画の1年目の保険給付費の見込みと1か月当たりの額
+c09126	kaigo-kyufu-yosan	kaigo-kyufu-yosan#99	別の数	介護給付費準備基金への積立ての額と財源
+c10811	kaigo-kyufu-yosan	kaigo-kyufu-yosan#01；kaigo-kyufu-yosan#02	そろう	
+c11016	kaigo-kyufu-yosan	kaigo-kyufu-yosan#01	読めない軸がある	
+c11017	kaigo-kyufu-yosan	kaigo-kyufu-yosan#01	読めない軸がある	
+c12167	kaigo-tekisei	kaigo-tekisei#00	決められない	基準値と目標の値だが、何の数か、単位の字が無い（前後の文なし）
+b3-137	kaigo-tekisei	kaigo-tekisei#01；kaigo-tekisei#03	そろう	
+b3-138	kaigo-tekisei	kaigo-tekisei#01；kaigo-tekisei#02；kaigo-tekisei#03	読めない軸がある	
+c12168	kaigo-tekisei-totsugo	kaigo-tekisei-totsugo#00	決められない	基準値と目標の値だが、何の数か、単位の字が無い（前後の文なし）
+b1-111	kaigo-tekisei-totsugo	kaigo-tekisei-totsugo#01；kaigo-tekisei-totsugo#02	そろう	
+c04643	kaigo-yobo	kaigo-yobo#04	読めない軸がある	
+c04645	kaigo-yobo	kaigo-yobo#05	そろう	
+c06064	kaigo-yobo	kaigo-yobo#04	読めない軸がある	
+c06066	kaigo-yobo	kaigo-yobo#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c07056	kaigo-yobo	kaigo-yobo#06	読めない軸がある	
+c12094	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c12158	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c12296	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c12310	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c12689	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c12894	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+c13146	kaigo-yobo	kaigo-yobo#00	決められない	基準値と目標の値だが、何の数か字が無い（前後の文なし）
+b2-120	kaigo-yobo	kaigo-yobo#01；kaigo-yobo#02；kaigo-yobo#03	読めない軸がある	
+b2-121	kaigo-yobo	kaigo-yobo#02；kaigo-yobo#03	読めない軸がある	
+b2-122	kaigo-yobo	kaigo-yobo#01；kaigo-yobo#02；kaigo-yobo#03	読めない軸がある	
+c07521	kaikei-nendo	kaikei-nendo#01	読めない軸がある	
+c08593	kaikei-nendo	kaikei-nendo#01	読めない軸がある	
+c08954	kaikei-nendo	kaikei-nendo#00	決められない	人数だけで、何の人数か字が無い（前後の文なし）
+c08983	kaikei-nendo	kaikei-nendo#00	決められない	人数だけで、何の人数か字が無い（前後の文なし）
+c09676	kaikei-nendo	kaikei-nendo#00	決められない	人数だけで、何の人数か字が無い（前後の文なし）
+c10217	kaikei-nendo	kaikei-nendo#00	決められない	人数だけで、何の人数か字が無い（前後の文なし）
+c11480	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11482	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11483	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11485	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11487	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11488	kaikei-nendo	kaikei-nendo#00	決められない	割合だけで、何の割合か字が無い（前後の文なし）
+c11710	kaikei-nendo	kaikei-nendo#01	読めない軸がある	
+c04190	kaikei-nendo-gaku	kaikei-nendo-gaku#05	読めない軸がある	
+c05434	kaikei-nendo-gaku	kaikei-nendo-gaku#04	読めない軸がある	
+c05435	kaikei-nendo-gaku	kaikei-nendo-gaku#01	読めない軸がある	
+c08217	kaikei-nendo-gaku	kaikei-nendo-gaku#02	読めない軸がある	
+c08941	kaikei-nendo-gaku	kaikei-nendo-gaku#00	決められない	額だけで、何の額か字が無い（前後の文なし）
+c08967	kaikei-nendo-gaku	kaikei-nendo-gaku#03	読めない軸がある	
+c09137	kaikei-nendo-gaku	kaikei-nendo-gaku#06	読めない軸がある	
+c10533	kaikei-nendo-gaku	kaikei-nendo-gaku#01；kaikei-nendo-gaku#02	読めない軸がある	
+c10541	kaikei-nendo-gaku	kaikei-nendo-gaku#07	読めない軸がある	
+c10549	kaikei-nendo-gaku	kaikei-nendo-gaku#07	読めない軸がある	
+c11412	kaikei-nendo-gaku	kaikei-nendo-gaku#99	別の数	給与関係の条件を見直した方と役場の健康保険に加入された方の人数
+c11838	kaikei-nendo-gaku	kaikei-nendo-gaku#08	読めない軸がある	
+c07588	kaikei-nendo-gaku@soto	kaikei-nendo-gaku@soto#01	読めない軸がある	
+c07219	kaikei-nendo@soto	kaikei-nendo@soto#99	別の数	日野町の会計年度任用職員のうち、給与改善を望まないとした方を除いた人数
+c03622	kanko-iriko	kanko-iriko#01	読めない軸がある	
+c05302	kanko-iriko	kanko-iriko#01	読めない軸がある	
+c12071	kanko-iriko	kanko-iriko#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c12878	kanko-iriko	kanko-iriko#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c13088	kanko-iriko	kanko-iriko#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+c13136	kanko-iriko	kanko-iriko#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c13345	kanko-iriko	kanko-iriko#01	読めない軸がある	
+c13376	kanko-iriko	kanko-iriko#01	読めない軸がある	
+b3-139	kanko-iriko	kanko-iriko#02	読めない軸がある	
+b3-140	kanko-iriko	kanko-iriko#03；kanko-iriko#04；kanko-iriko#05	読めない軸がある	
+b3-141	kanko-iriko	kanko-iriko#01	読めない軸がある	
+b3-142	kanko-iriko	kanko-iriko#04；kanko-iriko#05；kanko-iriko#06	読めない軸がある	
+b3-143	kanko-iriko	kanko-iriko#07；kanko-iriko#08	読めない軸がある	
+c12665	kanko-iriko-3nen	kanko-iriko-3nen#00	決められない	基準値と目標の人数だが、何の人数か、過去3年平均かの字が無い（前後の文なし）
+c12670	kanko-iriko-3nen	kanko-iriko-3nen#00	決められない	基準値と目標の人数だが、何の人数か、過去3年平均かの字が無い（前後の文なし）
+b1-112	kanko-iriko-3nen	kanko-iriko-3nen#01；kanko-iriko-3nen#02；kanko-iriko-3nen#03	読めない軸がある	
+b1-113	kanko-iriko-3nen	kanko-iriko-3nen#01；kanko-iriko-3nen#02；kanko-iriko-3nen#03	読めない軸がある	
+b1-114	kanko-iriko-3nen	kanko-iriko-3nen#01；kanko-iriko-3nen#02；kanko-iriko-3nen#03	読めない軸がある	
+c11536	kanko-iriko@soto	kanko-iriko@soto#00	決められない	何の数か字が無い（前後の文なし、値の字だけ）
+b2-123	kanko-iriko@soto	kanko-iriko@soto#01	読めない軸がある	
+b2-124	kanko-iriko@soto	kanko-iriko@soto#02；kanko-iriko@soto#03；kanko-iriko@soto#04	読めない軸がある	
+c00796	kanko2	kanko2#01	そろう	
+c00810	kanko2	kanko2#01	読めない軸がある	
+c00895	kanko2	kanko2#06	読めない軸がある	
+c00947	kanko2	kanko2#07	読めない軸がある	
+c01558	kanko2	kanko2#08	そろう	
+c01560	kanko2	kanko2#09	読めない軸がある	
+c01950	kanko2	kanko2#00	決められない	回数と人数だけで、何の数か字が無い（前後の文なし）
+c03475	kanko2	kanko2#02	読めない軸がある	
+c04898	kanko2	kanko2#02	読めない軸がある	
+c05604	kanko2	kanko2#03；kanko2#04	そろう	
+c05605	kanko2	kanko2#05	読めない軸がある	
+c06526	kanko2	kanko2#02	読めない軸がある	
+c07409	kanko2	kanko2#03；kanko2#04	読めない軸がある	
+c12458	kanko2	kanko2#00	決められない	基準値と目標の人数だが、何の人数か字が無い（前後の文なし）
+c01620	kankyo-joyozei	kankyo-joyozei#01	読めない軸がある	
+c01625	kankyo-joyozei	kankyo-joyozei#01	読めない軸がある	
+c01626	kankyo-joyozei	kankyo-joyozei#00	決められない	額だけで、何の額か字が無い（前後の文なし）
+c01678	kankyo-joyozei	kankyo-joyozei#00	決められない	額だけで、何の額か字が無い（前後の文なし）
+c01843	kankyo-joyozei	kankyo-joyozei#01	読めない軸がある	
+c03811	kankyo-joyozei	kankyo-joyozei#01；kankyo-joyozei#02	読めない軸がある	
+c05673	kankyo-joyozei	kankyo-joyozei#03	読めない軸がある	
+b3-144	kankyo-joyozei	kankyo-joyozei#03	読めない軸がある	
+b3-145	kankyo-joyozei	kankyo-joyozei#02；kankyo-joyozei#04；kankyo-joyozei#05	読めない軸がある	
