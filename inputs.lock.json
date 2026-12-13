@@ -5,7 +5,7 @@
   },
   "shiga-hino-plans": {
     "sha": "12421c82ed89c5bcac5dd16de542bba19ebf4eb0",
-    "files": ["data/sources_index.tsv", "data/text/*/*.txt", "data/text_raw/*/*.txt"]
+    "files": ["data/sources_index.tsv", "data/text/*/*.txt", "data/text_raw/*/*.txt", "data/plans/*.json"]
   },
   "hino-town-docs": {
     "sha": "fae1bcd962dcd87ef8184c10ddb193d8070c5782",
