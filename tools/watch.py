@@ -28,7 +28,7 @@ def tsugi(yy, mm):
     return (yy + 1, 1) if mm == 12 else (yy, mm + 1)
 # 統計ごとの、新しい公表の見つけ方 ----------------------------------------
 def atarashii_kaigo_jokyo(rows, kyo):
-    """月報は月ごとにページがある。台帳のいちばん新しい月の次から今月までのページがあるかを見る。取り込むのは各年9月分。"""
+    """月報は月ごとにページがある。台帳のいちばん新しい月の次から今月までのページがあるかを見る。取り込むのは各年3月分と9月分。"""
     out, hoka = [], 0
     tsuki = sorted({r["file"][:4] for r in rows if r["file"][:4].isdigit()})
     if not tsuki: return out, ["台帳が空"]
@@ -40,9 +40,9 @@ def atarashii_kaigo_jokyo(rows, kyo):
         url = f"https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m{yy:02d}/{ym}.html"
         st, _ = get(url)
         if st == 200:
-            if mm == 9: out.append({"torikomi": "kaigo-jokyo", "nani": f"20{yy:02d}年9月分", "url": url, "tsugi": f"python3 -B tools/kaigo_jokyo_shutoku.py <フォルダ> {ym} のあと tools/kaigo_jokyo.py と tools/kensa.py"})
+            if mm in (3, 9): out.append({"torikomi": "kaigo-jokyo", "nani": f"20{yy:02d}年{mm}月分", "url": url, "tsugi": f"python3 -B tools/kaigo_jokyo_shutoku.py <フォルダ> {ym} のあと tools/kaigo_jokyo.py と tools/kensa.py"})
             else: hoka += 1
-    return out, [f"取り込みの対象でない月（9月分以外）で公表されているページ：{hoka}"]
+    return out, [f"取り込みの対象でない月（3月分・9月分以外）で公表されているページ：{hoka}"]
 def atarashii_kokusei(rows, kyo):
     """e-Stat のファイルの一覧のページ（台帳の page の列）を見る。
     見るもの：(1) 各回の「都道府県・市区町村別の主な結果」で、台帳のいちばん新しい調査年より後の回。
@@ -93,6 +93,25 @@ def main():
             if st != 200: rep["findings"]["torenai"].append({"torikomi": t["id"], "id": r["id"], "url": r["url"], "jotai": st})
             elif hashlib.sha256(b).hexdigest() != r["sha256"]:
                 rep["findings"]["sashikae"].append({"torikomi": t["id"], "id": r["id"], "url": r["url"], "daicho": r["sha256"], "ima": hashlib.sha256(b).hexdigest(), "bytes": len(b)})
+    # 掲載ページの字で見つける統計（teigi/watch-page.tsv）。ページの字（タグを除く）から、決まった形の字を全部拾い、知っている字（kichi）に無いものを新しい公表とする
+    import re, html
+    wp = rd("teigi/watch-page.tsv") if os.path.exists(os.path.join(ROOT, "teigi/watch-page.tsv")) else []
+    for w in wp:
+        st, b = get(w["page"])
+        if st != 200: kazu["shippai"] += 1; rep["memo"].append(f"{w['torikomi']}：掲載ページが取れない（{st}） {w['page']}"); continue
+        enc = "cp932" if re.search(rb"charset=[\"']?(shift_jis|sjis|x-sjis|windows-31j)", b[:3000], re.I) else "utf-8"
+        raw = b.decode(enc, "replace")
+        # miru が「html」のときは、ページのもとの字（リンク先など）を見る。「字」のときは、タグを除いた字を見る
+        txt = raw if w["miru"] == "html" else html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", raw, flags=re.S))))
+        mita = sorted({m.group(0) for m in re.finditer(w["seiki"], txt)})
+        if "--kichi" in sys.argv: print("KICHI", w["torikomi"], w["page"], "；".join(mita), sep="\t")
+        kichi = [k for k in w["kichi"].split("；") if k]
+        if not mita and w["zero"] == "よい": rep["memo"].append(f"{w['torikomi']}：掲載ページに、決まった形の字はまだ無い {w['page']}"); continue
+        if not mita: kazu["shippai"] += 1; rep["memo"].append(f"{w['torikomi']}：掲載ページに、決まった形の字が1つも無い（ページの形が変わった） {w['page']}"); continue
+        for m in mita:
+            if m not in kichi: rep["findings"]["atarashii"].append({"torikomi": w["torikomi"], "nani": m, "url": w["page"], "tsugi": w["tsugi"]})
+        rep["memo"].append(f"{w['torikomi']}：掲載ページの決まった形の字 {len(mita)}、うち知っている字 {sum(1 for m in mita if m in kichi)}")
+    rep["minai"] = [i for i in rep["minai"] if i not in {w["torikomi"] for w in wp}]
     rep["kazu"] = kazu
     f = rep["findings"]
     print(f"# 巡回の結果（{rep['kyo']}）\n")

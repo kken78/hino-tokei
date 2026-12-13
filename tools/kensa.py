@@ -1,5 +1,5 @@
 # 検査。失敗は、件数と該当の行を示して止める。
-# 使い方：python3 -B tools/kensa.py [取得したファイルのフォルダ]
+# 使い方：python3 -I -B tools/kensa.py [取得したファイルのフォルダ]
 import sys, os, csv, hashlib
 from decimal import Decimal, ROUND_HALF_UP
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,43 +11,71 @@ def rd_all(sub):
     for fn in sorted(os.listdir(os.path.join(ROOT, "data", sub))):
         for r in rd(f"data/{sub}/{fn}"): r["_tori"] = fn[:-4]; out.append(r)
     return out
-komoku, atai, shutten, torikomi = rd("teigi/komoku.tsv"), rd_all("atai"), rd_all("shutten"), rd("teigi/torikomi.tsv")
+komoku, atai, keisan, shutten, torikomi = rd("teigi/komoku.tsv"), rd_all("atai"), rd_all("keisan"), rd_all("shutten"), rd("teigi/torikomi.tsv")
 ng = []
 tid = [r["id"] for r in torikomi]
 def chk(name, bad):
     print(f"{name}：{'よい' if not bad else '失敗 ' + str(len(bad))}")
     for b in bad[:20]: print("   ", b)
     ng.extend(bad)
-SHURUI = {"資料の値", "ツールが割った値", "発言された数"}
 JOTAI = {"数値がある", "欄が空", "数値を示さない説明がある", "調べた範囲に見つからない"}
 kid = [r["id"] for r in komoku]; sid = [r["id"] for r in shutten]
 chk("項目の id が重ならない", sorted({i for i in kid if kid.count(i) > 1}))
-chk("出典の id が重ならない", sorted({i for i in sid if sid.count(i) > 1}))
-chk("値と台帳のファイルの名前が取り込みの手順にある", sorted({r["_tori"] for r in atai + shutten if r["_tori"] not in tid}))
-chk("項目の決定の欄", [r["id"] for r in komoku if r["kettei"] != "案" and not r["kettei"][:4].isdigit()])
-chk("値の項目が項目の表にある", [r for r in atai if r["suji"] not in kid])
-chk("値の出典が台帳にある", [(r["suji"], r["shiryo"]) for r in atai for s in r["shiryo"].split("；") if s not in sid])
-chk("種類と状態の字", [r for r in atai if r["shurui"] not in SHURUI or r["jotai"] not in JOTAI])
-chk("必ず書く列", [r for r in atai if not (r["suji"] and r["chiiki"] and r["jiten"] and r["jotai"] and r["shiryo"])])
-chk("状態と値", [r for r in atai if (r["jotai"] == "数値がある") != (r["atai"] != "")])
-key = [(r["suji"], r["chiiki"], r["jiten"], r["shurui"]) for r in atai]
-chk("同じ項目・地域・時点・種類の行が1つ", sorted({k for k in key if key.count(k) > 1}))
-chk("台帳の必ず書く列", [r["id"] for r in shutten if not all(r[c] for c in ("name", "hakkou", "url", "sha256", "shutoku", "joken", "han"))])
-# ツールが割った値：inyo の式「a ÷ b × 100」の a と b が、同じ地域・時点の資料の値の行にあり、割り直した結果が同じ
+chk("もとの資料の id が重ならない", sorted({i for i in sid if sid.count(i) > 1}))
+chk("数値の表・計算した数値の表・もとの資料の一覧のファイルの名前が取り込みの手順にある", sorted({r["_tori"] for r in atai + keisan + shutten if r["_tori"] not in tid}))
 import re
+# 項目の表の列（hino-context の teigi/suji.tsv の列のうち、このリポジトリで持つもの）
+KOMOKU_RETSU = ["id", "name", "nani", "tani", "iikata", "toki", "chiiki", "chui", "kettei"]
+with open(os.path.join(ROOT, "teigi", "komoku.tsv"), encoding="utf-8", newline="") as f: h = f.readline().rstrip("\n").split("\t")
+chk("項目の表の列", [] if h == KOMOKU_RETSU else [h])
+chk("項目の表の id・name・nani が空でない", [r["id"] for r in komoku if not (r["id"] and r["name"] and r["nani"])])
+chk("項目の決定の欄が「YYYY-MM-DD」か「案」", [(r["id"], r["kettei"]) for r in komoku if r["kettei"] != "案" and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["kettei"])])
+# 数値の表（data/atai/）と計算した数値の表（data/keisan/）の列（SCHEMA.md 2.1）
+RETSU = {"atai": ["suji", "chiiki", "jiten", "nen", "atai", "shurui", "jotai", "shiryo", "basho", "ran", "hani", "kakunin", "chu"],
+         "keisan": ["suji", "chiiki", "jiten", "nen", "atai", "jotai", "shiryo", "basho", "shiki", "kakunin", "chu"]}
+def retsu(sub):
+    out = []
+    for fn in sorted(os.listdir(os.path.join(ROOT, "data", sub))):
+        with open(os.path.join(ROOT, "data", sub, fn), encoding="utf-8", newline="") as f: h = f.readline().rstrip("\n").split("\t")
+        if h != RETSU[sub]: out.append((fn, h))
+    return out
+chk("数値の表の列", retsu("atai"))
+chk("計算した数値の表の列", retsu("keisan"))
+# shiryo は、もとの資料の一覧の id に「tk:」を付けた字。複数は「；」でつなぐ（数値の表は1つ）
+TK = "tk:"
+def ids(v): return [s[len(TK):] if s.startswith(TK) else s for s in v.split("；")] if v else []
+def tk_ng(v): return [s for s in v.split("；") if not s.startswith(TK) or sid.count(s[len(TK):]) != 1] if v else []
+NAI = "調べた範囲に見つからない"
+for nm, t in (("数値の表", atai), ("計算した数値の表", keisan)):
+    chk(f"{nm}の項目が項目の表にある", [r for r in t if r["suji"] not in kid])
+    chk(f"{nm}の shiryo が「tk:」で始まり、頭の字を除いた id がもとの資料の一覧に1つある", [(r["suji"], r["chiiki"], r["jiten"], s) for r in t for s in tk_ng(r["shiryo"])])
+    chk(f"{nm}の状態の字", [r for r in t if r["jotai"] not in JOTAI])
+    chk(f"{nm}の必ず書く列", [r for r in t if not (r["suji"] and r["chiiki"] and r["jiten"] and r["jotai"] and r["kakunin"] and (r["shiryo"] or r["jotai"] == NAI))])
+    chk(f"{nm}の状態と数値", [r for r in t if (r["jotai"] == "数値がある") != (r["atai"] != "")])
+    key = [(r["suji"], r["chiiki"], r["jiten"]) for r in t]
+    chk(f"{nm}で同じ項目・地域・時点の行が1つ", sorted({k for k in key if key.count(k) > 1}))
+chk("数値の表の shiryo が1行に1つ", [(r["suji"], r["chiiki"], r["jiten"], r["shiryo"]) for r in atai if "；" in r["shiryo"]])
+# 「調べた範囲に見つからない」の行は、shiryo と atai が空で、hani がある。hani の頭は「tk:」の付いた資料の id（「；」でつなぐ）で、「：」のあとが範囲。ほかの行は hani が空
+chk("数値の表の「調べた範囲に見つからない」の行は shiryo・atai が空で hani がある", [(r["suji"], r["chiiki"], r["jiten"]) for r in atai if r["jotai"] == NAI and (r["shiryo"] or r["atai"] or not r["hani"])])
+chk("数値の表の hani の資料の id がもとの資料の一覧にある", [(r["suji"], r["chiiki"], r["jiten"], s) for r in atai if r["hani"] for s in tk_ng(r["hani"].split("：")[0])])
+chk("数値の表の「調べた範囲に見つからない」でない行は hani が空", [(r["suji"], r["chiiki"], r["jiten"]) for r in atai if r["jotai"] != NAI and r["hani"]])
+# 数値の表の shurui は、資料に書かれた種類の字。空でなければ、その字が、もとの資料の一覧の han の頭にある
+han = {r["id"]: r["han"] for r in shutten}
+chk("数値の表の shurui の字が、もとの資料の han の頭にある", [(r["suji"], r["chiiki"], r["jiten"], r["shurui"]) for r in atai if r["shurui"] and not all(han.get(s, "").startswith(r["shurui"]) for s in ids(r["shiryo"]))])
+chk("もとの資料の一覧の必ず書く列", [r["id"] for r in shutten if not all(r[c] for c in ("name", "hakkou", "url", "sha256", "shutoku", "joken", "han"))])
+# 計算した数値の表：shiki の式「a ÷ b × 100」の a と b が、同じ取り込みの手順・地域・時点の数値の表の行にあり、割り直した結果が同じ
 have = {}
 for r in atai:
-    if r["shurui"] == "資料の値" and r["atai"]: have.setdefault((r["_tori"], r["chiiki"], r["jiten"]), set()).add(r["atai"])
+    if r["atai"]: have.setdefault((r["_tori"], r["chiiki"], r["jiten"]), set()).add(r["atai"])
 bad = []
-for r in atai:
-    if r["shurui"] != "ツールが割った値": continue
-    m = re.fullmatch(r"(\d+) ÷ (\d+) × 100", r["inyo"])
-    if not m: bad.append(("式の形", r["suji"], r["chiiki"], r["jiten"])); continue
+for r in keisan:
+    m = re.fullmatch(r"(\d+) ÷ (\d+) × 100", r["shiki"])
+    if not m: bad.append(("式が shiki に無い", r["suji"], r["chiiki"], r["jiten"])); continue
     a, b = m.groups(); h = have.get((r["_tori"], r["chiiki"], r["jiten"]), set())
-    if a not in h or b not in h: bad.append(("もとの値が無い", r["suji"], r["chiiki"], r["jiten"])); continue
+    if a not in h or b not in h: bad.append(("もとの2つの数値が数値の表に無い", r["suji"], r["chiiki"], r["jiten"])); continue
     v = str((Decimal(a) * 100 / Decimal(b)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
     if v != r["atai"]: bad.append((r["chiiki"], r["jiten"], r["atai"], v))
-chk("ツールが割った値の割り直し", bad)
+chk("計算した数値の割り直し", bad)
 # 依頼の表
 irai = rd("teigi/irai.tsv")
 IJ = {"受けた", "取り込みの案を作っている", "取り込んだ", "取得先が見つからない", "取り込まない"}
@@ -55,32 +83,32 @@ chk("依頼の表", [r["id"] for r in irai if r["jotai"] not in IJ or not (r["hi
 # 既存のリポジトリを指す表
 sashi, shan = rd("teigi/sashi.tsv"), {r["repo"]: r["sha"] for r in rd("teigi/sashi-han.tsv")}
 SH = {"同じ数", "基準が違う数", "文字だけ", "見つからない", "ファイルが無い"}
-chk("指す表", [(r["komoku"], r["path"]) for r in sashi if r["hantei"] not in SH or r["repo"] not in shan or not shan[r["repo"]].startswith(r["han"]) or not (r["komoku"] and r["name"] and r["path"] and r["kakunin"]) or (r["hantei"] in ("同じ数", "基準が違う数", "文字だけ") and not r["ji"])])
+chk("指す表", [(r["komoku"], r["path"]) for r in sashi if r["hantei"] not in SH or r["repo"] not in shan or not shan[r["repo"]].startswith(r["han"]) or not (r["komoku"] and r["name"] and r["path"] and r["kakunin"]) or (r["hantei"] in ("同じ数", "基準が違う数", "文字だけ") and (not r["ji"] or r["shogo"] not in ("そのまま", "康熙部首の字を直して一致")))])
 print(f"指す表（止めない）：{len(sashi)}行、項目 {len({r['komoku'] for r in sashi})}、「同じ数」の場所がある項目 {len({r['komoku'] for r in sashi if r['hantei'] == '同じ数'})}")
 # 画像からの読みの表：出典が台帳にあり、2回の読みが書かれている
 gz = rd("teigi/yomi-gazo.tsv")
 chk("画像からの読みの表", [r["shiryo"] for r in gz if r["shiryo"] not in sid or not r["yomi1"] or not r["yomi2"] or not r["hiduke"]])
 print(f"画像からの読み（止めない）：{len(gz)}、2回の読みが分かれた {sum(1 for r in gz if r['yomi1'] != r['yomi2'])}")
-# 別の文脈での読み直し（kakunin/<統計>-yomi2.tsv）と、資料の値が同じ
+# 別の文脈での読み直し（kakunin/<統計>-yomi2.tsv）と、数値の表の数値が同じ
 import unicodedata
 def gengo(y): return f"令和{y - 2018}年" if y >= 2020 else ("令和元年" if y == 2019 else f"平成{y - 1988}年")
 p2 = "kakunin/kaigo-jokyo-yomi2.tsv"
 if os.path.exists(os.path.join(ROOT, p2)):
-    S = {"hihokensha": "hihokensha-1go", "ninteisha": "ninteisha-1go", "wariai": "ninteiritsu-1go"}
-    mine = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["shurui"] == "資料の値"}
+    S = {"hihokensha": "hihokensha-1go", "ninteisha": "ninteisha-1go", "wariai": "ninteiritsu-1go", "sosu": "ninteisha-sosu"}
+    mine = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai}
     bad = []; n = 0
     for y in rd(p2):
-        k = (S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + "9月末")
+        k = (S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + f"{int(y['nengetsu'][2:])}月末")
         v = re.sub(r"[約%,]", "", unicodedata.normalize("NFKC", y["atai"])); n += 1
         if mine.get(k) != v: bad.append((k, mine.get(k), y["atai"]))
-    chk(f"読み直し（{n}行）と資料の値が同じ", bad)
-    yon = {(S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + "9月末") for y in rd(p2)}
-    print(f"介護保険事業状況報告で読み直しがまだ無い資料の値の行（止めない）：{sum(1 for r in atai if r['_tori'] == 'kaigo-jokyo' and r['shurui'] == '資料の値' and (r['suji'], r['chiiki'], r['jiten']) not in yon)}")
-# 国勢調査の読み直し（kakunin/kokusei-yomi2.tsv）。組替人口と増減数は項目に無いので照らさない
+    chk(f"読み直し（{n}行）と数値の表の数値が同じ", bad)
+    yon = {(S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + f"{int(y['nengetsu'][2:])}月末") for y in rd(p2)}
+    print(f"介護保険事業状況報告で読み直しがまだ無い数値の表の行（止めない）：{sum(1 for r in atai if r['_tori'] == 'kaigo-jokyo' and (r['suji'], r['chiiki'], r['jiten']) not in yon)}")
+# 国勢調査の読み直し（kakunin/kokusei-yomi2.tsv）。組替人口と増減数は項目に無いので照合しない
 p3 = "kakunin/kokusei-yomi2.tsv"
 if os.path.exists(os.path.join(ROOT, p3)):
     NANI = {"sosu": "jinko-kokusei", "15miman": "jinko-kokusei-15miman", "15-64": "jinko-kokusei-15-64", "65ijo": "jinko-kokusei-65ijo"}
-    mine = {(r["suji"], r["chiiki"], r["nendo"]): r["atai"] for r in atai if r["_tori"] == "kokusei" and r["shurui"] == "資料の値" and r["atai"]}
+    mine = {(r["suji"], r["chiiki"], r["nen"]): r["atai"] for r in atai if r["_tori"] == "kokusei" and r["atai"]}
     bad = []; n = 0; yon = set()
     for y in rd(p3):
         if y["nani"] not in NANI: continue
@@ -89,15 +117,46 @@ if os.path.exists(os.path.join(ROOT, p3)):
         if k not in mine: continue
         n += 1; yon.add(k)
         if mine[k] != y["atai"]: bad.append((k, mine[k], y["atai"], y["hyo"]))
-    chk(f"国勢調査の読み直し（照らした {n}行）と資料の値が同じ", bad)
-    print(f"国勢調査で読み直しがまだ無い資料の値の行（止めない）：{len(mine) - len(yon)}")
-# 止めずに出す：資料の値とツールが割った値の違い
-d = {}
-for r in atai:
-    if r["atai"] and r["shurui"] in ("資料の値", "ツールが割った値"): d.setdefault((r["suji"], r["chiiki"], r["jiten"]), {})[r["shurui"]] = r["atai"]
-chigai = [(k, v) for k, v in d.items() if len(v) == 2 and len(set(v.values())) == 2]
-print(f"資料の値とツールが割った値が違う所（止めない）：{len(chigai)}"); [print("   ", c) for c in chigai]
-print(f"資料の値が空の行（止めない）：{sum(1 for r in atai if r['jotai'] != '数値がある')}")
+    chk(f"国勢調査の読み直し（照合した {n}行）と数値の表の数値が同じ", bad)
+    print(f"国勢調査で読み直しがまだ無い数値の表の行（止めない）：{len(mine) - len(yon)}")
+# 別の文脈での読み直し（決まった形のもの。kakunin/<統計>-yomi2.tsv で、列に ban・suji・chiiki・jiten・atai・jotai があるもの）
+def onaji(a, b):
+    a, b = a.replace(",", "").strip(), b.replace(",", "").strip()
+    if a == b: return True
+    try: return float(a) == float(b) or "%.15g" % float(a) == "%.15g" % float(b)  # ファイルの中の字に出る2進数の端数は、15桁にそろえて比較する
+    except ValueError: return False
+def kakikomi(m, y):
+    """数値の表が表示の字を数値にしていて、セルの中の字を ran か chu に書いているとき、読み直しの字がそこにあれば同じとする"""
+    try: f = "%.15g" % float(y)
+    except ValueError: return False
+    return any(s and (s in m["ran"] or s in m["chu"]) for s in (y, f))
+for t_ in sorted(tid):
+    py = f"kakunin/{t_}-yomi2.tsv"
+    if not os.path.exists(os.path.join(ROOT, py)): 
+        if t_ not in ("kaigo-jokyo", "kokusei"): print(f"{t_}：読み直しがまだ無い（止めない）")
+        continue
+    ys = rd(py)
+    if "ban" not in ys[0]: continue
+    mine = {(r["suji"], r["chiiki"], r["jiten"]): r for r in atai if r["_tori"] == t_}
+    bad = []; yon = set(); hyoji = []
+    for y in ys:
+        k = (y["suji"], y["chiiki"], y["jiten"]); m = mine.get(k)
+        if m is None: bad.append(("数値の表に無い行", k)); continue
+        yon.add(k)
+        if m["atai"] == "":
+            if y["jotai"] == "数値がある": bad.append((k, "数値の表は空", y["atai"]))
+        elif y["jotai"] != "数値がある": bad.append((k, m["atai"], y["atai"], y["jotai"]))
+        elif onaji(m["atai"], y["atai"]): pass
+        elif kakikomi(m, y["atai"]): hyoji.append(k)
+        else: bad.append((k, m["atai"], y["atai"], y["jotai"]))
+    chk(f"{t_} の読み直し（{len(ys)}行）と数値の表の数値が同じ", bad)
+    print(f"{t_} で読み直しがまだ無い数値の表の行（止めない）：{len(mine) - len(yon)}")
+    if hyoji: print(f"{t_} で、数値の表は表示の字、読み直しはセルの中の字だった行（止めない）：{len(hyoji)}")
+# 止めずに出す：数値の表と計算した数値の表で、同じ項目・地域・時点の数値が違う所
+d = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["atai"]}
+chigai = [((r["suji"], r["chiiki"], r["jiten"]), d[(r["suji"], r["chiiki"], r["jiten"])], r["atai"]) for r in keisan if r["atai"] and d.get((r["suji"], r["chiiki"], r["jiten"]), r["atai"]) != r["atai"]]
+print(f"数値の表と計算した数値の表で数値が違う所（止めない）：{len(chigai)}"); [print("   ", c) for c in chigai]
+print(f"数値の表で数値が空の行（止めない）：{sum(1 for r in atai if r['jotai'] != '数値がある')}")
 if len(sys.argv) > 1:
     bad = []
     for r in shutten:
@@ -105,6 +164,6 @@ if len(sys.argv) > 1:
         if not os.path.exists(p): bad.append(("ファイルが無い", r["file"])); continue
         b = open(p, "rb").read()
         if hashlib.sha256(b).hexdigest() != r["sha256"] or str(len(b)) != r["bytes"]: bad.append(("中身が違う", r["file"]))
-    chk("取得したファイルが台帳と同じ", bad)
-print(f"項目 {len(komoku)}、値の行 {len(atai)}、出典 {len(shutten)}、取り込みの手順 {len(torikomi)}")
+    chk("取得したファイルがもとの資料の一覧と同じ", bad)
+print(f"項目 {len(komoku)}、数値の表の行 {len(atai)}、計算した数値の表の行 {len(keisan)}、もとの資料 {len(shutten)}、取り込みの手順 {len(torikomi)}")
 sys.exit(1 if ng else 0)

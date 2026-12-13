@@ -1,0 +1,54 @@
+repo	path	doko	kijun	toshi	sono_atai	komoku	nen	kono_atai	kekka	chu
+hino-dashboard	data/hino_vital_stats.csv	行「平成26年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成26年	190	shussei-dotai	2014		照合する相手が無い	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成26年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成26年	242	shibo-dotai	2014		照合する相手が無い	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成27年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成27年	173	shussei-dotai	2015	167	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成27年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成27年	255	shibo-dotai	2015	256	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成28年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成28年	160	shussei-dotai	2016	158	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成28年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成28年	265	shibo-dotai	2016	265	同じ	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成29年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成29年	144	shussei-dotai	2017	142	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成29年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成29年	253	shibo-dotai	2017	252	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成30年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成30年	165	shussei-dotai	2018	160	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「平成30年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成30年	306	shibo-dotai	2018	299	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和元年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和元年	144	shussei-dotai	2019	135	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和元年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和元年	253	shibo-dotai	2019	250	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和2年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和2年	142	shussei-dotai	2020	139	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和2年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和2年	241	shibo-dotai	2020	242	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和3年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和3年	122	shussei-dotai	2021	116	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和3年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和3年	241	shibo-dotai	2021	238	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和4年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和4年	117	shussei-dotai	2022	107	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和4年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和4年	293	shibo-dotai	2022	293	同じ	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和5年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和5年	106	shussei-dotai	2023	95	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和5年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和5年	297	shibo-dotai	2023	295	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和6年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和6年	105	shussei-dotai	2024	95	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+hino-dashboard	data/hino_vital_stats.csv	行「令和6年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	令和6年	267	shibo-dotai	2024	263	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H24	190	shussei-dotai	2012		照合する相手が無い	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H25	159	shussei-dotai	2013		照合する相手が無い	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H26	190	shussei-dotai	2014		照合する相手が無い	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H27	173	shussei-dotai	2015	167	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H28	160	shussei-dotai	2016	158	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H29	144	shussei-dotai	2017	142	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H30	165	shussei-dotai	2018	160	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	H31	144	shussei-dotai	2019	135	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	R2	142	shussei-dotai	2020	139	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	R3	122	shussei-dotai	2021	116	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	R4	117	shussei-dotai	2022	107	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	R5	106	shussei-dotai	2023	95	違う	
+shiga-hino-plans	data/plans/youho.json	tabs id=genjo block7（chart「出生数の推移」 honpen p.7）	計画の図に出典・年か年度かの字が無い	R6	120	shussei-dotai	2024	95	違う	
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	基準値	180	shussei-dotai			照合する相手が無い	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	H27	174	shussei-dotai	2015	167	違う	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	H28	174	shussei-dotai	2016	158	違う	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	H29	159	shussei-dotai	2017	142	違う	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	H30	156	shussei-dotai	2018	160	違う	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	R1	160	shussei-dotai	2019	135	違う	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block23（table「出生数（住民基本台帳）」 honpen p.4-5）	住民基本台帳・年度（表の見出し「年度」）	第1期の目標	175	shussei-dotai			照合する相手が無い	基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	基準値	1.59				照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	H27	1.51		2015		照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	H28	1.48		2016		照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	H29	1.38		2017		照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	H30	1.58		2018		照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	R1	令和3年度に公表		2019		照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/senryaku2.json	tabs id=kensho block24（table「合計特殊出生率」 honpen p.4-5）	年度ごとの町の値。出典の字は表に無い	第1期の目標	1.62				照合する相手が無い	取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 1.58、平成25年～平成29年 ベイズ推定値 1.51、平成30年～令和４年 ベイズ推定値 1.48）
+shiga-hino-plans	data/plans/kenko-shokuiku4.json	tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）	出典の字「人口動態統計（平成30年度）」（p.44）・「人口動態統計（令和元年度）」（p.56）。年度の字	141人中17人	141	shussei-dotai	2018	160	違う	計画の 141 は低出生体重児の割合の分母（全出生数）。計画の出典の字は年度で、どの年のものかは計画の中で2つに分かれている
+shiga-hino-plans	data/plans/kenko-shokuiku4.json	tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）	出典の字「人口動態統計（平成30年度）」（p.44）・「人口動態統計（令和元年度）」（p.56）。年度の字	141人中17人	141	shussei-dotai	2019	135	違う	計画の 141 は低出生体重児の割合の分母（全出生数）。計画の出典の字は年度で、どの年のものかは計画の中で2つに分かれている
+hino-town-docs	data/struct/yomi/senryaku1/c/c1.tsv	hyoka-r1-senryaku-kensho p15 指標2（合計特殊出生率）の基準値（H26）の欄	確認の前の表（第1期総合戦略の検証の読み）	1.59（H26〓〓推計）	1.59（H26〓〓推計）				照合する相手が無い	基準値の時点の字は「H26」で、読みの字に「推計」がある。取得した表に日野町の年ごとの合計特殊出生率は無い
+（材料）gyo2.tsv	c03186	値の字（引用から）	発言された数	2019年	86万5,239人	shussei-dotai	2019	865239	同じ	発言の字から数字だけを続けた字と比較した。全国の値
