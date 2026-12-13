@@ -66,7 +66,7 @@ import unicodedata
 def gengo(y): return f"令和{y - 2018}年" if y >= 2020 else ("令和元年" if y == 2019 else f"平成{y - 1988}年")
 p2 = "kakunin/kaigo-jokyo-yomi2.tsv"
 if os.path.exists(os.path.join(ROOT, p2)):
-    S = {"hihokensha": "hihokensha-1go", "ninteisha": "ninteisha-1go", "wariai": "ninteiritsu-1go"}
+    S = {"hihokensha": "hihokensha-1go", "ninteisha": "ninteisha-1go", "wariai": "ninteiritsu-1go", "sosu": "ninteisha-sosu"}
     mine = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["shurui"] == "資料の値"}
     bad = []; n = 0
     for y in rd(p2):
