@@ -189,3 +189,118 @@ id、name、hakkou（発行者）、page（掲載ページ）、url、file、byt
   - furusato：小数の値の持ち方（ファイルの中の字に2進数の端数が出るので、15桁の字を値にしている）。地域の字「滋賀県（県分）」（表に無い言い方）。費用の3項目を持つか。
   - shichomin-keizai：日野町の1人当たり市町民所得（市町ごとの値が資料に無い）。産業別の構成比を項目にするか。以前の推計の値を県のサイト以外で探すか。
 - 認定率の5項目（kaigo-jokyo）は案。第2号被保険者を含む認定率（`ninteiritsu-sosu`）は、第9期介護保険事業計画の県内比較（令和5年3月末）と、日野町・全国は同じ、滋賀県は違う（計画 18.3、この項目 18.2）。計画の数と同じ定義かどうかは確認できていない。
+
+## 8. 記述との対応の表
+
+記述（会議録の発言の段落、計画のページ、町の資料のページ）と統計を結ぶ表。hino-context が入力として読む。2026-12-13 の依頼者の決定で、このリポジトリが作る。対応の表は2種類の予定で、記述と統計の対応の表だけを作っている。数値ごとの対応の表（記述の中の数値と、統計の数値を結ぶ表）は、まだ作っていない。
+
+このリポジトリは hino-context のデータを読まない。記述の ID の形は hino-context の SCHEMA.md 2節と同じで、表に引用の字を持ち、hino-context が自分の固定した版の本文と照合し直す。
+
+### 8.1 作り方
+
+1. `python3 -I -B tools/kijutsu_tokei.py --kouho`：統計の名前の字（`teigi/tokei-namae.tsv`）のある記述を全部出し、`taio/yomi-kijutsu-tokei/in.tsv` に書く。名前の字の照合は、hino-context の SCHEMA.md 3節の正規化（NFKC、ページ番号の除去、空白の除去）をかけた字で行う。
+2. 生成AIの読み手が、別の文脈で2回、in.tsv の行を読み、区分を付ける（`yomi-a.tsv`、`yomi-b.tsv`）。区分は toriageru（統計の数値や結果を取り上げている）、chosa（調査そのものの話）、fumei（決められない）。読み取りの決まりは `taio/yomi-kijutsu-tokei/KIMARI.md`。
+3. `python3 -I -B tools/kijutsu_tokei.py`（引数なし）：2回とも toriageru の行を `taio/kijutsu-tokei.tsv` に、それ以外の行を `kakunin/kijutsu-tokei-hazure.tsv` に書く。in.tsv が、inputs.lock.json の版と名前の字の表から作り直した表と違うときは止める。
+
+読み手は in.tsv を読んで番号を付けるので、読み取りのあとに in.tsv の番号と中身を変えない。名前の字の表を変えたときは、in.tsv を作り直して、読み直す。名前の字を足すかどうかは依頼者が決める。
+
+記述と本文：
+
+| 記述 | ID | 本文 |
+| --- | --- | --- |
+| 会議録の発言の段落 | `sp:<sid>/<段落>` | hino-council-search の索引の発言の text を LF で分けた段落（空か空白だけの部分を除く） |
+| 計画のページ | `pt:<id>/<名前>/<ページ>` | shiga-hino-plans の `data/text_raw/<id>/<名前>.txt` と `data/text/<id>/<名前>.txt` の、そのページ（改ページ `\f` で区切る） |
+| 町の資料のページ | `doc:<id>/<ページ>` | hino-town-docs の `data/text_raw/<id>.txt` と `data/text/<id>.txt` の、そのページ（html の資料は `data/text` だけで、ページは1つ） |
+
+in.tsv の列：n（行の番号）、tokei、kijutsu、namae、inyo（名前の字を含む1文。長いときは名前の字の前後60字）、zengo（名前の字の前後の本文。前後350字まで。続きがあれば「…」を付ける）。
+
+### 8.2 列
+
+記述と統計の対応の表（`taio/kijutsu-tokei.tsv`）：
+
+| 列 | 中身 |
+| --- | --- |
+| kijutsu | 記述の ID（sp・pt・doc） |
+| tokei | 統計の id（取り込みの手順の表 `teigi/torikomi.tsv` の id） |
+| namae | 記述の中にある、統計の名前の字（`teigi/tokei-namae.tsv` の字） |
+| inyo | 引用の字。記述の本文と照合できる字（8.4） |
+| yomi | 2回の読み取りの結果。この表では「一致」だけ |
+| nyuryoku | 入力の名前（hino-council-search、shiga-hino-plans、hino-town-docs） |
+| sha | 入力の版（inputs.lock.json の sha） |
+
+外した行の表（`kakunin/kijutsu-tokei-hazure.tsv`）の列は、上の列に yomi_a、yomi_b（2回の区分）、riyu_a、riyu_b（読み手が書いた理由）、riyu（外した理由）を足したもの。yomi は、2回の区分が同じなら「一致」、違えば「不一致」。
+
+統計の名前の字の表（`teigi/tokei-namae.tsv`）の列：tokei（取り込みの手順の id）、namae（名前の字）、chu（注）。
+
+### 8.3 外す行
+
+次のどれかにあたる行は、外した行の表に入れる。理由が2つ以上あるときは、riyu に「、」でつないで書く。
+
+- 2回の区分が違う
+- 2回とも chosa
+- どちらかが fumei
+- 会議録の発言ではないもの（name が「（会議録情報）」「（本文）」の発言。会議録の情報と目次）
+- 引用の字が本文に無い（8.4 で切り出し直しても照合に通らない）
+
+### 8.4 引用の字の照合
+
+inyo を正規化した字が、その記述の本文を正規化した字に含まれることを、ツールが照合する。正規化は hino-context の SCHEMA.md 3節と同じ。本文は、会議録は段落、計画と町の資料は `data/text_raw` か `data/text` のどちらか1つのページ（hino-context の照合の相手と同じ）。
+
+in.tsv の inyo は、`data/text_raw` と `data/text` のページをつないだ字から、改行を除いて切り出している。そのため、照合に通らない行がある（行頭の「2-2.」などが、本文ではページ番号として除かれる行と、切り出した字が2つのファイルにまたがる行）。この行は、対応の表に書く引用の字を、本文の正規化した字から、名前の字を含む1文（長いときは名前の字の前後60字）を切り出し直した字にする。in.tsv は変えない。
+
+2026-12-13 の `--kouho` の出力：163行のうち、照合に通らない行 9、切り出し直しても通らない行 0。
+
+### 8.5 入力の版
+
+- 入力の版は `inputs.lock.json`（hino-context の inputs.lock.json と同じ形。入力ごとに sha と files）で固定する。files は、ツールが読むファイルのパターンだけ。`tools/nyuryoku.py` は、lock の sha のファイルを `git cat-file` で読み、files に無いファイルを読もうとしたら止める。
+- 入力の clone の場所は、環境変数 `HINO_TOKEI_INPUTS`（clone を置いたフォルダ。その下の、入力の名前のフォルダ）か、入力ごとの環境変数 `HINO_TOKEI_INPUT_HINO_COUNCIL_SEARCH`、`HINO_TOKEI_INPUT_SHIGA_HINO_PLANS`、`HINO_TOKEI_INPUT_HINO_TOWN_DOCS` で指定する。clone には lock の sha のコミットが要る（深さ1の clone では足りないことがある）。
+- clone が無いとき、`tools/kijutsu_tokei.py` は何もせずに、要る物を示して終了コード 2 で終わる。
+- 2026-12-13 の sha は、hino-context の inputs.lock.json の sha と同じ。
+
+### 8.6 検査
+
+`tools/kensa.py` が、入力の clone を読まずにできる検査を行う。
+
+- inputs.lock.json の形。統計の名前の字の表の列、tokei が取り込みの手順の表にあること。
+- in.tsv の列と番号、記述の ID の形、namae が名前の字の表にあること、inyo に namae があること。
+- 対応の表と外した行の表の列、kijutsu の ID の形（sp・pt・doc）、tokei が取り込みの手順の表にある、namae が名前の字の表にある、inyo に namae がある、nyuryoku と sha が inputs.lock.json と同じ。
+- in.tsv の行の全部が、対応の表か外した行の表のどちらか1つにある。同じ kijutsu と tokei の行が1つ。対応の表の行は、yomi-a.tsv と yomi-b.tsv の両方で toriageru。
+- yomi-a.tsv・yomi-b.tsv と、対応の表・外した行の表がまだ無いときは、対応の表の検査を飛ばして、その旨を出す（止めない）。
+
+引用の字が本文にあることの照合は、入力の clone が要るので、`tools/kijutsu_tokei.py` が表を書くときに行う。
+
+### 8.7 数
+
+`--kouho` の出力（2026-12-13）。記述と統計の組は163。
+
+| 統計 | 名前の字 | 会議録（段落） | 計画（ページ） | 町の資料（ページ） |
+| --- | --- | --- | --- | --- |
+| kokusei | 国勢調査 | 19 | 61 | 36 |
+| noka | 農林業センサス | 9 | 4 | 5 |
+| noka | 農業センサス | 7 | 0 | 0 |
+| jinko-dotai | 人口動態統計 | 5 | 3 | 0 |
+| kaigo-jokyo | 介護保険事業状況報告 | 0 | 11 | 0 |
+| kome | 作物統計 | 0 | 0 | 0 |
+| furusato | ふるさと納税に関する現況調査 | 1 | 0 | 0 |
+| shichomin-keizai | 市町民経済計算 | 1 | 1 | 0 |
+
+会議録の発言ではない記述の行は0。
+
+2回の読み取りの結果（2026-12-13。数はツールの出力）：対応の表 121行、外した行 42行。外した理由は、2回とも chosa 35、どちらかが fumei 7。2回の区分が toriageru と chosa に分かれた行は0。
+
+| 統計 | 会議録（段落） | 計画（ページ） | 町の資料（ページ） |
+| --- | --- | --- | --- |
+| kokusei | 11 | 52 | 24 |
+| noka | 6 | 4 | 2 |
+| jinko-dotai | 5 | 3 | 0 |
+| kaigo-jokyo | 0 | 11 | 0 |
+| furusato | 1 | 0 | 0 |
+| shichomin-keizai | 1 | 1 | 0 |
+
+対応の表の行は、生成AIの2回の読み取りが一致したもので、人は確認していない。
+
+### 8.8 確認していないこと
+
+- 第6次日野町総合計画（sogo6）と都市計画マスタープラン（toshimaster）のページは、対象にできていない。もとの資料から取り出した文字がほとんど無く、hino-context の書き写しは、このリポジトリが読まないため。
+- OCR の下書き（`data/ocr/`）は読まない。文字の無いページは対象にならない。
+- 統計の名前を言わずに、項目の名前で取り上げている記述（「作況指数」「町内総生産」など）は、名前の字の表に無いので対象にならない。
