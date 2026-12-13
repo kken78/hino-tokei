@@ -241,9 +241,10 @@ SHOGO6 = ["furusato-shogo.tsv", "jinko-dotai-shogo.tsv", "kome-shogo.tsv", "noka
 KA_P, KM_P = "taio/kijutsu-atai.tsv", "kakunin/kijutsu-atai-mada.tsv"
 KA_R = ["kijutsu", "ji", "inyo", "toki", "suji", "chiiki", "jiten", "atai", "kekka", "chu", "moto", "nyuryoku", "sha"]
 KM_R = ["moto", "kijutsu", "atai_ji", "riyu", "chu"]
-RIYU_93 = ("相手が会議録の材料（発言の ID が無い）", "相手が入力に無いリポジトリ（hino-dashboard）", "照合する相手が無い行", "ページが1つに決まらない",
+# 9.3 の字。「相手が会議録の材料（発言の ID が無い）」は、9.5 の2つの字に代えた
+RIYU_93 = ("発言の字が2つ以上の段落にある", "発言の字が会議録に無い", "相手が入力に無いリポジトリ（hino-dashboard）", "照合する相手が無い行", "ページが1つに決まらない",
            "資料とページの字が無い", "ページに文字が無い", "数値の字がページの本文に無い", "数値の表の行が1つに決まらない（統計の側の値が無い行を含む）")
-RE_PTDOC = re.compile(r"^(?:pt:[a-z0-9][a-z0-9-]*/[A-Za-z0-9_.-]+/[1-9][0-9]*|doc:[a-z0-9][a-z0-9-]*/[1-9][0-9]*)$")
+RE_PTDOC = re.compile(r"^(?:sp:[^/,:\s]+/[1-9][0-9]*|pt:[a-z0-9][a-z0-9-]*/[A-Za-z0-9_.-]+/[1-9][0-9]*|doc:[a-z0-9][a-z0-9-]*/[1-9][0-9]*)$")
 n_ka = n_km = None
 if not any(os.path.exists(os.path.join(ROOT, p)) for p in (KA_P, KM_P)):
     print(f"数値ごとの対応の表（止めない）：{KA_P}・{KM_P} がまだ無いので、検査を飛ばした")
@@ -256,14 +257,16 @@ else:
         chk("まだ対応にできていない行の表の列", [] if midashi2(KM_P) == KM_R else [midashi2(KM_P)])
         ka, km = rd(KA_P), rd(KM_P)
         n_ka, n_km = len(ka), len(km)
-        chk("数値ごとの対応の表の記述の ID の形（pt・doc）", [(r["moto"], r["kijutsu"]) for r in ka if not RE_PTDOC.match(r["kijutsu"])])
-        chk("まだ対応にできていない行の表の記述の ID の形（空か pt・doc）", [(r["moto"], r["kijutsu"]) for r in km if r["kijutsu"] and not RE_PTDOC.match(r["kijutsu"])])
+        chk("数値ごとの対応の表の記述の ID の形（sp・pt・doc）", [(r["moto"], r["kijutsu"]) for r in ka if not RE_PTDOC.match(r["kijutsu"])])
+        chk("まだ対応にできていない行の表の記述の ID の形（空か sp・pt・doc）", [(r["moto"], r["kijutsu"]) for r in km if r["kijutsu"] and not RE_PTDOC.match(r["kijutsu"])])
         chk("数値ごとの対応の表の suji が項目の表にある", [(r["moto"], r["suji"]) for r in ka if r["suji"] not in kid])
         atai_k = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai}
         chk("数値ごとの対応の表の suji・chiiki・jiten・atai が数値の表の行と同じ", [(r["moto"], r["suji"], r["chiiki"], r["jiten"], r["atai"]) for r in ka if (r["suji"], r["chiiki"], r["jiten"]) not in atai_k or atai_k[(r["suji"], r["chiiki"], r["jiten"])] != r["atai"] or not r["atai"]])
-        chk("数値ごとの対応の表の ji が空でなく、inyo が空でない行は ji が inyo に含まれる", [(r["moto"], r["ji"]) for r in ka if not r["ji"] or (r["inyo"] and r["ji"] not in r["inyo"])])
+        chk("数値ごとの対応の表の ji が空でない（会議録の発言の行は空でよい）", [(r["moto"], r["kijutsu"]) for r in ka if not r["ji"] and not r["kijutsu"].startswith("sp:")])
+        chk("数値ごとの対応の表の会議録の発言の行は inyo が空でない", [(r["moto"], r["kijutsu"]) for r in ka if r["kijutsu"].startswith("sp:") and not r["inyo"]])
+        chk("数値ごとの対応の表の ji と inyo が空でない行は、ji が inyo に含まれる", [(r["moto"], r["ji"]) for r in ka if r["ji"] and r["inyo"] and r["ji"] not in r["inyo"]])
         chk("数値ごとの対応の表の入力と sha が inputs.lock.json と同じ", [(r["moto"], r["kijutsu"], r["nyuryoku"], r["sha"]) for r in ka if ATAMA_NYU.get(r["kijutsu"].split(":")[0]) != r["nyuryoku"] or lk.get(r["nyuryoku"], {}).get("sha") != r["sha"]])
-        chk("まだ対応にできていない行の表の riyu が SCHEMA.md 9.3 の字のどれか", [(r["moto"], r["riyu"]) for r in km if r["riyu"] not in RIYU_93])
+        chk("まだ対応にできていない行の表の riyu が SCHEMA.md 9.3・9.5 の字のどれか", [(r["moto"], r["riyu"]) for r in km if r["riyu"] not in RIYU_93])
         gyo = {f"kakunin/{fn}:{i}" for fn in SHOGO6 for i in range(2, len(rd(f"kakunin/{fn}")) + 2)}
         moto_ = [r["moto"] for r in ka + km]
         chk("moto が照合の結果の6つの表の行を指す", sorted({m for m in moto_ if m not in gyo}))
