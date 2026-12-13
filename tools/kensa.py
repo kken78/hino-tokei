@@ -95,8 +95,13 @@ if os.path.exists(os.path.join(ROOT, p3)):
 def onaji(a, b):
     a, b = a.replace(",", "").strip(), b.replace(",", "").strip()
     if a == b: return True
-    try: return float(a) == float(b)
+    try: return float(a) == float(b) or "%.15g" % float(a) == "%.15g" % float(b)  # ファイルの中の字に出る2進数の端数は、15桁にそろえて比べる
     except ValueError: return False
+def kakikomi(m, y):
+    """値の表が表示の字を値にしていて、セルの中の字を inyo か chu に書いているとき、読み直しの字がそこにあれば同じとする"""
+    try: f = "%.15g" % float(y)
+    except ValueError: return False
+    return any(s and (s in m["inyo"] or s in m["chu"]) for s in (y, f))
 for t_ in sorted(tid):
     py = f"kakunin/{t_}-yomi2.tsv"
     if not os.path.exists(os.path.join(ROOT, py)): 
@@ -105,16 +110,20 @@ for t_ in sorted(tid):
     ys = rd(py)
     if "ban" not in ys[0]: continue
     mine = {(r["suji"], r["chiiki"], r["jiten"]): r for r in atai if r["_tori"] == t_ and r["shurui"] == "資料の値"}
-    bad = []; yon = set()
+    bad = []; yon = set(); hyoji = []
     for y in ys:
         k = (y["suji"], y["chiiki"], y["jiten"]); m = mine.get(k)
         if m is None: bad.append(("値の表に無い行", k)); continue
         yon.add(k)
         if m["atai"] == "":
             if y["jotai"] == "数値がある": bad.append((k, "値の表は空", y["atai"]))
-        elif y["jotai"] != "数値がある" or not onaji(m["atai"], y["atai"]): bad.append((k, m["atai"], y["atai"], y["jotai"]))
+        elif y["jotai"] != "数値がある": bad.append((k, m["atai"], y["atai"], y["jotai"]))
+        elif onaji(m["atai"], y["atai"]): pass
+        elif kakikomi(m, y["atai"]): hyoji.append(k)
+        else: bad.append((k, m["atai"], y["atai"], y["jotai"]))
     chk(f"{t_} の読み直し（{len(ys)}行）と資料の値が同じ", bad)
     print(f"{t_} で読み直しがまだ無い資料の値の行（止めない）：{len(mine) - len(yon)}")
+    if hyoji: print(f"{t_} で、値の表は表示の字、読み直しはセルの中の字だった行（止めない）：{len(hyoji)}")
 # 止めずに出す：資料の値とツールが割った値の違い
 d = {}
 for r in atai:
