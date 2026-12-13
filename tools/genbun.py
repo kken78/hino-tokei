@@ -1,5 +1,5 @@
-# 全数の調査の値（gyo2.tsv）の値の字から、その数が書かれているもとの文（議会の発言、町の資料、町の計画）を探す。値の字のかけら（「／」区切り）が全部入っている文を当てる。
-# 使い方：python3 -B tools/moto.py <全数の調査の材料のフォルダ> <リポジトリを取得したフォルダ> <出力の moto.tsv>
+# 全数の調査の値（gyo2.tsv）の値の字から、その数が書かれている出どころの文（議会の発言、町の資料、町の計画）を探す。値の字のかけら（「／」区切り）が全部入っている文を当てる。
+# 使い方：python3 -B tools/genbun.py <全数の調査の材料のフォルダ> <リポジトリを取得したフォルダ> <出力の genbun.tsv>
 # 出力（前後の文つき）は、このリポジトリに入れない。会議録（hino-council-search）、町の公開資料（hino-town-docs）、計画（shiga-hino-plans）を読むだけで使う。
 import csv, sys, json, os, glob, collections, re
 Z, R, OUT = sys.argv[1], sys.argv[2], sys.argv[3]

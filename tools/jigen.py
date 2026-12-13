@@ -2,7 +2,7 @@
 # もとは、生成AIの読み手が、値の1つ1つに定義の次元を付けた結果（kakunin/jigen-yomi/ の bun*.tsv・hyo-machi*.tsv・hyo-tokei.tsv）。
 # このツールが機械で確かめる：次元の値が次元の表（teigi/jigen.tsv）にあること。根拠に写した字（konkyo）が、もとの文・ファイルにあること。
 # 通った行を data/jigen/ に、通らない行を kakunin/jigen-hazure.tsv に出す。話題ごとのまとめを kakunin/jigen-matome.tsv に出す。
-# 使い方：python3 -B tools/jigen.py <リポジトリを取得したフォルダ> <文の中の数のもとの文の表（moto.tsv）> <全数の調査の komoku2.tsv>
+# 使い方：python3 -B tools/jigen.py <リポジトリを取得したフォルダ> <文の中の数の出どころの文の表（tools/genbun.py の出力）> <全数の調査の komoku2.tsv>
 import sys, os, csv, re, json, glob, collections, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPOS, MOTO, KOMOKU2 = sys.argv[1], sys.argv[2], sys.argv[3]

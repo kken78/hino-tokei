@@ -64,6 +64,7 @@
 | `tools/kensa.py` | 検査 |
 | `tools/watch.py`、`tools/watch_issue.py` | 巡回と、見つけたものの Issue |
 | `tools/hyo_machi.py` | 表のデータ（町のほかのリポジトリ）の在りかの表を作る |
+| `tools/genbun.py` | 文の中の数の、出どころの文（議会の発言、町の資料、町の計画）を探す |
 | `tools/jigen.py`、`tools/wadai_shihyo.py` | 読み手が付けた定義の次元と、話題を指標に分けた結果を確かめて、表にする |
 
 原文のファイル（Excel、PDF）は、このリポジトリに入れていません。URL は出典の台帳にあります。
