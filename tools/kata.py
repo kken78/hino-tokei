@@ -20,6 +20,7 @@ def tsume(s): return re.sub(r"\s+", "", s)
 def kanji(s): return "".join(unicodedata.normalize("NFKC", c) if 0x2E80 <= ord(c) <= 0x2FDF else c for c in s)
 kata = collections.defaultdict(set)
 for r in rd(os.path.join(ROOT, "teigi", "kata.tsv")): kata[r["jiku"]].add(r["atai"])
+NAOSHI = rd(os.path.join(ROOT, "teigi", "kata-naoshi.tsv")); naoshita = collections.Counter()
 moto = {r["行のid"]: r for r in rd(MOTO)}
 k2 = {r["項目のID"]: r for r in rd(KOMOKU2)}
 basho_in = {}
@@ -68,6 +69,12 @@ for fn in sorted(os.listdir(D)):
             r.update(repo=b["repo"], path=b["path"], ji=b["ji"], hantei=b["hantei"])
             if b["hantei"] == "見つからない": r["jotai"] = "型を付けない（見つからない行）"; out[kind].append(r); continue
         if r["komoku_to"] not in KT: bad("komoku_to の字が違う"); continue
+        # 「そのほか」を、型の表に足した値に置き直す（teigi/kata-naoshi.tsv。注と対象の字に決まった字があるとき）。読み手のもとの値は kakunin/kata-yomi/ に残る
+        for j in JIKU:
+            if "そのほか" in r[j].split("；"):
+                for n in NAOSHI:
+                    if n["jiku"] == j and re.search(n["seiki"], r["chu"] + r["taisho"] + r["dedokoro"]):
+                        r[j] = "；".join(dict.fromkeys(v2 for v in r[j].split("；") for v2 in (n["atai"].split("；") if v == "そのほか" else [v]))); naoshita[j] += 1; break
         e = jiku_ok(r)
         if e: bad(e); continue
         for j in JIKU:
@@ -94,7 +101,7 @@ wr(os.path.join(ROOT, "data", "kata", "komoku.tsv"), out["komoku"], COLS + ["kon
 wr(os.path.join(ROOT, "kakunin", "kata-hazure.tsv"), hazure, ["moto", "id", "komoku", "riyu"] + JIKU + ["konkyo"])
 print("通った行：発言・資料", len(out["gyo"]), "値の場所", len(out["basho"]), "取り込んだ項目", len(out["komoku"]), "／外した行", len(hazure))
 print("外した理由", dict(collections.Counter(re.sub(r"（.*", "", h["riyu"]) for h in hazure)))
-print("そのほか", len(sonohoka), sum(sonohoka.values()))
+print("そのほかを置き直した数", dict(naoshita), "残った「そのほか」", sum(sonohoka.values()), [k for k in sonohoka][:8])
 # 項目ごとのまとめ（全数の調査の項目の id でまとめる）
 taio = collections.defaultdict(list)
 for r in rd(os.path.join(ROOT, "teigi", "komoku-taio.tsv")):
