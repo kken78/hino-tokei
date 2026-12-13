@@ -1,10 +1,12 @@
 # 米の生産（作物統計調査の水稲）と価格（米の相対取引価格の年産別平均価格）を、取得したファイルから取り出して、値の表・出典の台帳・項目の表を作る。
 # 使い方：python3 -I tools/kome.py <取得したファイルのフォルダ> <出力のフォルダ> <取得した日>
 #   出力：<出力>/data/atai/kome.tsv、<出力>/data/shutten/kome.tsv、<出力>/teigi/komoku-kome.tsv、<出力>/kakunin/kome-hyo.tsv（表どうしの照合）
-# 取得は tools/kome_shutoku.py。表の題と見出しの字を確かめてから値を取る。行は地域コードと名前（市町村は都道府県コード・市町村コード・名前）で決め、1行に決まらなければ止める。
+# 取得は tools/kome_shutoku.py。表の題と見出しの字を確認してから値を取る。行は地域コードと名前（市町村は都道府県コード・市町村コード・名前）で決め、1行に決まらなければ止める。
 # 値は表の欄の字のまま持つ（数の欄は Excel の数を整数の字にする）。計算はしない。
 import sys, os, re, csv, hashlib, zipfile, subprocess, unicodedata
 from defusedxml import ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 E = "https://www.e-stat.go.jp"
@@ -21,13 +23,13 @@ MUNI = {2015: ("000001079196", "000031374720", "000031362595", "2016-02-19", "20
         2021: ("000001163026", "000032172548", "000032172474", "2022-04-20", "2023-06-20"), 2022: ("000001201820", "000040022274", "000040022200", "2023-02-28", "2023-02-28"),
         2023: ("000001214642", "000040145083", "000040145009", "2024-02-29", "2024-08-30"), 2024: ("000001226161", "000040250227", "000040250113", "2025-02-28", "2025-05-09"),
         2025: ("000001241317", "000040423038", "000040423012", "2026-03-13", "2026-03-13")}
-SEIGO = {2016, 2017, 2018, 2019, 2020, 2021}  # 一覧で概要の PDF の項目に「正誤情報」の字があった年（2026-12-13 に見た。中身は確かめていない）
+SEIGO = {2016, 2017, 2018, 2019, 2020, 2021}  # 一覧で概要の PDF の項目に「正誤情報」の字があった年（2026-12-13 に見た。中身は確認していない）
 KAKAKU_URL = {2015: ("kakaku-10.pdf", "kakaku-10.xls"), 2016: ("kakaku-9.pdf", "kakaku-8.xls"), 2017: ("kakaku-13.pdf", "kakaku-12.xls"), 2018: ("kakaku-15.pdf", "kakaku-14.xls"),
               2019: ("kakaku-21.pdf", "kakaku-19.xls"), 2020: ("kakaku-18.pdf", "kakaku-17.xls"), 2021: ("kakaku-20.pdf", "kakaku-18.xls"), 2022: ("kakaku-16.pdf", "kakaku-15.xls"),
               2023: ("kakaku-23.pdf", "kakaku-20.xls"), 2024: ("kakaku-25.pdf", "kakaku-21.xls"), 2025: ("kakaku-62.pdf", "kakaku-40.xlsx")}
 
 def stop(m): sys.exit("止めた：" + m)
-def n(c):  # 見出しの字を比べるための形（NFKC、空白と改行を除く）
+def n(c):  # 見出しの字を比較するための形（NFKC、空白と改行を除く）
     return "" if c is None else re.sub(r"\s+", "", unicodedata.normalize("NFKC", str(c)))
 def gengo(y):
     if y >= 2019: return "令和元年" if y == 2019 else f"令和{y - 2018}年"
@@ -116,7 +118,7 @@ def put(suji, chiiki, y, jiten, v, sid, basho, inyo, chu=""):
     if v == "": jotai, a = "欄が空", ""
     elif isnum(v): jotai, a = "数値がある", v
     else: jotai, a = "数値を示さない説明がある", ""
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=y, atai=a, shurui="資料の値", jotai=jotai,
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=y, atai=a, shurui="", jotai=jotai,
                      shiryo="kome-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def cmp(naiyo, a, b, where):
     hyo.append(dict(naiyo=naiyo, a=a, b=b, onaji="同じ" if a == b else "違う", basho=where))
@@ -197,7 +199,7 @@ for y, (tc, sid, gid, kokai, gkokai) in sorted(MUNI.items()):
     zokuchi = sentence(zokuchi, "属地統計") or stop(f"{name} 属地統計の字")
     g = pdftext(f"muni-gaiyo-{y}")
     hani = sentence(g, "市町村の範囲")
-    hani = ("概要の PDF の注 " + hani) if hani else "概要の PDF（kome-muni-gaiyo-%d）の文字が取れず、市町村の範囲（いつの区域か）は確かめていない" % y
+    hani = ("概要の PDF の注 " + hani) if hani else "概要の PDF（kome-muni-gaiyo-%d）の文字が取れず、市町村の範囲（いつの区域か）は確認していない" % y
     for k, c in cols.items():
         midashi = {"kome-sakuzuke": "作付面積", "kome-tanshu": "10a当たり収量", "kome-shukaku": "収穫量"}[k]
         v = rs[i][c]; kv = rs[kei][c]
@@ -285,7 +287,7 @@ for y in range(2015, 2026):
             s = pn(key)
             if s: base.append("PDF の注 " + s)
     else:
-        base.append(f"同じ年産の PDF（kome-kakaku-pdf-{y}）は文字が取れず、注を確かめていない")
+        base.append(f"同じ年産の PDF（kome-kakaku-pdf-{y}）は文字が取れず、注を確認していない")
     t2raw = one([n0(c) for r in rs[:4] for c in r if "相対取引価格" in n(c)], f"{name} 題")
     if "出荷業者" in t2: base.append(f"題の字は「{t2raw}」")
     m = re.search(r"(\d+|元)年産", n(sh))
@@ -317,7 +319,7 @@ for y in range(2015, 2026):
         i, c = got[mg]; v = rs[i][c + 3]; chu = list(base)
         if ji(v) == "-":
             s = pn("「－」は") if ok else None
-            chu.append(("PDF の注 " + s) if s else "「-」の意味は、この年産の PDF の注で確かめられなかった")
+            chu.append(("PDF の注 " + s) if s else "「-」の意味は、この年産の PDF の注で確認できなかった")
         put(suji, "滋賀県", y, gengo(y) + "産", v, name, f"シート「{sh}」{i + 1}行 {c + 4}列（産地 滋賀 品種銘柄 {mg} 価格）", f"滋賀 {mg} {ji(v)}", join(chu))
         SEEN.setdefault(mg, []).append(y)
 
@@ -341,11 +343,11 @@ for y, (tc, sid, gid, kokai, gkokai) in sorted(MUNI.items()):
     add(f"muni-{y}", f"作物統計調査 市町村別データ {gengo(y)}産 表番号2 水稲 滋賀県", "農林水産省", L_MUNI.format(c=tc), E + f"/stat-search/file-download?statInfId={sid}&fileKind=0", J_ESTAT,
         f"市町村別データ（加工統計）。e-Stat の公開（更新）日 {kokai}")
     add(f"muni-gaiyo-{y}", f"作物統計調査 市町村別データ {gengo(y)}産 " + ("利用者のために" if y == 2015 else "調査の概要") + "（PDF）", "農林水産省", L_MUNI.format(c=tc),
-        E + f"/stat-search/file-download?statInfId={gid}&fileKind=2", J_ESTAT, f"注を確かめるために取得。e-Stat の公開（更新）日 {gkokai}" + ("。一覧のこの項目に「正誤情報」の字がある（中身は確かめていない）" if y in SEIGO else ""))
+        E + f"/stat-search/file-download?statInfId={gid}&fileKind=2", J_ESTAT, f"注を確認するために取得。e-Stat の公開（更新）日 {gkokai}" + ("。一覧のこの項目に「正誤情報」の字がある（中身は確認していない）" if y in SEIGO else ""))
 for y, (p, x) in sorted(KAKAKU_URL.items()):
     for suf, fn, what in (("xls", x, "Excel版"), ("pdf", p, "PDF")):
         add(f"kakaku-{suf}-{y}", f"米の相対取引価格 年産別平均価格 {gengo(y)}産（{what}）", "農林水産省", M_KAKO, "https://www.maff.go.jp/j/seisan/keikaku/soukatu/attach/" + ("pdf/" if suf == "pdf" else "xls/") + fn, J_MAFF,
-            "年産別平均価格（通年平均）。掲載ページ「過去に公表した米の相対取引価格・数量」の見出し「年産別平均価格」の下" + ("。注を確かめるために取得" if suf == "pdf" else ""))
+            "年産別平均価格（通年平均）。掲載ページ「過去に公表した米の相対取引価格・数量」の見出し「年産別平均価格」の下" + ("。注を確認するために取得" if suf == "pdf" else ""))
 # 使っていない出典の行が無いか
 used = {r["shiryo"] for r in atai}
 for r in shutten:
@@ -372,7 +374,7 @@ for k, nm, src, hani in (("kome-tanshu-yoso", "水稲の10ａ当たり予想収�
                          ("kome-shukaku-shushoku-yoso", "水稲の予想収穫量（主食用（生産者ふるい下米含む））", "⑥", "9月25日現在・10月25日現在"),
                          ("kome-shukaku-yoso", "水稲の予想収穫量（子実用）", "⑧", "10月25日現在（9月25日現在の表には欄が無い）")):
     kk(k, nm, f"「令和８年産水稲の作付面積及び○月○日現在の予想収穫量」の統計表の{src}の欄。収穫を終えていない地域は推定を含む（利用上の注意）。時点（jiten）に「○月○日現在」を書く", {"⑤": "kg", "⑥": "t", "⑧": "t"}[src], "年産と予想の時点", f"滋賀県・全国（令和8年産 {hani}）")
-kk("kome-kakaku-zen", "米の相対取引価格 全銘柄平均（年産の通年平均）", "農林水産省「米の相対取引価格」の年産別平均価格（通年平均）の「全銘柄平均」。主食用１等、円／玄米60Kg（税込）。出荷業者と卸売業者等との主食用の相対取引契約の価格（運賃、包装代、消費税を含む）。通年平均は出回りから生産年の翌年10月まで。全銘柄平均は前年産検査数量ウェイトで加重平均（平成29年産以降の PDF の注。平成27・28年産は注を確かめていない）。消費税の率の扱いが年産で違う（注３）", "円／玄米60kg", "年産（通年平均）", "全国（平成27年産～令和7年産）")
+kk("kome-kakaku-zen", "米の相対取引価格 全銘柄平均（年産の通年平均）", "農林水産省「米の相対取引価格」の年産別平均価格（通年平均）の「全銘柄平均」。主食用１等、円／玄米60Kg（税込）。出荷業者と卸売業者等との主食用の相対取引契約の価格（運賃、包装代、消費税を含む）。通年平均は出回りから生産年の翌年10月まで。全銘柄平均は前年産検査数量ウェイトで加重平均（平成29年産以降の PDF の注。平成27・28年産は注を確認していない）。消費税の率の扱いが年産で違う（注３）", "円／玄米60kg", "年産（通年平均）", "全国（平成27年産～令和7年産）")
 for mg, k in MEIGARA.items():
     yy = SEEN.get(mg, [])
     kk(f"kome-kakaku-shiga-{k}", f"米の相対取引価格 滋賀 {mg}（年産の通年平均）", f"同じ表の産地「滋賀」・品種銘柄「{mg}」の価格。主食用１等、円／玄米60Kg（税込）。報告の対象の銘柄は年産で違い、表に行の無い年産がある", "円／玄米60kg", "年産（通年平均）",
@@ -392,7 +394,7 @@ def write(path, data, cols=None):
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols or list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None)
         w.writeheader(); w.writerows(data)
-# 前からあるファイル（id と sha256 が同じ）は、取得した日と確かめた日を残す
+# 前からあるファイル（id と sha256 が同じ）は、取得した日と確認した日を残す
 pm = os.path.join(OUT, "data", "shutten", "kome.tsv"); mae = {}
 if os.path.exists(pm):
     for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
@@ -401,6 +403,7 @@ for r in shutten:
     if (r["id"], r["sha256"]) in mae: m = mae[(r["id"], r["sha256"])]; r["shutoku"], r["joken"] = m["shutoku"], m["joken"]; furui[r["id"]] = m["shutoku"]
 for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
+shurui.tsukeru(atai, shutten)
 write(os.path.join(OUT, "data", "atai", "kome.tsv"), atai)
 write(os.path.join(OUT, "data", "shutten", "kome.tsv"), shutten)
 write(os.path.join(OUT, "teigi", "komoku-kome.tsv"), K)

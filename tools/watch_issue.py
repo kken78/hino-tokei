@@ -4,7 +4,7 @@ import sys, json, subprocess
 KINDS = [
     ("atarashii", "新しい公表", "取り込みの対象の月・年が公表されていて、出典の台帳に無い。SCHEMA.md 5節の手順で取り込む。",
      lambda x: f"- {x['torikomi']} {x['nani']} {x['url']}\n  - 次にやること：{x['tsugi']}", lambda x: f"{x['torikomi']} {x['nani']}"),
-    ("sashikae", "出典の差し替え", "台帳の URL のファイルが、台帳の sha256 と違う。値の表はいまの台帳の版から作っている。取り直して作り直し、前の版の値との違いを見る。前の版の行は消さずに、版を分けて持つ。",
+    ("sashikae", "出典の差し替え", "台帳の URL のファイルが、台帳の sha256 と違う。値の表はいまの台帳の版から作っている。取り直して作り直し、差し替える前のファイルの値との違いを見る。差し替える前の行は消さずに、版を分けて持つ。",
      lambda x: f"- {x['id']} {x['url']}\n  - 台帳 {x['daicho']}\n  - いま {x['ima']}（{x['bytes']} バイト）", lambda x: x["id"]),
     ("torenai", "出典が取れない", "台帳の URL が取れない。掲載場所が変わっていないかを見て、台帳に注を書く。値の行は消さない。",
      lambda x: f"- {x['id']} {x['url']}（{x['jotai']}）", lambda x: x["id"]),

@@ -1,10 +1,12 @@
 # 農林業センサス（農林水産省）の農家数・農業経営体数・経営耕地面積を、e-Stat の表から取り出して、値の表と出典の台帳を作る。
 # 使い方：python3 -I tools/noka.py <取得したファイルのフォルダ> <出力の data フォルダ> <取得した日> [<リポジトリのフォルダ（/home/claude/repos）> <照合の結果の TSV> <材料の gyo2.tsv>]
-# 取得は tools/noka_shutoku.py。表の見出しの字を確かめてから値を取る。行は地域コードと名前の両方で決め、1行に決まらなければ止める。
-# 値は表の欄の字のまま持つ（Excel の数値の 833.0 は 833 と書く）。計算はしない。違う表の同じ欄は照らして、違いを出す（どちらが正しいかは決めない）。
+# 取得は tools/noka_shutoku.py。表の見出しの字を確認してから値を取る。行は地域コードと名前の両方で決め、1行に決まらなければ止める。
+# 値は表の欄の字のまま持つ（Excel の数値の 833.0 は 833 と書く）。計算はしない。違う表の同じ欄は照合して、違いを出す（どちらが正しいかは決めない）。
 import sys, os, re, csv, json, glob, hashlib, zipfile, unicodedata
 from collections import Counter
 from defusedxml import ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 REPOS = sys.argv[4] if len(sys.argv) > 4 else None
@@ -147,11 +149,11 @@ def put(suji, chiiki, y, v, src, basho, inyo, chu=""):
     a, jt = val(v, f"{src} {suji} {chiiki} {y}")
     chus = [c for c in [chu, KIJITSU[y]] if c]
     if jt != "数値がある": chus.insert(0, "資料の欄の字は「" + a + "」。凡例は2005-riyo・noka-2010-riyo・noka-2015-riyo・noka-2020-riyo・noka-2025-riyo・noka-ruinen-gaiyo の利用上の注意（「－」は調査は行ったが事実のないもの、「…」は事実不詳又は調査を欠くもの、「ｘ」は秘密を保護するため統計数値を公表しないもの）")
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai=a if jt == "数値がある" else "", shurui="資料の値", jotai=jt,
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai=a if jt == "数値がある" else "", shurui="", jotai=jt,
                      shiryo="noka-" + src, basho=basho, inyo=inyo if jt == "数値がある" else inyo + "（欄の字 " + a + "）", kakunin=TORI, chu="。".join(chus)))
     if jt == "数値がある": VAL[(suji, chiiki, y)] = a
 def nashi(suji, chiiki, y, src, basho, chu):
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="", shurui="資料の値", jotai="調べた範囲に見つからない",
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="", shurui="", jotai="調べた範囲に見つからない",
                      shiryo="noka-" + src, basho=basho, inyo="", kakunin=TORI, chu=chu + "。" + KIJITSU[y]))
 def cmp(naiyo, a, b, where):
     a2 = val(a, naiyo)[0] if not isinstance(a, str) or not a.isdigit() else a
@@ -164,7 +166,7 @@ def shiga_rows(rs, y, what):
     if y == 2020:
         ken = one([i for i, r in enumerate(rs) if [s(c) for c in r[:5]] == ["25", "00", "000", "00", "滋賀県"] and s(cell(rs, i, 6)) == "" and s(cell(rs, i, 7)) == ""], f"{what} 滋賀県の行")
         hino = one([i for i, r in enumerate(rs) if [s(c) for c in r[:5]] == ["25", "00", "383", "00", "滋賀県"] and s(cell(rs, i, 6)) == "日野町" and s(cell(rs, i, 7)) == ""], f"{what} 日野町（旧市区町村コード00）の行")
-        # 日野町という名前の旧村の行（383-06）があることも確かめる
+        # 日野町という名前の旧村の行（383-06）があることも確認する
         kyu = [i for i, r in enumerate(rs) if s(cell(rs, i, 2)) == "383" and s(cell(rs, i, 7)) == "日野町"]
         lab = lambda i: " ".join(s(c) for c in rs[i][:8] if s(c))
     else:
@@ -174,7 +176,7 @@ def shiga_rows(rs, y, what):
             ken = one([i for i, r in enumerate(rs) if r and s(r[0]) == "県計" and s(cell(rs, i, 3)) == "000-00"], f"{what} 県計の行")
         hino = one([i for i, r in enumerate(rs) if s(cell(rs, i, 3)) == "383-00" and s(cell(rs, i, 1)) == "日野町"], f"{what} 日野町（383-00）の行")
         kyu = [i for i, r in enumerate(rs) if s(cell(rs, i, 3)) == "383-06" and s(cell(rs, i, 2)) == "日野町"]
-        one([i for i, r in enumerate(rs) if s(cell(rs, i, 3)) == "201-00" and s(cell(rs, i, 1)) == "大津市"], f"{what} 大津市（201-00）の行（滋賀県の表であることの確かめ）")
+        one([i for i, r in enumerate(rs) if s(cell(rs, i, 3)) == "201-00" and s(cell(rs, i, 1)) == "大津市"], f"{what} 大津市（201-00）の行（滋賀県の表であることの確認）")
         lab = lambda i: " ".join(s(c) for c in rs[i][:4] if s(c))
     if len(kyu) != 1: stop(f"{what} 旧村の日野町（383-06）の行が1つでない（{len(kyu)}）")
     return {"滋賀県": ken, "日野町": hino}, lab
@@ -269,7 +271,7 @@ for y in (2005, 2010, 2015, 2020):
     for chiiki, i in rows.items():
         put(K_KE, chiiki, y, rs[i][cc], nm, bsh(sh, i, cc, "農業経営体 経営耕地総面積" if y < 2020 else "農業経営体 計 面積"), f"{lab(i)} …経営耕地総面積 {val(rs[i][cc], nm)[0]}", tani)
 
-# ---- 累年統計（全国。滋賀は照らすだけ）
+# ---- 累年統計（全国。滋賀は照合するだけ）
 def ruinen_row(rs, name, what):
     return one([i for i, r in enumerate(rs) if r and s(r[0]) == name], f"{what} {name} の行")
 nm = "ruinen-0501"; f, sheets = book(nm); sh, rs = one([x for x in sheets if s(x[0]) == s("昭和30年～令和2年")], "ruinen-0501 のシート「昭和30年～令和2年」")
@@ -322,7 +324,7 @@ for y, shn in ((2005, "平成17年"), (2010, "22年"), (2015, "27年"), (2020, "
         else:
             cmp(f"農業経営体の経営耕地面積 滋賀県 {y} 都道府県別統計書と累年統計", VAL[(K_KE, "滋賀県", y)], rs[i][4], f"{nm} シート「{sh}」")
 
-# ---- 2025年の総括編（全国・都道府県。令和２年の欄も照らす）
+# ---- 2025年の総括編（全国・都道府県。令和２年の欄も照合する）
 def k25(nm, titletext):
     f, (sh, rs) = sheet1(nm)
     need(rs, 1, 0, titletext, nm)
@@ -383,7 +385,7 @@ for chiiki, key in (("全国", "全国"), ("滋賀県", "滋賀")):
     cmp(f"農業経営体の経営耕地面積 {chiiki} 2020 前の表と2025年の総括編の令和２年の欄", VAL[(K_KE, chiiki, 2020)], rs[i][j20 + 1], f"{nm} {bsh(sh, i, j20 + 1, '令和２年')}")
 nashi(K_KE, "日野町", 2025, nm, f"シート「{sh}」", NOT_HINO)
 
-# 2005・2010 の面積の表に単位の字が無いことについて、同じ欄が累年統計（ha）と同じかを照らした結果を注に足す
+# 2005・2010 の面積の表に単位の字が無いことについて、同じ欄が累年統計（ha）と同じかを照合した結果を注に足す
 for r in atai:
     if r["suji"] in (K_HA, K_KE) and r["nendo"] in (2005, 2010) and r["chiiki"] in ("日野町", "滋賀県"):
         k = [x for x in kekka if x["naiyo"].startswith(("販売農家の経営耕地面積" if r["suji"] == K_HA else "農業経営体の経営耕地面積") + f" 滋賀県 {r['nendo']} 都道府県別統計書と累年統計")]
@@ -403,7 +405,7 @@ for name in SRC:
     b = open(os.path.join(DL, f), "rb").read()
     shutten.append(dict(id="noka-" + name, name=f"{BK[lst]} {dai}", hakkou="農林水産省", page=L[lst], url=f"{E}/stat-search/file-download?statInfId={sid}&fileKind={kind}",
                         file=f, bytes=len(b), sha256=hashlib.sha256(b).hexdigest(), shutoku=TORI, joken=JOKEN.format(d=TORI) + (JOKEN25 if lst == "2025" else ""),
-                        han=("確報。" if lst in ("2025", "2020", "2015", "2010") else "") + f"e-Stat の公開（更新）日 {kokai}" + ("。PDF。値は取らず、調査期日・用語の定義・記号の凡例を確かめるために使った" if kind == "2" else "")))
+                        han=("確報。" if lst in ("2025", "2020", "2015", "2010") else "") + f"e-Stat の公開（更新）日 {kokai}" + ("。PDF。値は取らず、調査期日・用語の定義・記号の凡例を確認するために使った" if kind == "2" else "")))
 pm = os.path.join(OUT, "shutten", "noka.tsv"); mae = {}
 if os.path.exists(pm):
     for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
@@ -414,6 +416,7 @@ for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
 order = {SONOKA: 0, HANBAI: 1, JIKYU: 2, KEI: 3, KOJIN: 4, DANTAI: 5, K_SO: 6, K_HA: 7, K_KE: 8}
 atai.sort(key=lambda r: (order[r["suji"]], ["日野町", "滋賀県", "全国"].index(r["chiiki"]), r["nendo"]))
+shurui.tsukeru(atai, shutten)
 for sub, data in (("atai", atai), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     for r in data:
@@ -447,9 +450,9 @@ if REPOS and SHOGO:
         if y is None: stop(f"年が読めない {where} {lab}")
         base = dict(saki=saki, basho=where, keiretsu=kei, toshi=lab, nendo=y, saki_atai=v, tani=unit)
         if y not in NEN:
-            rows.append(dict(base, komoku="", kono_atai="", kekka="照らす相手が無い", chu=f"この表は {', '.join(map(str, NEN))} 年だけ。{note}")); return
+            rows.append(dict(base, komoku="", kono_atai="", kekka="照合する相手が無い", chu=f"この表は {', '.join(map(str, NEN))} 年だけ。{note}")); return
         if unit == "a":
-            # 計画は a、この表は ha。ツールで計画の値を100で割り、四捨五入した ha と、この表の3つの面積の項目を比べる（比べるためだけの計算で、値の表には入れない）
+            # 計画は a、この表は ha。ツールで計画の値を100で割り、四捨五入した ha と、この表の3つの面積の項目を比較する（比較するためだけの計算で、値の表には入れない）
             from decimal import Decimal, ROUND_HALF_UP
             ha = str((Decimal(str(v)) / 100).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
             hit = [k for k in (K_SO, K_HA, K_KE) if hino.get((k, y)) == ha]
@@ -459,7 +462,7 @@ if REPOS and SHOGO:
         mine = {k: hino.get((k, y)) for k in cands}
         same = [k for k, m in mine.items() if m is not None and m == str(v)]
         other = [k for k in hino if k[1] == y and hino[k] == str(v) and k[0] not in cands]
-        kek = "同じ" if same else ("違う" if any(m is not None for m in mine.values()) else "照らす相手が無い")
+        kek = "同じ" if same else ("違う" if any(m is not None for m in mine.values()) else "照合する相手が無い")
         chu = ("" if same or not other else f"この表の {'、'.join(NAMAE[k[0]] for k in other)} と同じ数。") + note
         rows.append(dict(base, komoku="；".join(cands), kono_atai="；".join(f"{NAMAE[k]} {m}" for k, m in mine.items() if m is not None), kekka=kek, chu=chu))
     P = os.path.join(REPOS, "shiga-hino-plans", "data", "plans")
@@ -494,7 +497,7 @@ if REPOS and SHOGO:
             c = {"農家総数": [SONOKA], "うち販売農家": [HANBAI], "農家の耕地面積": [K_SO], "販売農家の経営耕地面積": [K_HA]}.get(lab)
             if c is None: continue
             row(where, lab, kx(it["asof"]), it["value"], u, c, "")
-    # 材料（議会の発言など）の値の字。年と「戸」の数の組を読み、町の値と照らす（発言された数。値の表には入れない）
+    # 材料（議会の発言など）の値の字。年と「戸」の数の組を読み、町の値と照合する（発言された数。値の表には入れない）
     if GYO2:
         for r in csv.DictReader(open(GYO2, encoding="utf-8", newline=""), delimiter="\t"):
             if r["項目のID"] != "noka-su": continue
@@ -514,12 +517,12 @@ if REPOS and SHOGO:
                     hit = [k for k in (SONOKA, HANBAI, JIKYU) if hino.get((k, y)) == v]
                     rows.append(dict(saki="材料の発言の字（gyo2.tsv。発言された数）", basho=f"行のid {r['行のid']}（{col}）", keiretsu=t, toshi=str(y), nendo=y, saki_atai=tok, tani="戸",
                                      komoku="；".join(hit), kono_atai="；".join(f"{NAMAE[k]} {hino.get((k, y))}" for k in (SONOKA, HANBAI, JIKYU) if hino.get((k, y))),
-                                     kekka=("同じ" if hit else ("照らす相手が無い" if y not in NEN else "この表の町の農家数に同じ数が無い")),
+                                     kekka=("同じ" if hit else ("照合する相手が無い" if y not in NEN else "この表の町の農家数に同じ数が無い")),
                                      chu=(f"{'、'.join(NAMAE[k] for k in hit)} と同じ数" if hit else f"この表は {'・'.join(map(str, NEN))} 年だけ" if y not in NEN else "字だけでは何の数か決められないので、違う数とはしない（専業・兼業の農家数、減少した数などの可能性がある）")))
     c = Counter((r["saki"], r["kekka"]) for r in rows)
     print("既存のリポジトリ・材料との照合：", dict(c))
     for r in rows:
-        if r["kekka"] not in ("同じ", "照らす相手が無い"): print("  ", r["kekka"], r["basho"][:60], r["keiretsu"], r["toshi"], r["saki_atai"], "|", r["kono_atai"], "|", r["chu"][:100])
+        if r["kekka"] not in ("同じ", "照合する相手が無い"): print("  ", r["kekka"], r["basho"][:60], r["keiretsu"], r["toshi"], r["saki_atai"], "|", r["kono_atai"], "|", r["chu"][:100])
     os.makedirs(os.path.dirname(SHOGO), exist_ok=True)
     with open(SHOGO, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(rows)

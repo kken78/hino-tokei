@@ -1,9 +1,9 @@
 # 既存のリポジトリにある値の場所の表 teigi/sashi.tsv を作る。
-# もとは、生成AIの読み手が場所を1つずつ開いて確かめた結果（kakunin/sashi-yomi/bun*.tsv）。
+# もとは、生成AIの読み手が場所を1つずつ開いて確認した結果（kakunin/sashi-yomi/bun*.tsv）。
 # このツールが、読み手の結果を、手元に取得したリポジトリの版で機械で照合する：
 #   ファイルがあること。読み手が写した字（ji）が、そのファイルの中にあること。
 # 照合に通らない行は sashi.tsv に入れず、kakunin/sashi-hazure.tsv に理由つきで出す。
-# 使い方：python3 -B tools/sashi.py <リポジトリを取得したフォルダ> <項目の一覧（材料の komoku2.tsv）> <確かめた日>
+# 使い方：python3 -B tools/sashi.py <リポジトリを取得したフォルダ> <項目の一覧（材料の komoku2.tsv）> <確認した日>
 import sys, os, csv, json, subprocess, collections, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPOS, KOMOKU, HI = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -34,7 +34,7 @@ def text(repo, path):
     k = (repo, path)
     if k not in naka:
         t = open(os.path.join(REPOS, repo, path), "rb").read().decode("utf-8", "replace")
-        if path.endswith(".json"):  # エスケープされた字（\uXXXX）にも当たるように、読み直した形も足す
+        if path.endswith(".json"):  # エスケープされた字（\uXXXX）にも当たるように、JSON として読み直した字も足す
             try: t += "\n" + json.dumps(json.loads(t), ensure_ascii=False)
             except Exception: pass
         naka[k] = t

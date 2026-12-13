@@ -1,9 +1,11 @@
 # 国勢調査の人口（総数、年齢3区分）を、e-Stat の表から取り出して、値の表と出典の台帳を作る。
 # 使い方：python3 -I tools/kokusei.py <取得したファイルのフォルダ> <出力の data フォルダ> <取得した日> [計画ライブラリの data/plans フォルダ] [照合の結果の TSV]
-# 取得は tools/kokusei_shutoku.py。表の見出しの字を確かめてから値を取る。行は都道府県と市区町村の両方（またはコード）で決め、1行に決まらなければ止める。
-# 値は表の欄の字のまま持つ。計算はしない。違う表の同じ欄は照らして、違いを出す（どちらが正しいかは決めない）。
+# 取得は tools/kokusei_shutoku.py。表の見出しの字を確認してから値を取る。行は都道府県と市区町村の両方（またはコード）で決め、1行に決まらなければ止める。
+# 値は表の欄の字のまま持つ。計算はしない。違う表の同じ欄は照合して、違いを出す（どちらが正しいかは決めない）。
 import sys, os, re, csv, json, glob, hashlib, zipfile, unicodedata
 from defusedxml import ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 PLANS = sys.argv[4] if len(sys.argv) > 4 else None
@@ -24,7 +26,7 @@ SRC = {
     "shuyo-2020": ("000032143614", "令和2年国勢調査 都道府県・市区町村別の主な結果", LIST_SHUYO, "各回の主な結果", "2022-07-22"),
     "shuyo-2025": ("000040507382", "令和7年国勢調査 都道府県・市区町村別の主な結果", LIST_SHUYO, "各回の主な結果", "2026-09-29"),
 }
-# 調査の時点（10月1日午前零時現在）を、統計局の各回の「国勢調査の概要」のページで確かめた年
+# 調査の時点（10月1日午前零時現在）を、統計局の各回の「国勢調査の概要」のページで確認した年
 KIJITSU = {2000, 2005, 2010, 2015, 2020, 2025}
 JIKEI_NEN = list(range(1980, 2021, 5))  # 町の時系列（第６表）の範囲
 SOSU, U15, U64, O65 = "jinko-kokusei", "jinko-kokusei-15miman", "jinko-kokusei-15-64", "jinko-kokusei-65ijo"
@@ -103,7 +105,7 @@ def join(parts):
     for p in [p for p in parts if p]: out += p if not out else ("" if out.endswith("。") else "。") + p
     return out
 def put(suji, chiiki, y, v, sid, basho, inyo, chu="", jotai="数値がある"):
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="" if v is None else str(v), shurui="資料の値", jotai=jotai,
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten(y), nendo=y, atai="" if v is None else str(v), shurui="", jotai=jotai,
                      shiryo="kokusei-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 
 # ---- 時系列 第１表（全国・都道府県の総数）
@@ -196,7 +198,7 @@ def shuyo(y):
         r7 = one([(i, j) for i, j in hdr_find(rs, "総数") if j == r5[1]], f"{name} 総数の列")
         if [s(rs[r7[0]][r5b[1] + k]) for k in range(3)] != [s(x) for x in ("15歳未満", "15～64歳", "65歳以上")]: stop(f"{name} 年齢の列の見出し")
         mark = [s(rs[r7[0] + 1][r5b[1] + k]) for k in range(3)]
-        if mark != ["※", "※", "※"] or "不詳補完" not in s(rs[1][0]): stop(f"{name} 年齢の列が不詳補完値であることを確かめられない {mark}")
+        if mark != ["※", "※", "※"] or "不詳補完" not in s(rs[1][0]): stop(f"{name} 年齢の列が不詳補完値であることを確認できない {mark}")
         kk = one(hdr_find(rs, f"{y-5}年（{gengo(y-5)}）の人口（組替）"), f"{name} 組替の列")
         cs = {SOSU: r5[1], U15: r5b[1], U64: r5b[1] + 1, O65: r5b[1] + 2, "kumikae": kk[1]}
         def find(code, nm):
@@ -215,7 +217,7 @@ def shuyo(y):
 for y in (2000, 2005, 2010, 2015, 2020, 2025): shuyo(y)
 print("主な結果で日野町という名前の行：", {y: SH[y]["hino"] for y in SH})
 
-# ---- 値の行を作る。表どうしを照らし、違いを kekka に出す
+# ---- 値の行を作る。表どうしを照合し、違いを kekka に出す
 def cmp(what, a, b, where):
     same = a == b
     kekka.append(dict(naiyo=what, a=a, b=b, onaji="同じ" if same else "違う", basho=where))
@@ -226,7 +228,7 @@ for chiiki in ("全国", "滋賀県"):
     for (c, y), (v, i, j, lab) in sorted(T1.items()):
         if c != chiiki: continue
         chu = []
-        if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確かめていない")
+        if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確認していない")
         for n_ in notes1:
             if gengo(y) in s(n_) and (chiiki == "全国" or chiiki in n_): chu.append("第１表の注 " + n_)
         if (chiiki, y, "原") in T5 and not cmp(f"総数 {chiiki} {y} 第１表と第５表", v, T5[(chiiki, y, "原")][0][0], f"第５表 {T5[(chiiki, y, '原')][1]}行"):
@@ -242,7 +244,7 @@ for chiiki in ("全国", "滋賀県"):
 for y in JIKEI_NEN:
     v, i, sh, lab = T6[("日野町", y, "原")][0][0], T6[("日野町", y, "原")][1], T6[("日野町", y, "原")][2], T6[("日野町", y, "原")][3]
     chu = ["第６表の注 " + n_ for n_ in SHEET6[(y, "原")][2] if "総数" in n_] + ["各年のシートは当時の市町村の表（昭和55年のシートに八日市市があり、令和2年のシートに無い）" if toji else ""]
-    if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確かめていない")
+    if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確認していない")
     if (("日野町", y, "補完")) in T6: cmp(f"総数 日野町 {y} 原数値と不詳補完値のシート", v, T6[("日野町", y, "補完")][0][0], f"第６表 シート「{T6[('日野町', y, '補完')][2]}」")
     if y in SH:
         chu.append(f"各回の主な結果（kokusei-shuyo-{y}）の人口総数と同じ数" if cmp(f"総数 日野町 {y} 時系列と主な結果", v, SH[y]["rows"]["日野町"][SOSU][0], SH[y]["file"]) else f"各回の主な結果（kokusei-shuyo-{y}）の人口総数は {SH[y]['rows']['日野町'][SOSU][0]}")
@@ -263,7 +265,7 @@ for chiiki in ("全国", "滋賀県", "日野町"):
             if chiiki == "滋賀県": cmp(f"年齢3区分 滋賀県 {y} 第５表と第６表", T5[(chiiki, y, "原")][0], vals, "第５表・第６表")
         for k, suji in enumerate(NENREI):
             v = vals[k + 1]; chu = ["原数値（シート「" + T6[("日野町", y, "原")][2] + "」）" if y in (2015, 2020) else "取得した表に、この年の不詳補完値は無い"]
-            if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確かめていない")
+            if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確認していない")
             if y in SH and not SH[y]["hokan"]:
                 chu.append(f"各回の主な結果（kokusei-shuyo-{y}）と同じ数" if cmp(f"{NAME[suji]} {chiiki} {y} 時系列と主な結果", v, SH[y]["rows"][chiiki][suji][0], SH[y]["file"]) else f"各回の主な結果（kokusei-shuyo-{y}）は {SH[y]['rows'][chiiki][suji][0]}")
             put(suji, chiiki, y, v, sid, basho(k), f"{lab} …{NAME[suji]} {v}", join(chu))
@@ -291,7 +293,7 @@ for name, (sid, nm, page, han, kokai) in SRC.items():
     f, _ = book(name); p = os.path.join(DL, f); b = open(p, "rb").read()
     shutten.append(dict(id="kokusei-" + name, name=nm, hakkou="総務省統計局", page=page, url=f"{E}/stat-search/file-download?statInfId={sid}&fileKind=0",
         file=f, bytes=len(b), sha256=hashlib.sha256(b).hexdigest(), shutoku=TORI, joken=JOKEN.format(d=TORI), han=f"{han}。e-Stat の公開（更新）日 {kokai}"))
-# 前からあるファイル（id と sha256 が同じ）は、取得した日と確かめた日を残す
+# 前からあるファイル（id と sha256 が同じ）は、取得した日と確認した日を残す
 pm = os.path.join(OUT, "shutten", "kokusei.tsv"); mae = {}
 if os.path.exists(pm):
     for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
@@ -300,6 +302,7 @@ for r in shutten:
     if (r["id"], r["sha256"]) in mae: m = mae[(r["id"], r["sha256"])]; r["shutoku"], r["joken"] = m["shutoku"], m["joken"]; furui[r["id"]] = m["shutoku"]
 for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
+shurui.tsukeru(atai, shutten)
 for sub, data in (("atai", atai), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     with open(os.path.join(OUT, sub, "kokusei.tsv"), "w", encoding="utf-8", newline="") as f:
@@ -375,7 +378,7 @@ if PLANS:
                     if y is None or "推計" in str(lab): skip["年が読めない・推計の欄"] += 1; continue
                     if y >= 2025 and "推計" in txt: skip["推計の欄"] += 1; continue
                     m_ = mine.get((k, y))
-                    if m_ is None: rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, komoku=k, kono_atai="", kekka="照らす相手が無い", chu=b.get("note", ""))); continue
+                    if m_ is None: rows.append(dict(keikaku=where, keiretsu=nm, toshi=lab, keikaku_atai=v, komoku=k, kono_atai="", kekka="照合する相手が無い", chu=b.get("note", ""))); continue
                     same = str(v) == m_
                     alt = ""
                     if not same and k in HOKAN:

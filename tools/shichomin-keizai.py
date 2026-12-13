@@ -1,10 +1,12 @@
 # 滋賀県市町民経済計算（滋賀県統計課）の統計表から、日野町と滋賀県の市町内総生産（名目）、産業別の総生産、市町民所得を取り出し、値の表と出典の台帳を作る。
 # 使い方：python3 -I tools/shichomin-keizai.py <取得したファイルのフォルダ> <出力の data フォルダ> <取得した日> [計画ライブラリの data/text フォルダ] [照合の結果の TSV]
-# 取得は tools/shichomin-keizai_shutoku.py。表の題・単位・年度の見出し・行の見出しの字を確かめてから値を取る。行は名前で決め、1行に決まらなければ止める。
-# 値は表の欄の字のまま持つ。計算はしない。同じ数が載っている別の表（年度別・市町別・総括表・推計結果概要）と照らし、違いを出す（どちらが正しいかは決めない）。
+# 取得は tools/shichomin-keizai_shutoku.py。表の題・単位・年度の見出し・行の見出しの字を確認してから値を取る。行は名前で決め、1行に決まらなければ止める。
+# 値は表の欄の字のまま持つ。計算はしない。同じ数が載っている別の表（年度別・市町別・総括表・推計結果概要）と照合し、違いを出す（どちらが正しいかは決めない）。
 import sys, os, re, csv, glob, hashlib, subprocess, unicodedata
 from collections import Counter
 import openpyxl
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 TEXT = sys.argv[4] if len(sys.argv) > 4 else None
@@ -45,7 +47,7 @@ def sheets(name):
     wb.close(); return out
 
 def years(row, start, what):
-    # 年度の見出しの下の行の西暦。和暦の見出しの字（「平成23年度」「24年度」…「令和元年度」「2年度」）も確かめる
+    # 年度の見出しの下の行の西暦。和暦の見出しの字（「平成23年度」「24年度」…「令和元年度」「2年度」）も確認する
     ys = {}
     for j, c in enumerate(row):
         if j < start or c is None: continue
@@ -58,8 +60,8 @@ def check_wareki(hrow, ys, what):
         if not ok: stop(f"{what} 年度の見出し {h} と西暦 {y}")
 
 atai, kekka = [], []
-def put(suji, chiiki, y, v, shiryo, basho, inyo, chu="", jotai="数値がある", jiten=None, shurui="資料の値"):
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten or gengo(y), nendo=y, atai="" if v is None else str(v), shurui=shurui, jotai=jotai,
+def put(suji, chiiki, y, v, shiryo, basho, inyo, chu="", jotai="数値がある", jiten=None):
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten or gengo(y), nendo=y, atai="" if v is None else str(v), shurui="", jotai=jotai,
                      shiryo=shiryo, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def cmp(what, a, b, where):
     kekka.append(dict(naiyo=what, a=a, b=b, onaji="同じ" if a == b else "違う", basho=where)); return a == b
@@ -167,7 +169,7 @@ GT = pdftext("gaiyo", False)
 YOGO = re.sub(r"\s+", "", GT[GT.find("*3 地域別市町民所得／１人当たり地域別市町民所得"):])
 YOGO = YOGO[:YOGO.find("ではありません。") + len("ではありません。")]
 if "滋賀県推計人口年報" not in YOGO: stop("概要 用語解説の1人当たりの字")
-# 市町ごとの1人当たり市町民所得の欄が無いことを確かめる（統計表と概要に「1人当たり」「一人当たり」の字がどこにあるか）
+# 市町ごとの1人当たり市町民所得の欄が無いことを確認する（統計表と概要に「1人当たり」「一人当たり」の字がどこにあるか）
 hitori = []
 for name in ("soseisan-shicho", "soseisan-nendo", "shotoku-shicho", "shotoku-nendo", "sokatsu"):
     for sn, rs in sheets(name).items():
@@ -224,12 +226,12 @@ for y in sorted(YS.values()):
 # 1人当たり市町民所得
 y0, y1 = min(YS.values()), max(YS.values())
 put(S_HITORI, "日野町", y0, None, f"{ID}-{PFX}-shotoku-shicho；{ID}-{PFX}-sokatsu；{ID}-{PFX}-gaiyo", "統計表の5ファイルと推計結果概要の全ページ", "",
-    f"この版の統計表と推計結果概要に、市町ごとの1人当たり市町民所得の欄・字は無い（統計表の「1人当たり」の字は、市町別の総生産の表の「(参考)　一人当たり総生産」だけ）。推計結果概要には地域別（7地域）の1人当たり市町民所得（{gengo(y1)}）だけがある。前の版の資料は掲載ページに無い",
+    f"{HAN_JI}の統計表と推計結果概要に、市町ごとの1人当たり市町民所得の欄・字は無い（統計表の「1人当たり」の字は、市町別の総生産の表の「(参考)　一人当たり総生産」だけ）。推計結果概要には地域別（7地域）の1人当たり市町民所得（{gengo(y1)}）だけがある。以前の推計の資料は掲載ページに無い",
     jotai="調べた範囲に見つからない", jiten=f"{gengo(y0)}～{gengo(y1)}")
 put(S_HITORI, "滋賀県", y1, KEN1.replace(",", ""), f"{ID}-{PFX}-gaiyo", f"{pg[0]}ページ 図「令和５年度地域別１人当たり市町民所得」の県の値（単位は図の「（千円）」）", f"県1人当たり県民所得 {KEN1}千円",
     f"資料の字は「{KEN1}千円」。図の中の字は「県1人当たり県民所得」で、県民経済計算の値。用語解説の字：{YOGO}")
 put(S_HITORI, "滋賀県", y0, None, f"{ID}-{PFX}-gaiyo", "推計結果概要の全ページ", "",
-    f"推計結果概要の県1人当たり県民所得は{gengo(y1)}だけ。ほかの年度は、この統計の資料に無い（滋賀県民経済計算の年報にある可能性があるが、確かめていない）",
+    f"推計結果概要の県1人当たり県民所得は{gengo(y1)}だけ。ほかの年度は、この統計の資料に無い（滋賀県民経済計算の年報にある可能性があるが、確認していない）",
     jotai="調べた範囲に見つからない", jiten=f"{gengo(y0)}～{gengo(y1 - 1)}")
 
 # ---- 出典の台帳
@@ -245,8 +247,8 @@ for name, nm in NAMES.items():
     b = open(path(name), "rb").read()
     shutten.append(dict(id=f"{ID}-{PFX}-{name}", name="滋賀県市町民経済計算 " + nm, hakkou="滋賀県（総合企画部 統計課）", page=PAGE, url=F[name]["url"],
                         file=F[name]["file"], bytes=len(b), sha256=hashlib.sha256(b).hexdigest(), shutoku=TORI, joken=JOKEN.format(d=TORI),
-                        han=f"{HAN_JI}。{gengo(y0)}～{gengo(y1)}の推計（説明の資料「利用上の注意」）。過去の年度の値は版ごとに遡及改定される。前の版の資料は掲載ページに無い"))
-# 前からあるファイル（id と sha256 が同じ）は、取得した日と確かめた日を残す
+                        han=f"{HAN_JI}。{gengo(y0)}～{gengo(y1)}の推計（説明の資料「利用上の注意」）。過去の年度の値は版ごとに遡及改定される。以前の推計の資料は掲載ページに無い"))
+# 前からあるファイル（id と sha256 が同じ）は、取得した日と確認した日を残す
 pm = os.path.join(OUT, "shutten", ID + ".tsv"); mae = {}
 if os.path.exists(pm):
     for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
@@ -255,6 +257,7 @@ for r in shutten:
     if (r["id"], r["sha256"]) in mae: m_ = mae[(r["id"], r["sha256"])]; r["shutoku"], r["joken"] = m_["shutoku"], m_["joken"]; furui[r["id"]] = m_["shutoku"]
 for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
+shurui.tsukeru(atai, shutten)
 for sub, data in (("atai", atai), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     for r in data:
@@ -270,7 +273,7 @@ ng = [k_ for k_ in kekka if k_["onaji"] == "違う"]
 print(f"表どうしの照合：{len(kekka)}組、同じ {len(kekka) - len(ng)}、違う {len(ng)}")
 for k_ in ng: print("   違う", k_)
 
-# ---- 計画ライブラリの文字との照合（読むだけ）。康熙部首の字は、比べるときだけ普通の漢字に直す
+# ---- 計画ライブラリの文字との照合（読むだけ）。康熙部首の字は、比較するときだけ普通の漢字に直す
 def kangxi(t): return "".join(unicodedata.normalize("NFKC", c) if 0x2F00 <= ord(c) <= 0x2FDF or 0x2E80 <= ord(c) <= 0x2EFF else c for c in t)
 if TEXT:
     rows = []
@@ -291,8 +294,8 @@ if TEXT:
                 kono = mine.get((S_SOU, chiiki, int(yy)), "")
                 rows.append(dict(keikaku=f"shiga-hino-plans data/text/{rel}（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）", keiretsu=f"町内総生産（{chiiki}）",
                                  toshi=yy + (nen or ""), keikaku_atai=v, komoku=S_SOU, chiiki=chiiki, kono_atai=kono,
-                                 kekka="照らす相手が無い" if not kono else ("同じ" if v.replace(",", "") == kono else "違う"),
-                                 chu=f"図の縦軸の単位の字は「({unit})」（計画ライブラリの source_issues では百万円の誤りとみている）。図の年は西暦4桁で「年度」の字は無く、この表の同じ西暦の年度と照らした。図の値と年の組は、テキストの並びの順で決め、原典の PDF の -layout のテキストで同じ組であることを見た。図が使った推計の版は図に書かれていない"))
+                                 kekka="照合する相手が無い" if not kono else ("同じ" if v.replace(",", "") == kono else "違う"),
+                                 chu=f"図の縦軸の単位の字は「({unit})」（計画ライブラリの source_issues では百万円の誤りとみている）。図の年は西暦4桁で「年度」の字は無く、この表の同じ西暦の年度と照合した。図の値と年の組は、テキストの並びの順で決め、もとの資料の PDF の -layout のテキストで同じ組であることを見た。図が使った推計の版は図に書かれていない"))
     print(f"計画ライブラリとの照合：{len(rows)}欄 {dict(Counter(r['kekka'] for r in rows))}")
     for r in rows: print("   ", r["keiretsu"], r["toshi"], "計画", r["keikaku_atai"], "この表", r["kono_atai"], r["kekka"])
     if SHOGO:

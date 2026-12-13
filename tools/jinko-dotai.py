@@ -2,10 +2,12 @@
 # 使い方：python3 -I tools/jinko-dotai.py <取得したファイルのフォルダ> <出力のフォルダ> <取得した日> <取得の一覧の TSV> [<読むだけのリポジトリの親フォルダ>]
 #   出力のフォルダの下に data/atai/jinko-dotai.tsv、data/shutten/jinko-dotai.tsv、kakunin/jinko-dotai-hyo.tsv（表どうしの照合）、
 #   kakunin/jinko-dotai-shogo.tsv（既存のリポジトリとの照合。5つ目の引数があるとき）を書く。
-# 取得は tools/jinko-dotai_shutoku.py。表の題と見出しの字を確かめてから値を取る。行は地域コードと名前の両方で決め、1行に決まらなければ止める。
-# 値は表の欄の字のまま持つ（Excel の数は、セルの表示形式の小数の桁で字にする）。計算はしない。違う表の同じ欄は照らして、違いを出す。
+# 取得は tools/jinko-dotai_shutoku.py。表の題と見出しの字を確認してから値を取る。行は地域コードと名前の両方で決め、1行に決まらなければ止める。
+# 値は表の欄の字のまま持つ（Excel の数は、セルの表示形式の小数の桁で字にする）。計算はしない。違う表の同じ欄は照合して、違いを出す。
 import sys, os, re, csv, json, hashlib, unicodedata, subprocess
 from collections import Counter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI, ICHIRAN = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 REPOS = sys.argv[5] if len(sys.argv) > 5 else None
@@ -26,7 +28,7 @@ def one(lst, what):
     if len(lst) != 1: stop(f"{what} が1つに決まらない（{len(lst)}）")
     return lst[0]
 
-# 記号（調査の概要「表章記号の規約」の字。dl/k2025-cho.pdf と dl/g2025-tyousa.pdf にあることを下で確かめる）
+# 記号（調査の概要「表章記号の規約」の字。dl/k2025-cho.pdf と dl/g2025-tyousa.pdf にあることを下で確認する）
 KIGO = {"-": "計数のない場合", "－": "計数のない場合", "…": "計数不明又は計数を表章することが不適当な場合", "・": "統計項目のあり得ない場合"}
 
 def pdftext(p):
@@ -80,7 +82,7 @@ def put(suji, chiiki, jiten, nendo, v, sid, basho, inyo, chu="", han=KAKUTEI):
     else:
         if not re.fullmatch(r"-?\d+(\.\d+)?", v): stop(f"数でない字 {suji} {chiiki} {jiten} {v!r}")
         jotai, a = "数値がある", v
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=a, shurui="資料の値", jotai=jotai,
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=a, shurui="", jotai=jotai,
                      shiryo=f"{ID}-{sid}", basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def cmp(naiyo, a, b, where):
     kekka.append(dict(naiyo=naiyo, a=a, b=b, onaji="同じ" if str(a) == str(b) else "違う", basho=where))
@@ -254,7 +256,7 @@ for y in sorted(G):
         v, b, lab = G[y][("滋賀県", "t9")]
         put("tokushu-shussei-dotai-gaisu", "滋賀県", gengo(y), y, v, f"g{y}-toukeihyou", b, f"滋賀 …合計特殊出生率 {v}", GAISU_CHU, han=GAISU)
     else:
-        atai.append(dict(suji="tokushu-shussei-dotai-gaisu", chiiki="滋賀県", jiten=gengo(y), nendo=y, atai="", shurui="資料の値", jotai="調べた範囲に見つからない",
+        atai.append(dict(suji="tokushu-shussei-dotai-gaisu", chiiki="滋賀県", jiten=gengo(y), nendo=y, atai="", shurui="", jotai="調べた範囲に見つからない",
                          shiryo=f"{ID}-g{y}-toukeihyou", basho="第9表（率）", inyo="", kakunin=TORI,
                          chu="この年の月報年計（概数）の統計表の第9表に合計特殊出生率の列が無い。概況の PDF のほかの表は調べていない"))
     # 概数と確定数の照合（違って当然の数。数を出すだけ）
@@ -274,7 +276,7 @@ for nm, end in HOKEN:
     if "合計特殊出生率・母の年齢階級別出生率" not in title or "市区町村別" not in title: stop(f"{nm} 題の字 {title}")
     hd = one([i for i, r in enumerate(rows[:14]) if len(r) > 1 and s(r[1][0]) in ("合計特殊出生率", "合計特殊")], f"{nm} 見出しの行")
     jb = 1
-    if "ベイ" not in "".join(s(r[1][0]) for r in rows[hd:hd + 3]): stop(f"{nm} B列がベイズ推定値であることを確かめられない")
+    if "ベイ" not in "".join(s(r[1][0]) for r in rows[hd:hd + 3]): stop(f"{nm} B列がベイズ推定値であることを確認できない")
     jn = one([j for j, (v, f) in enumerate(rows[hd]) if j > 1 and s(v) in ("合計特殊出生率", "合計特殊")], f"{nm} ベイズ推定でない合計特殊出生率の列")
     mark = jn + 1 if jn + 1 < len(rows[hd]) and rows[hd][jn + 1][0] is None and nm == "hoken-h30r04-2" else None
     notes = [str(r[0][0]).strip() for r in rows[2:hd] if r and r[0][0] and str(r[0][0]).startswith(("注", "　", " "))]
@@ -327,7 +329,7 @@ for name, r in ich.items():
     shutten.append(dict(id=f"{ID}-{name}", name=nm, hakkou="厚生労働省", page=r["page"], url=url, file=r["file"], bytes=len(b),
                         sha256=hashlib.sha256(b).hexdigest(), shutoku=TORI, joken=(JOKEN_E if estat else JOKEN_M).format(d=TORI),
                         han=han + (f"。e-Stat の公開（更新）日 {r['kokai']}。一覧の題「{r['dai'][:120]}」" if estat else f"。掲載ページの題「{r['dai']}」")))
-# 前からあるファイル（id と sha256 が同じ）は、取得した日と確かめた日を残す
+# 前からあるファイル（id と sha256 が同じ）は、取得した日と確認した日を残す
 pm = os.path.join(OUT, "data", "shutten", f"{ID}.tsv"); mae = {}
 if os.path.exists(pm):
     for r in csv.DictReader(open(pm, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE): mae[(r["id"], r["sha256"])] = r
@@ -344,6 +346,7 @@ def write(path, data):
             if any(ch in str(v) for ch in "\t\n\r"): stop(f"値に区切りの字がある {k} {v!r}")
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
+shurui.tsukeru(atai, shutten)
 write(os.path.join(OUT, "data", "atai", f"{ID}.tsv"), atai)
 write(os.path.join(OUT, "data", "shutten", f"{ID}.tsv"), shutten)
 write(os.path.join(OUT, "kakunin", f"{ID}-hyo.tsv"), kekka)
@@ -367,7 +370,7 @@ if REPOS:
     def add(repo, path, doko, kijun, lab, v, suji, y, chu=""):
         m = mine.get((suji, "日野町", y))
         rows.append(dict(repo=repo, path=path, doko=doko, kijun=kijun, toshi=lab, sono_atai=v, komoku=suji, nendo=y,
-                         kono_atai=m or "", kekka=("照らす相手が無い" if m is None else ("同じ" if str(v) == m else "違う")), chu=chu))
+                         kono_atai=m or "", kekka=("照合する相手が無い" if m is None else ("同じ" if str(v) == m else "違う")), chu=chu))
     # hino-dashboard：人口動態（住民基本台帳、年次）
     p = os.path.join(REPOS, "hino-dashboard", "data", "hino_vital_stats.csv")
     for r in csv.DictReader(open(p, encoding="utf-8")):
@@ -397,7 +400,7 @@ if REPOS:
                     else:
                         rows.append(dict(repo="shiga-hino-plans", path="data/plans/senryaku2.json", doko=f"tabs id={t.get('id')} block{bi}（table「{fold}」 {b.get('source')}）",
                                          kijun="年度ごとの町の値。出典の字は表に無い", toshi=lab, sono_atai=v, komoku="", nendo=y or "",
-                                         kono_atai="", kekka="照らす相手が無い",
+                                         kono_atai="", kekka="照合する相手が無い",
                                          chu="取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2012), "") + "、平成25年～平成29年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2017), "") + "、平成30年～令和４年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2022), "") + "）"))
     # 健康づくり・食育計画（第4期）：低出生体重児の分母「141人」（人口動態統計（平成30年度）／（令和元年度）と書かれている）
     for y in (2018, 2019):
@@ -408,11 +411,11 @@ if REPOS:
     for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
         if "合計特殊出生率" in r["basho"]:
             rows.append(dict(repo="hino-town-docs", path="data/struct/yomi/senryaku1/c/c1.tsv", doko=f"{r['doc']} p{r['page']} {r['basho']}", kijun="確認の前の表（第1期総合戦略の検証の読み）",
-                             toshi=r["ji"], sono_atai=r["ji"], komoku="", nendo="", kono_atai="", kekka="照らす相手が無い",
+                             toshi=r["ji"], sono_atai=r["ji"], komoku="", nendo="", kono_atai="", kekka="照合する相手が無い",
                              chu="基準値の時点の字は「H26」で、読みの字に「推計」がある。取得した表に日野町の年ごとの合計特殊出生率は無い"))
     # 材料（議会の発言の数）：全国の出生数
     rows.append(dict(repo="（材料）gyo2.tsv", path="c03186", doko="値の字（引用から）", kijun="発言された数", toshi="2019年", sono_atai="86万5,239人", komoku="shussei-dotai", nendo=2019,
-                     kono_atai=mine.get(("shussei-dotai", "全国", 2019), ""), kekka="同じ" if mine.get(("shussei-dotai", "全国", 2019)) == re.sub(r"\D", "", "86万5,239人") else "違う", chu="発言の字から数字だけを続けた字と比べた。全国の値"))
+                     kono_atai=mine.get(("shussei-dotai", "全国", 2019), ""), kekka="同じ" if mine.get(("shussei-dotai", "全国", 2019)) == re.sub(r"\D", "", "86万5,239人") else "違う", chu="発言の字から数字だけを続けた字と比較した。全国の値"))
     write(os.path.join(OUT, "kakunin", f"{ID}-shogo.tsv"), rows)
     c = Counter((r["repo"], r["path"], r["kekka"]) for r in rows)
     print("既存のリポジトリとの照合："); [print("  ", k, n) for k, n in sorted(c.items())]

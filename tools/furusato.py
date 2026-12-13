@@ -1,12 +1,14 @@
 # ふるさと納税に関する現況調査結果（総務省）の団体別の表から、値の表と出典の台帳を作る。
 # 使い方：python3 -I tools/furusato.py <取得したファイルのフォルダ> <出力のフォルダ> <取得した日> [<読むだけのリポジトリのフォルダ> <材料のフォルダ>]
-#   出力：<出力のフォルダ>/data/atai/furusato.tsv、data/shutten/furusato.tsv、kakunin/furusato-han.tsv（前の版との照合）、
+#   出力：<出力のフォルダ>/data/atai/furusato.tsv、data/shutten/furusato.tsv、kakunin/furusato-han.tsv（令和7年度調査の表との照合）、
 #         kakunin/furusato-hyo.tsv（表どうしの照合）、kakunin/furusato-shogo.tsv（既存のリポジトリ・材料との照合）
-# 取得は tools/furusato_shutoku.py。表の見出しの字を確かめてから値を取る。行は団体コードか、都道府県と市区町村名の両方で決め、1行に決まらなければ止める。
+# 取得は tools/furusato_shutoku.py。表の見出しの字を確認してから値を取る。行は団体コードか、都道府県と市区町村名の両方で決め、1行に決まらなければ止める。
 # 値は表の欄の字のまま持つ（数の字は 6節の fmt を参照）。計算はしない。表どうしや既存の値との照合は、違いを出すだけで、どちらが正しいかは決めない。
 import sys, os, re, csv, json, glob, hashlib, zipfile, unicodedata, subprocess
 from decimal import Decimal
 from defusedxml import ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shurui
 
 DL, OUT, TORI = sys.argv[1], sys.argv[2], sys.argv[3]
 REPOS = sys.argv[4] if len(sys.argv) > 4 else None
@@ -20,7 +22,7 @@ JOKEN = "公共データ利用規約（第1.0版）に準拠（総務省ホー�
 # 出典：保存した名前 → (URL、一覧のページ、リンクの字、調査の名前（ページの見出しの字）、版)
 SRC = {
     "ukeire-jikei-r8": (M + "001084990.xlsx", PAGE_NEW, "各自治体のふるさと納税受入額及び受入件数（平成20年度〜令和7年度）", "ふるさと納税に関する現況調査（令和8年度調査）", "令和8年度調査の版。関連資料のページの「令和8年度調査結果（概要）」と同じ節"),
-    "ukeire-jikei-r7": (M + "001022819.xlsx", PAGE_OLD, "各自治体のふるさと納税受入額及び受入件数（平成20年度〜令和6年度）", "令和7年度ふるさと納税に関する現況調査について", "令和7年度調査の版。前の版との照合だけに使い、値の表には入れない"),
+    "ukeire-jikei-r7": (M + "001022819.xlsx", PAGE_OLD, "各自治体のふるさと納税受入額及び受入件数（平成20年度〜令和6年度）", "令和7年度ふるさと納税に関する現況調査について", "令和7年度調査の版。令和8年度調査の版との照合だけに使い、値の表には入れない"),
     "ukeire-r7": (M + "001084989.xlsx", PAGE_NEW, "各自治体の令和7年度受入額等", "ふるさと納税に関する現況調査（令和8年度調査）", "令和8年度調査。令和7年度の決算見込"),
     "ukeire-r6": (M + "001022818.xlsx", PAGE_OLD, "各自治体の令和6年度受入額等", "令和7年度ふるさと納税に関する現況調査について", "令和7年度調査。令和6年度の決算見込"),
     "ukeire-r5": (M + "000972643.xlsx", PAGE_OLD, "各自治体の令和5年度受入額等", "令和6年度ふるさと納税に関する現況調査について", "令和6年度調査。令和5年度の決算見込"),
@@ -48,7 +50,7 @@ KOJO_SHI, KOJO_FU, KOJO_NIN, KOJO_KIFU = "furusato-kojo-shichoson", "furusato-ko
 HINO, KEN, KEN_SHI, KEN_GO, ZEN, KEN_SHUKEI = "日野町", "滋賀県（県分）", "滋賀県（市町村合計）", "滋賀県（合計）", "全国", "滋賀県（県内市町の集計）"
 
 def stop(m): sys.exit("止めた：" + m)
-def n(c):  # 見出しを比べるための正規化（値には使わない）
+def n(c):  # 見出しを比較するための正規化（値には使わない）
     return "" if c is None else re.sub(r"\s+", "", unicodedata.normalize("NFKC", str(c)))
 def one(lst, what):
     if len(lst) != 1: stop(f"{what} が1つに決まらない（{len(lst)}）{str(lst)[:300]}")
@@ -131,7 +133,7 @@ def put(suji, chiiki, jiten, nendo, c, sid, basho, inyo, chu=""):
         inyo += f" 欄の字「{txt(c)}」"
     sp = lambda x: re.sub(r"[\t\r\n]+", " ", x)  # 資料の字の中の改行は空白1つにして持つ
     basho, inyo, chu = sp(basho), sp(inyo), sp(chu)
-    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, shurui="資料の値", jotai=jotai,
+    atai.append(dict(suji=suji, chiiki=chiiki, jiten=jiten, nendo=nendo, atai=v, shurui="", jotai=jotai,
                      shiryo="furusato-" + sid, basho=basho, inyo=inyo, kakunin=TORI, chu=chu))
 def join(parts): return "。".join(p.rstrip("。") for p in parts if p)
 
@@ -186,12 +188,12 @@ for chiiki, (i, lab) in J["rows"].items():
             ch = [CHU_J[chiiki], "単位は千円（表の字「（単位：千円、件）」）" if suji == UKEIRE_GAKU else "単位は件",
                   "表の表示の形式は「#,##0」で、画面では千円未満を四捨五入した字になる" if suji == UKEIRE_GAKU else "",
                   "概要の注 " + G_UKEIRE, "概要の注 " + G_GIEN]
-            # 前の版（令和7年度調査）と照らす
+            # 令和7年度調査の表と照合する
             if yt in J7["years"]:
                 c7 = cell(J7["rs"], J7["rows"][chiiki][0], J7["years"][yt] + (0 if suji == UKEIRE_GAKU else 1))
                 same = fmt(txt(c7)) == fmt(txt(c))
                 kekka_han.append(dict(komoku=suji, chiiki=chiiki, jiten=yt, r8=fmt(txt(c)), r7=fmt(txt(c7)), kekka="同じ" if same else "違う"))
-                if not same: ch.append(f"前の版（令和7年度調査、furusato-ukeire-jikei-r7）では {fmt(txt(c7))}")
+                if not same: ch.append(f"令和7年度調査の表（furusato-ukeire-jikei-r7）では {fmt(txt(c7))}")
             put(suji, chiiki, yt, y, c, "ukeire-jikei-r8", f"シート「各団体一覧」{i + 1}行 {jj + 1}列（{yt} {tani}）", f"{lab} …{yt} {tani} {txt(c)}", join(ch))
 
 # ---- 3. 各年度の受入額等（募集に要した費用）
@@ -221,7 +223,7 @@ for name in ("ukeire-h30", "ukeire-r1", "ukeire-r2", "ukeire-r3", "ukeire-r4", "
     for chiiki, i in U["rows"].items():
         lab = f"{txt(rs[i][0])} {txt(cell(rs, i, 1))} {txt(cell(rs, i, 2)) or ''}".strip()
         base = [("日野町の行（団体コード 253839）" if chiiki == HINO else "表の「滋賀県」の行（団体コード 250007）。県が受け入れた分"),
-                "表の上の注 " + kessan[0] if kessan else "", ("表の上の注 " + U["unit"][0]) if U["unit"] else "この表に単位の注は無い。円としたが、円であることを確かめたのは受入の金額の欄だけ（時系列の表の千円の値と照らした。kakunin/furusato-hyo.tsv）"] + ["表の上の注 " + h.strip() for h in hiyo_notes]
+                "表の上の注 " + kessan[0] if kessan else "", ("表の上の注 " + U["unit"][0]) if U["unit"] else "この表に単位の注は無い。円としたが、円であることを確認したのは受入の金額の欄だけ（時系列の表の千円の値と照合した。kakunin/furusato-hyo.tsv）"] + ["表の上の注 " + h.strip() for h in hiyo_notes]
         for suji, j, nm in ((HIYO_CHOTATSU, U["j0"], txt(rs[U["hr"]][U["j0"]])), (HIYO_GOKEI, U["j0"] + 6, "合計")):
             c = cell(rs, i, j)
             put(suji, chiiki, U["yt"], y, c, name, f"シート「{U['sh']}」{i + 1}行 {j + 1}列（{nm}）", f"{lab} …{nm} {txt(c) if c else ''}",
@@ -229,7 +231,7 @@ for name in ("ukeire-h30", "ukeire-r1", "ukeire-r2", "ukeire-r3", "ukeire-r4", "
         c = cell(rs, i, U["wk"] + 6)
         put(HIYO_WARIAI, chiiki, U["yt"], y, c, name, f"シート「{U['sh']}」{i + 1}行 {U['wk'] + 7}列（合計）", f"{lab} …割合 合計 {txt(c) if c else ''}",
             join(base + [f"列の見出し「{n(U['wkt'])}」の下の「合計」。1を100％とする割合の字"]))
-        # 時系列の表と、この表の①の件数・金額を照らす（時系列は千円、この表は円）
+        # 時系列の表と、この表の①の件数・金額を照合する（時系列は千円、この表は円）
         jc = {UKEIRE_GAKU: None, UKEIRE_KENSU: None}
         jyt = [t for t in J["years"] if seireki(t) == y]
         if jyt:
@@ -305,6 +307,7 @@ def write(path, data):
             if any(ch in str(v) for ch in "\t\n\r"): stop(f"値に区切りの字がある {k} {v!r}")
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
+shurui.tsukeru(atai, shutten)
 write(os.path.join(OUT, "data", "atai", "furusato.tsv"), atai)
 write(os.path.join(OUT, "data", "shutten", "furusato.tsv"), shutten)
 write(os.path.join(OUT, "kakunin", "furusato-han.tsv"), kekka_han)
@@ -313,7 +316,7 @@ from collections import Counter
 print("値の行", len(atai), "出典の行", len(shutten))
 print("項目ごとの行", dict(Counter(r["suji"] for r in atai)))
 print("状態ごとの行", dict(Counter(r["jotai"] for r in atai)))
-print("前の版との照合", dict(Counter(k["kekka"] for k in kekka_han)))
+print("令和7年度調査の表との照合", dict(Counter(k["kekka"] for k in kekka_han)))
 for k in kekka_han:
     if k["kekka"] != "同じ": print("   違う", k)
 print("時系列の表と各年度の表の照合", dict(Counter(k["kekka"] for k in kekka_hyo)))
@@ -328,7 +331,7 @@ if REPOS:
         r = mine.get((suji, HINO, nendo))
         kono = r["atai"] if r else ""
         tani = {UKEIRE_GAKU: "千円", UKEIRE_KENSU: "件", HIYO_CHOTATSU: "円", HIYO_GOKEI: "円", KOJO_KIFU: "円", KOJO_SHI: "円"}[suji]
-        if not r: kk = "照らす相手が無い"
+        if not r: kk = "照合する相手が無い"
         else:
             a = Decimal(str(aite)) * {"円": 1, "千円": 1000, "件": 1, "人": 1}[aite_tani]
             b = Decimal(kono) * {"円": 1, "千円": 1000, "件": 1}[tani]
@@ -347,12 +350,12 @@ if REPOS:
         if r["shihyo"] == "ふるさと応援寄附の寄附者数":
             add("hino-town-docs:data/struct/senryaku-kpi.tsv", f"{r['doc']} p.{r['page']} 行 shu=nendo", r["shihyo"], r["nendo"], y, v, "人", UKEIRE_KENSU, "基準が違う数（寄附者の人数と、受け入れた寄附の件数）")
         else:
-            add("hino-town-docs:data/struct/senryaku-kpi.tsv", f"{r['doc']} p.{r['page']} 行 shu=nendo", r["shihyo"], r["nendo"], y, v, "千円", HIYO_CHOTATSU, "基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）")
+            add("hino-town-docs:data/struct/senryaku-kpi.tsv", f"{r['doc']} p.{r['page']} 行 shu=nendo", r["shihyo"], r["nendo"], y, v, "千円", HIYO_CHOTATSU, "基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確認していない）")
     for r in csv.DictReader(open(p, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE):
         if r["shu"] == "kijun" and r["shihyo"] in ("ふるさと応援寄附の寄附者数", "ふるさと応援寄附の返礼品額") and r["doc"] == "hyoka-r3-senryaku-kensho":
             v = re.sub(r"[^\d]", "", r["jisseki"])
             add("hino-town-docs:data/struct/senryaku-kpi.tsv", f"{r['doc']} p.{r['page']} 行 shu=kijun", r["shihyo"], r["nendo"], 2020, v, "人" if "者数" in r["shihyo"] else "千円",
-                UKEIRE_KENSU if "者数" in r["shihyo"] else HIYO_CHOTATSU, "基準が違う数（寄附者の人数と、受け入れた寄附の件数）" if "者数" in r["shihyo"] else "基準が違うかもしれない数（定義は確かめていない）")
+                UKEIRE_KENSU if "者数" in r["shihyo"] else HIYO_CHOTATSU, "基準が違う数（寄附者の人数と、受け入れた寄附の件数）" if "者数" in r["shihyo"] else "基準が違うかもしれない数（定義は確認していない）")
     # 7.2 計画ライブラリの第2期総合戦略の目標（基準値）
     d = json.load(open(os.path.join(REPOS, "shiga-hino-plans", "data", "plans", "senryaku2.json"), encoding="utf-8"))
     for ti, tab in enumerate(d.get("tabs", [])):
@@ -363,8 +366,8 @@ if REPOS:
                 if lab not in ("ふるさと応援寄附の寄附者数", "ふるさと応援寄附の返礼品額"): continue
                 base = it["base"]; y = seireki(base["asof"].replace("R", "令和"))
                 add("shiga-hino-plans:data/plans/senryaku2.json", f"tabs[{ti}] blocks[{bi}] targets（{b.get('source')}） base", lab, base["asof"], y, base["v"], kangxi(it["unit"]),
-                    UKEIRE_KENSU if "者数" in lab else HIYO_CHOTATSU, "基準が違う数（寄附者の人数と、受け入れた寄附の件数）" if "者数" in lab else "基準が違うかもしれない数（定義は確かめていない）")
-    # 7.3 町の公開資料の文字（構造化されていない）。字がその行にあることを確かめてから照らす
+                    UKEIRE_KENSU if "者数" in lab else HIYO_CHOTATSU, "基準が違う数（寄附者の人数と、受け入れた寄附の件数）" if "者数" in lab else "基準が違うかもしれない数（定義は確認していない）")
+    # 7.3 町の公開資料の文字（構造化されていない）。字がその行にあることを確認してから照合する
     def text_line(rel, pat):
         p = os.path.join(REPOS, rel); ls = open(p, encoding="utf-8").read().splitlines()
         hit = [(i, l) for i, l in enumerate(ls) if re.search(pat, l)]
@@ -383,10 +386,10 @@ if REPOS:
     i, l = text_line("hino-town-docs/data/text/kessan-r3-ikensho.txt", r"品等に係る ふるさと応援寄附事業 4,117,029 円")
     add("hino-town-docs:data/text/kessan-r3-ikensho.txt", f"{i + 1}行", "返礼品等に係る ふるさと応援寄附事業 4,117,029 円（皆増）", "令和3年度決算", 2021, 4117029, "円", HIYO_GOKEI,
         "範囲が違うかもしれない数（町の決算の事業費と、調査の募集に要した費用の合計）", "文字だけの資料（構造化の前）")
-# 7.4 材料（議会などの発言）の字。行の値の字にその字があることを確かめてから照らす。発言の数はおおよその数のことがある
+# 7.4 材料（議会などの発言）の字。行の値の字にその字があることを確認してから照合する。発言の数はおおよその数のことがある
 if ZAIRYO:
     g = {r["行のid"]: r for r in csv.DictReader(open(os.path.join(ZAIRYO, "gyo2.tsv"), encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE)}
-    HATSU = [  # 行のid、字、年度、照らす項目、字の中の数（円・件）
+    HATSU = [  # 行のid、字、年度、照合する項目、字の中の数（円・件）
         ("c00464", "平成24年度が寄附件数10件で、寄附金額は753万円", 2012, [(UKEIRE_KENSU, 10, "件"), (UKEIRE_GAKU, 7530000, "円")]),
         ("c00464", "平成25年度が寄附件数９件で、寄附金額が349万5,000円", 2013, [(UKEIRE_KENSU, 9, "件"), (UKEIRE_GAKU, 3495000, "円")]),
         ("c00473", "平成27年度は寄附件数14件で、寄附金額が435万5,000円", 2015, [(UKEIRE_KENSU, 14, "件"), (UKEIRE_GAKU, 4355000, "円")]),
@@ -407,7 +410,7 @@ if ZAIRYO:
             b = Decimal(r["atai"]) * (1000 if tn == "千円" else 1)
             kk = "同じ" if Decimal(v) == b else ("万円未満の違い" if tani == "円" and abs(Decimal(v) - b) < 10000 else "違う")
             chu = "発言の字は万円の単位までのことがある（概数）。" + (f"差（円）{Decimal(v) - b}" if kk != "同じ" and tani == "円" else "")
-            if suji == KOJO_KIFU: chu += "。照らしたのは令和2年度課税（令和元年中の寄附）の日野町の住民の寄附金額（市町村民税の欄）。発言の「令和元年度」が暦年の令和元年か年度かは確かめていない"
+            if suji == KOJO_KIFU: chu += "。照合したのは令和2年度課税（令和元年中の寄附）の日野町の住民の寄附金額（市町村民税の欄）。発言の「令和元年度」が暦年の令和元年か年度かは確認していない"
             shogo.append(dict(moto=f"材料 gyo2.tsv {gid}（{row['項目のID']}）", basho="値の字", ji=ji, toshi=str(y), aite_atai=v, aite_tani=tani, komoku=suji,
                               kono_jiten=r["jiten"], kono_atai=r["atai"], kono_tani=tn, kekka=kk, kijun="発言された数", chu=chu))
 if shogo:

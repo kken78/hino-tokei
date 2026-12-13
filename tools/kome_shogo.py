@@ -1,6 +1,6 @@
-# 取った値と、既存のリポジトリ・引き継ぎの材料にある数を照らす。どちらが正しいかは決めない。
+# 取った値と、既存のリポジトリ・引き継ぎの材料にある数を照合する。どちらが正しいかは決めない。
 # 使い方：python3 -I tools/kome_shogo.py <値の表 kome.tsv> <hino-tokei の teigi/sashi.tsv> <材料のフォルダ> <repos のフォルダ> <出力の TSV>
-# 計画ライブラリ・町の公開資料の字は、康熙部首の字（U+2F00～U+2FDF、U+2E80～U+2EFF）だけを NFKC で普通の漢字に直してから比べる。もとのファイルは直さない。
+# 計画ライブラリ・町の公開資料の字は、康熙部首の字（U+2F00～U+2FDF、U+2E80～U+2EFF）だけを NFKC で普通の漢字に直してから比較する。もとのファイルは直さない。
 import sys, os, re, csv, glob, unicodedata
 ATAI, SASHI, ZAIRYO, REPOS, OUTP = sys.argv[1:6]
 def rd(p): return list(csv.DictReader(open(p, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -13,11 +13,11 @@ def row(komoku, chiiki, nendo, waga, aite, aite_basho, hantei, chu):
 
 # 1) 既存のリポジトリを指す表（sashi.tsv）
 s = [r for r in rd(SASHI) if r["komoku"] in ("kome", "kome@soto")]
-row("kome・kome@soto", "", "", "", "", "hino-tokei teigi/sashi.tsv", "照らす相手が無い", f"sashi.tsv に kome・kome@soto の行は {len(s)} 行")
+row("kome・kome@soto", "", "", "", "", "hino-tokei teigi/sashi.tsv", "照合する相手が無い", f"sashi.tsv に kome・kome@soto の行は {len(s)} 行")
 # 2) 材料の basho.tsv の判定
 for r in rd(os.path.join(ZAIRYO, "basho.tsv")):
     if r["項目のID"] in ("kome", "kome@soto"):
-        row(r["項目のID"], "", "", "", "", "材料 basho.tsv", "照らす相手が無い", f"判定 {r['判定']}。{r['値の例との一致']}。{r['注']}")
+        row(r["項目のID"], "", "", "", "", "材料 basho.tsv", "照合する相手が無い", f"判定 {r['判定']}。{r['値の例との一致']}。{r['注']}")
 # 3) 構造化したデータを、米の語で探す（数を含む行だけ）
 GO = re.compile(r"水稲|作付面積|収穫量|作況|相対取引|米価|概算金|主食用米|10a当たり収量|10ａ当たり収量")
 paths = sorted(glob.glob(os.path.join(REPOS, "shiga-hino-plans/data/plans/*.json")) + glob.glob(os.path.join(REPOS, "shiga-hino-plans/data/hyo/**/*.*"), recursive=True)
@@ -36,10 +36,10 @@ for p, i, line in hits:
     # 米の数そのものか：取った値の字（3桁区切りあり・なし）が同じ行にあるか
     vals = {r["atai"] for r in atai if r["atai"]}
     found = [v for v in vals if len(v) >= 3 and (re.search(r"(?<![\d,])" + re.escape(v) + r"(?![\d,])", line) or re.search(r"(?<![\d,])" + re.escape(f"{int(v):,}") + r"(?![\d,])", line))] if line else []
-    row("kome", "", "", "", line.replace("\t", " "), f"{p} {i}行", "照らす相手が無い" if not found else "要確認", ("同じ行に取った値の字 " + "、".join(sorted(found)) if found else "米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）") + ("。" + note if note else ""))
+    row("kome", "", "", "", line.replace("\t", " "), f"{p} {i}行", "照合する相手が無い" if not found else "要確認", ("同じ行に取った値の字 " + "、".join(sorted(found)) if found else "米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）") + ("。" + note if note else ""))
 if not hits:
-    row("kome", "", "", "", "", "shiga-hino-plans data/plans・data/hyo、hino-town-docs data/struct/*.tsv、hino-dashboard、choisoko-hino-dashboard、hino-context teigi/atai.tsv", "照らす相手が無い", "米の語（" + GO.pattern + "）と2桁以上の数字を含む行が無い")
-# 4) 材料（gyo2.tsv）の値の字のうち、取った値と照らせるもの
+    row("kome", "", "", "", "", "shiga-hino-plans data/plans・data/hyo、hino-town-docs data/struct/*.tsv、hino-dashboard、choisoko-hino-dashboard、hino-context teigi/atai.tsv", "照合する相手が無い", "米の語（" + GO.pattern + "）と2桁以上の数字を含む行が無い")
+# 4) 材料（gyo2.tsv）の値の字のうち、取った値と照合できるもの
 g = [r for r in rd(os.path.join(ZAIRYO, "gyo2.tsv")) if r["項目のID"] in ("kome", "kome@soto")]
 for r in g:
     v = " ".join(x for x in (r["値の字（引用から）"], r["値の字（原文から）"], r["値の字（要約から）"]) if x)
@@ -53,7 +53,7 @@ for r in g:
                 "同じ数" if w and w["atai"] == m.group(1) else "違う数",
                 "発言された数。年は komoku2.tsv の値の字の例「作況指数は101（2024）」による。発言がどの地域の作況指数かは材料の字からは決められない。取った値は令和6年産の収穫期の作況指数（生産者ふるい目幅ベース）")
     else:
-        row(r["項目のID"], "", "", "", v, f"材料 gyo2.tsv {r['行のid']}（判定 {r['判定（読み手）']}）", "照らしていない",
+        row(r["項目のID"], "", "", "", v, f"材料 gyo2.tsv {r['行のid']}（判定 {r['判定（読み手）']}）", "照合していない",
             "取った表に同じ基準の欄が無い（JA の概算金、一等米比率、小売の価格、在庫・隔離の量、差や比率など）か、どの価格・年産の数か材料の字から決められない")
 with open(OUTP, "w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")

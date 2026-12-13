@@ -1,6 +1,6 @@
 # ふるさと納税に関する現況調査結果（総務省）の団体別の表を、ふるさと納税ポータルサイトの関連資料のページから取得する。標準ライブラリだけ。1秒に1件以内。
 # 使い方：python3 -I tools/furusato_shutoku.py <保存するフォルダ>
-# 関連資料のページ（最新の調査）と、その他の過去の関連資料のページ（前の年の調査）に、表の題の字とそのリンクが1組だけあることを確かめてから取る。
+# 関連資料のページ（最新の調査）と、その他の過去の関連資料のページ（前の年の調査）に、表の題の字とそのリンクが1組だけあることを確認してから取る。
 # すでにフォルダにあるファイルは取らない。
 import sys, os, re, time, html, urllib.request
 
@@ -9,7 +9,7 @@ P = S + "/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/archive/"
 PAGES = {"archive": P, "other": P + "other_archives.html"}
 F = S + "/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/file/"
 M = S + "/main_content/"
-# 保存する名前、ファイルの URL、一覧にあるリンクの字（この字のリンクが、その URL を指すことを確かめる）
+# 保存する名前、ファイルの URL、一覧にあるリンクの字（この字のリンクが、その URL を指すことを確認する）
 HYO = [
     ("ukeire-jikei-r8", M + "001084990.xlsx", "各自治体のふるさと納税受入額及び受入件数（平成20年度〜令和7年度）"),
     ("ukeire-jikei-r7", M + "001022819.xlsx", "各自治体のふるさと納税受入額及び受入件数（平成20年度〜令和6年度）"),
