@@ -37,6 +37,7 @@
 | `teigi/sashi.tsv`、`teigi/sashi-han.tsv`、`teigi/sashi-chui.tsv` | 既存のリポジトリにある値の場所、確かめた版、依頼者からの注意 |
 | `teigi/kata.tsv`、`data/kata/` | 基準の型の表と、数の1つ1つに付けた型（SCHEMA.md 2.5） |
 | `teigi/dedokoro.tsv` | 統計ごとの、候補の出どころを比べた表（SCHEMA.md 2.6） |
+| `teigi/eda.tsv`、`data/kata/gyo-eda.tsv` | 項目を同じ基準の数の単位に分け直した表（枝）と、行との対応（SCHEMA.md 2.7） |
 | `teigi/komoku-taio.tsv` | 全数の調査の項目と、取り込んだ項目の対応 |
 | `teigi/irai.tsv` | 取り込みの依頼 |
 | `teigi/yomi-gazo.tsv` | ページの画像から読んだ値（2回の読み） |

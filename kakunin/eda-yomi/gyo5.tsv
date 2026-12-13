@@ -1,0 +1,592 @@
+id	komoku	eda	soroi	riyu
+c12205	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+c12212	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+c12217	kankyo-katsudo	kankyo-katsudo#00	決められない	何の数かの字が無い（前後の文なし。目標は累計）
+c12694	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+c12901	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+c13154	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+c13156	kankyo-katsudo	kankyo-katsudo#00	決められない	前後の文なし。何の人数か字がない
+b1-115	kankyo-katsudo	kankyo-katsudo#01；kankyo-katsudo#02；kankyo-katsudo#03	そろう	
+b1-116	kankyo-katsudo	kankyo-katsudo#02；kankyo-katsudo#03	そろう	
+b1-117	kankyo-katsudo	kankyo-katsudo#02；kankyo-katsudo#03	そろう	
+c12207	kasen-aigo	kasen-aigo#00	決められない	前後の文なし。何の人数か字がない
+c12695	kasen-aigo	kasen-aigo#00	決められない	前後の文なし。何の人数か字がない
+c12902	kasen-aigo	kasen-aigo#00	決められない	前後の文なし。何の人数か字がない
+c13362	kasen-aigo	kasen-aigo#00	決められない	団体の数と面積の字はあるが、何の団体・面積かの字が無い（前後の文なし）
+c13382	kasen-aigo	kasen-aigo#00	決められない	団体の数と面積の字はあるが、何の団体・面積かの字が無い（前後の文なし）
+c13405	kasen-aigo	kasen-aigo#00	決められない	団体の数と面積の字はあるが、何の団体・面積かの字が無い（前後の文なし）
+c13427	kasen-aigo	kasen-aigo#00	決められない	団体の数と面積の字はあるが、何の団体・面積かの字が無い（前後の文なし）
+c13458	kasen-aigo	kasen-aigo#00	決められない	団体の数と面積の字はあるが、何の団体・面積かの字が無い（前後の文なし）
+c13476	kasen-aigo	kasen-aigo#00	決められない	自治会の数の字だけで、何の自治会の数かの字が無い
+c13520	kasen-aigo	kasen-aigo#99	別の数	河川愛護活動（草刈り）を委託した団体の数と、川ざらえ事業に取り組んだ自治会の数
+b2-125	kasen-aigo	kasen-aigo#01；kasen-aigo#02；kasen-aigo#03	読めない軸がある	
+b2-126	kasen-aigo	kasen-aigo#02；kasen-aigo#03	読めない軸がある	
+b2-127	kasen-aigo	kasen-aigo#02；kasen-aigo#03	読めない軸がある	
+b2-128	kasen-aigo	kasen-aigo#02；kasen-aigo#03	読めない軸がある	
+c06443	kayoinoba	kayoinoba#01	そろう	同じ行に65歳以上人口と、参加した実人数もある
+c12159	kayoinoba	kayoinoba#00	決められない	前後の文なし。何の数か、単位の字がない
+b3-146	kayoinoba	kayoinoba#04	そろう	計画の指標の参加率と同じ定義かは字から分からない
+b3-147	kayoinoba	kayoinoba#02；kayoinoba#03	読めない軸がある	
+c02209	keijo-shushi	keijo-shushi#02	読めない軸がある	型に疑い：比率で額ではないので、型の表では「実績」にあたる
+c02210	keijo-shushi	keijo-shushi#00	決められない	前後の文に何の比率かの字がない
+c06578	keijo-shushi	keijo-shushi#02	読めない軸がある	型に疑い：比率で額ではないので、型の表では「実績」にあたる
+c07014	keijo-shushi	keijo-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c10509	keijo-shushi	keijo-shushi#01	読めない軸がある	
+c13073	keijo-shushi	keijo-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c13545	keijo-shushi	keijo-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c13654	keijo-shushi	keijo-shushi#02	読めない軸がある	型に疑い：比率で額ではないので、型の表では「実績」にあたる
+b1-118	keijo-shushi	keijo-shushi#01	読めない軸がある	
+b1-119	keijo-shushi	keijo-shushi#01	読めない軸がある	
+b1-120	keijo-shushi	keijo-shushi#01	読めない軸がある	
+b1-121	keijo-shushi	keijo-shushi#01	読めない軸がある	
+b2-129	keijo-shushi@soto	keijo-shushi@soto#01；keijo-shushi@soto#02；keijo-shushi@soto#03；keijo-shushi@soto#04	そろう	
+b2-130	keijo-shushi@soto	keijo-shushi@soto#01；keijo-shushi@soto#02；keijo-shushi@soto#03；keijo-shushi@soto#04	そろう	
+c12204	keikaku-anketo	keikaku-anketo#03；keikaku-anketo#04	そろう	
+c12213	keikaku-anketo	keikaku-anketo#05；keikaku-anketo#06	そろう	
+c12309	keikaku-anketo	keikaku-anketo#00	決められない	何の割合かの字が無い
+c12582	keikaku-anketo	keikaku-anketo#00	決められない	何の割合かの字が無い。目標は「年」の字
+c12602	keikaku-anketo	keikaku-anketo#00	決められない	何の数かの字が無い（「以上」の字。前後の文なし）
+c12604	keikaku-anketo	keikaku-anketo#00	決められない	何の数かの字が無い（前後の文なし）
+c12837	keikaku-anketo	keikaku-anketo#00	決められない	何の割合かの字が無い
+b3-148	keikaku-anketo	keikaku-anketo#01；keikaku-anketo#02	そろう	
+c01177	keikaku-shinchoku	keikaku-shinchoku#99	別の数	評価した具体項目の数
+c07961	keikaku-shinchoku	keikaku-shinchoku#99	別の数	施策の数
+c12190	keikaku-shinchoku	keikaku-shinchoku#00	決められない	何の数かの字が無い（前後の文なし）
+c12379	keikaku-shinchoku	keikaku-shinchoku#99	別の数	点数化した事業の数
+c13086	keikaku-shinchoku	keikaku-shinchoku#00	決められない	何の数かの字が無い（前後の文なし）
+c13333	keikaku-shinchoku	keikaku-shinchoku#02	読めない軸がある	
+c13365	keikaku-shinchoku	keikaku-shinchoku#00	決められない	何の数かの字が無い（前後の文なし）
+b1-122	keikaku-shinchoku	keikaku-shinchoku#01	そろう	
+b1-123	keikaku-shinchoku	keikaku-shinchoku#01	そろう	
+b1-124	keikaku-shinchoku	keikaku-shinchoku#03	そろう	
+c12925	keikan	keikan#00	決められない	何の件数かの字が無い
+c13174	keikan	keikan#00	決められない	何の件数かの字が無い。目標の年の字なし
+b2-131	keikan	keikan#01；keikan#02	読めない軸がある	
+c12286	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い（出典の字は国保特定健診の法定報告）
+c12287	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12288	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12289	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12290	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12291	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12292	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12293	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12294	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12295	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12299	kenko-ishiki	kenko-ishiki#00	決められない	人と％が並ぶ。何の数かの字が無い
+c12300	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12301	kenko-ishiki	kenko-ishiki#00	決められない	人と％が並ぶ。何の数かの字が無い
+c12305	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12311	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12312	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12313	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12314	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12315	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12316	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12345	kenko-ishiki	kenko-ishiki#00	決められない	何の数かの字が無い（前後の文なし）
+c12346	kenko-ishiki	kenko-ishiki#00	決められない	何の数かの字が無い（前後の文なし）
+c12348	kenko-ishiki	kenko-ishiki#00	決められない	何の数かの字が無い（4つの値が並ぶ。前後の文なし）
+c12349	kenko-ishiki	kenko-ishiki#00	決められない	何の数かの字が無い（4つの値が並ぶ。前後の文なし）
+c12686	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+c12890	kenko-ishiki	kenko-ishiki#00	決められない	何の割合かの字が無い
+b3-149	kenko-ishiki	kenko-ishiki#01；kenko-ishiki#02；kenko-ishiki#03；kenko-ishiki#04；kenko-ishiki#05；kenko-ishiki#06；kenko-ishiki#07；kenko-ishiki#08；kenko-ishiki#09；kenko-ishiki#12；kenko-ishiki#13；kenko-ishiki#14	読めない軸がある	表の行ごとに出典が違う（住民アンケート・学校保健アンケート・国保特定健診法定報告・人口動態統計）
+b3-150	kenko-ishiki	kenko-ishiki#01；kenko-ishiki#02；kenko-ishiki#03；kenko-ishiki#04；kenko-ishiki#05；kenko-ishiki#06	そろう	運動習慣者の現状値は国保特定健診質問票の値で、前回と比較できない
+b3-151	kenko-ishiki	kenko-ishiki#01；kenko-ishiki#02；kenko-ishiki#03；kenko-ishiki#12；kenko-ishiki#13；kenko-ishiki#14	読めない軸がある	人数の行は東近江警察調べ
+b3-152	kenko-ishiki	kenko-ishiki#01；kenko-ishiki#02；kenko-ishiki#03；kenko-ishiki#12；kenko-ishiki#13；kenko-ishiki#14	読めない軸がある	
+b3-153	kenko-ishiki	kenko-ishiki#02；kenko-ishiki#03；kenko-ishiki#05；kenko-ishiki#06；kenko-ishiki#10；kenko-ishiki#11；kenko-ishiki#13；kenko-ishiki#14	読めない軸がある	
+c00768	kenshin	kenshin#04	読めない軸がある	
+c00942	kenshin	kenshin#00	決められない	順位の字だけで、何の順位かの字が無い
+c01160	kenshin	kenshin#01	読めない軸がある	
+c12092	kenshin	kenshin#00	決められない	何の割合かの字が無い
+c12306	kenshin	kenshin#00	決められない	出典の字は国保特定健診の法定報告だが、受診率の字が無い
+c12319	kenshin	kenshin#00	決められない	何の割合かの字が無い
+c12320	kenshin	kenshin#00	決められない	何の割合かの字が無い
+c12351	kenshin	kenshin#00	決められない	何の数かの字が無い（前後の文なし）
+c12687	kenshin	kenshin#00	決められない	何の割合かの字が無い
+c12891	kenshin	kenshin#00	決められない	何の割合かの字が無い
+c13141	kenshin	kenshin#00	決められない	基準値は暫定値。何の割合かの字が無い
+b1-125	kenshin	kenshin#01；kenshin#02；kenshin#03	そろう	
+b1-126	kenshin	kenshin#01；kenshin#03	読めない軸がある	現状の値（39.3）の時点の字が無い
+b1-127	kenshin	kenshin#01；kenshin#03；kenshin#05	そろう	
+c12352	kenshin-mijushin	kenshin-mijushin#00	決められない	人数の字だけで、何の人数かの字が無い
+c13359	kenshin-mijushin	kenshin-mijushin#01	読めない軸がある	
+c13494	kenshin-mijushin	kenshin-mijushin#01	読めない軸がある	
+c00939	kenshin-sha	kenshin-sha#00	決められない	何の数かの字が無い（前後の文なし）
+c01566	kenshin-sha	kenshin-sha#00	決められない	何の数かの字が無い（前後の文なし）
+c08245	kenshin-sha	kenshin-sha#01	読めない軸がある	
+c02054	kensui	kensui#01；kensui#02	読めない軸がある	
+c02245	kensui	kensui#03	読めない軸がある	
+c02985	kensui	kensui#00	決められない	何の数かの字が無い（前後の文なし）
+c03926	kensui	kensui#04；kensui#05	読めない軸がある	会計の型（特別会計・企業会計）は受水費の額の分
+c03928	kensui	kensui#99	別の数	県水受水費に係る消費税額と、使用料収入に係る消費税額
+c04947	kensui	kensui#04	読めない軸がある	
+c09016	kensui	kensui#99	別の数	末端排水の水量の試算
+c09018	kensui	kensui#99	別の数	有収率の低下の見込み
+c09372	kensui	kensui#06	読めない軸がある	
+c09379	kensui	kensui#06	読めない軸がある	
+c09548	kensui	kensui#01	読めない軸がある	
+c09550	kensui	kensui#99	別の数	県水から受水している割合
+b2-132	kensui	kensui#99	別の数	上水道事業の費用に占める受水費の割合（平成29年度の費用内訳）。給水原価に占める割合（03）と同じかは字から分からない
+b3-154	kenzenka	kenzenka#01；kenzenka#02；kenzenka#03；kenzenka#04；kenzenka#05；kenzenka#06	読めない軸がある	
+b3-155	kenzenka	kenzenka#01；kenzenka#02；kenzenka#03；kenzenka#04；kenzenka#05；kenzenka#06	読めない軸がある	
+c01272	kessan-gaku	kessan-gaku#01	読めない軸がある	
+c05626	kessan-gaku	kessan-gaku#04	読めない軸がある	同じ行に割合（約27パーセント）もある
+c05913	kessan-gaku	kessan-gaku#01	読めない軸がある	
+c06607	kessan-gaku	kessan-gaku#01；kessan-gaku#02	読めない軸がある	
+c06671	kessan-gaku	kessan-gaku#05	読めない軸がある	
+c06819	kessan-gaku	kessan-gaku#00	決められない	何の数かの字が無い（前後の文なし）
+c10076	kessan-gaku	kessan-gaku#06	読めない軸がある	
+c10883	kessan-gaku	kessan-gaku#03	読めない軸がある	
+c06818	kigyo-ricchi	kigyo-ricchi#00	決められない	「今年度」と件数の字だけで、何の件数かの字が無い
+c12661	kigyo-ricchi	kigyo-ricchi#00	決められない	何の件数かの字が無い
+c12872	kigyo-ricchi	kigyo-ricchi#00	決められない	基準値は見込み。目標は基準値からの増。何の件数かの字が無い
+c13128	kigyo-ricchi	kigyo-ricchi#00	決められない	何の件数かの字が無い
+c13130	kigyo-ricchi	kigyo-ricchi#00	決められない	何の件数かの字が無い
+b2-133	kigyo-ricchi	kigyo-ricchi#01；kigyo-ricchi#02；kigyo-ricchi#03	読めない軸がある	
+b2-134	kigyo-ricchi	kigyo-ricchi#02；kigyo-ricchi#03	読めない軸がある	
+b2-135	kigyo-ricchi	kigyo-ricchi#02；kigyo-ricchi#04	読めない軸がある	
+c07605	kijun-zaisei	kijun-zaisei#99	別の数	町税の増額（計算上の額と予算計上の額）
+c11252	kijun-zaisei	kijun-zaisei#03；kijun-zaisei#04	読めない軸がある	
+b3-156	kijun-zaisei	kijun-zaisei#01；kijun-zaisei#02	読めない軸がある	
+c08999	kikin	kikin#01	読めない軸がある	
+c09006	kikin	kikin#01	読めない軸がある	
+c10650	kikin	kikin#99	別の数	情報システムの基金の積立ての目安と毎年の積立額
+b1-129	kikin	kikin#02；kikin#03；kikin#04	読めない軸がある	区分ごとの額で、基金全体の合計の行は無い
+b1-130	kikin	kikin#02；kikin#03；kikin#04	読めない軸がある	区分ごとの額で、基金全体の合計の行は無い
+c02502	kikin-furusato	kikin-furusato#99	別の数	日野駅再生プロジェクトに寄せられた寄附の総額
+c03329	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c06013	kikin-furusato	kikin-furusato#01	読めない軸がある	文化財保護基金。同じ行に使用実績の件数もある
+c08705	kikin-furusato	kikin-furusato#99	別の数	減債基金の現在高の見込み
+c09047	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c10017	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c10649	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c10651	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c11004	kikin-furusato	kikin-furusato#02	読めない軸がある	まちづくり応援基金
+c11005	kikin-furusato	kikin-furusato#02；kikin-furusato#03	読めない軸がある	情報システム整備基金。同じ行に増減率もある
+c11006	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c11959	kikin-furusato	kikin-furusato#00	決められない	何の数かの字が無い（前後の文なし）
+c12936	kikin-furusato	kikin-furusato#00	決められない	何の額かの字が無い
+c13193	kikin-furusato	kikin-furusato#00	決められない	何の額かの字が無い
+b2-136	kikin-furusato	kikin-furusato#04	そろう	
+b2-137	kikin-furusato	kikin-furusato#04	そろう	
+c08785	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c08786	kikin-kaigo	kikin-kaigo#99	別の数	介護保険特別会計の前年度決算の繰越金
+c08787	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c09125	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c09127	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c10208	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c11219	kikin-kaigo	kikin-kaigo#00	決められない	何の数かの字が無い（前後の文なし）
+c00918	kikin-kokuho	kikin-kokuho#01	読めない軸がある	
+c02335	kikin-kokuho	kikin-kokuho#01	読めない軸がある	
+c02336	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c02337	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c03103	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c06253	kikin-kokuho	kikin-kokuho#02	読めない軸がある	
+c06256	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c06838	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c09122	kikin-kokuho	kikin-kokuho#00	決められない	何の数かの字が無い（前後の文なし）
+c09161	kikin-kokuho	kikin-kokuho#02	そろう	
+c02104	kikin-zaicho	kikin-zaicho#00	決められない	基金の名の字が無い（基金の保有額）
+c02105	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c06324	kikin-zaicho	kikin-zaicho#02	読めない軸がある	同じ行に「約半分」の字もある
+c07979	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08079	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08089	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08167	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08174	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08317	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08448	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08452	kikin-zaicho	kikin-zaicho#01	読めない軸がある	
+c08454	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c08455	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c09002	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c09009	kikin-zaicho	kikin-zaicho#00	決められない	何の数かの字が無い（前後の文なし）
+c09705	kikin-zaicho	kikin-zaicho#01；kikin-zaicho#02	読めない軸がある	
+c11077	kikin-zaicho	kikin-zaicho#99	別の数	国民健康保険の財政調整基金の見込みと補正額の差
+c12935	kikin-zaicho	kikin-zaicho#00	決められない	何の額かの字が無い
+c13192	kikin-zaicho	kikin-zaicho#00	決められない	何の額かの字が無い
+b3-157	kikin-zaicho	kikin-zaicho#01	読めない軸がある	
+b3-158	kikin-zaicho	kikin-zaicho#01	読めない軸がある	
+b3-159	kikin-zaicho	kikin-zaicho#01；kikin-zaicho#03；kikin-zaicho#04	読めない軸がある	基金の推移の図の財政調整基金の系列（実績）もある
+c03595	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#99	別の数	財政調整基金の積立ての目標（標準財政規模に対する割合）
+c08453	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09000	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09007	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09626	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09628	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09772	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#02	そろう	4億7,300万円は財政調整基金と減債基金の合計。同じ行に教育施設整備資金積立基金への積立てもある
+c09845	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09866	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#02	読めない軸がある	同じ行に積立てからの減額（8,000万円余り）もある
+c09874	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c10158	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#00	決められない	何の数かの字が無い（前後の文なし）
+c10843	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	そろう	繰り入れたままの額（補正後）
+c10844	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	読めない軸がある	
+c10845	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#99	別の数	財政調整基金の残高（現在12億程度）
+c10932	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	そろう	
+c10934	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	読めない軸がある	同じ行に不足する額（1億円ぐらい）もある
+c11036	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#02	そろう	繰入金のうち戻した額（3月補正）
+c11280	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	読めない軸がある	
+c11369	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01	そろう	
+c13518	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01；kikin-zaicho-torikuzushi#03	読めない軸がある	
+c13536	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#01；kikin-zaicho-torikuzushi#03	読めない軸がある	
+b1-131	kikin-zaicho-torikuzushi	kikin-zaicho-torikuzushi#99	別の数	基金繰入金の全体（財政調整基金に限らない）
+c05911	kinkyu-tsuho	kinkyu-tsuho#00	決められない	何の数かの字が無い（前後の文なし）
+c06688	kinkyu-tsuho	kinkyu-tsuho#01	読めない軸がある	同じ行に配食サービスの利用者の数もある
+c12161	kinkyu-tsuho	kinkyu-tsuho#00	決められない	何の数かの字が無い
+b2-138	kinkyu-tsuho	kinkyu-tsuho#02；kinkyu-tsuho#03	読めない軸がある	
+b3-160	kisho	kisho#02	読めない軸がある	どの年の値か平年値か、観測所・単位・出典の字が無い
+b3-161	kisho	kisho#01	そろう	降水量などは型が「実数」も付いている
+c04542	kochi	kochi#00	決められない	何の数かの字が無い（前後の文なし）
+b1-132	kochi	kochi#02	読めない軸がある	
+b1-133	kochi	kochi#01	読めない軸がある	
+c00094	kodomo-hinkon	kodomo-hinkon#01；kodomo-hinkon#02	読めない軸がある	
+c00091	kodomo-hinkon@soto	kodomo-hinkon@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c00146	kodomo-hinkon@soto	kodomo-hinkon@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c01216	kodomo-hinkon@soto	kodomo-hinkon@soto#01	読めない軸がある	
+b2-139	kodomo-hinkon@soto	kodomo-hinkon@soto#99	別の数	町のニーズ調査の、過去1年間に経済的な理由による経験があった割合
+b2-140	kodomo-hinkon@soto	kodomo-hinkon@soto#99	別の数	18歳未満などの親族のいる一般世帯の割合（国勢調査）
+c00095	kodomo-shokudo	kodomo-shokudo#00	決められない	何の数かの字が無い（前後の文なし）
+c13097	kodomo-shokudo	kodomo-shokudo#00	決められない	何の数かの字が無い
+c01963	kodomo110	kodomo110#00	決められない	何の数かの字が無い（前後の文なし）
+c01967	kodomo110	kodomo110#00	決められない	何の数かの字が無い（前後の文なし）
+c12846	kodomo110	kodomo110#00	決められない	何の件数かの字が無い
+c13099	kodomo110	kodomo110#00	決められない	何の件数かの字が無い
+b3-162	kodomo110	kodomo110#01；kodomo110#02	読めない軸がある	
+c12131	koei-juyo	koei-juyo#01	読めない軸がある	
+c12154	koei-juyo	koei-juyo#00	決められない	何の数かの字が無い（前後の文なし）
+c12155	koei-juyo	koei-juyo#00	決められない	何の数かの字が無い（前後の文なし）
+c00212	kofuzei	kofuzei#08	読めない軸がある	同じ行に地方税の増もある
+c02101	kofuzei	kofuzei#05；kofuzei#06	読めない軸がある	
+c02102	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+c07507	kofuzei	kofuzei#07；kofuzei#08	そろう	地方交付税で、普通交付税かどうかの字が無い
+c07606	kofuzei	kofuzei#99	別の数	交付税の算定上の清算による増額分の見込み
+c08038	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+c08062	kofuzei	kofuzei#06	読めない軸がある	
+c08544	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+c08545	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+c10159	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+c10832	kofuzei	kofuzei#00	決められない	何の数かの字が無い（前後の文なし）
+b1-134	kofuzei	kofuzei#01；kofuzei#02	そろう	
+b1-135	kofuzei	kofuzei#03；kofuzei#04	そろう	
+c01291	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c01347	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c03686	kofuzei-sochi	kofuzei-sochi#99	別の数	地域おこし協力隊インターンの1人1日当たりの経費
+c06185	kofuzei-sochi	kofuzei-sochi#01	読めない軸がある	
+c07189	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c07525	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c08234	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c08669	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c09680	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+c11796	kofuzei-sochi	kofuzei-sochi#00	決められない	何の数かの字が無い（前後の文なし）
+b2-141	kofuzei-sochi	kofuzei-sochi#01；kofuzei-sochi#02	そろう	
+c07222	kofuzei-tsuika	kofuzei-tsuika#01	読めない軸がある	
+c10933	kofuzei-tsuika	kofuzei-tsuika#02	読めない軸がある	
+c11253	kofuzei-tsuika	kofuzei-tsuika#00	決められない	何の数かの字が無い（前後の文なし）
+c11370	kofuzei-tsuika	kofuzei-tsuika#02	読めない軸がある	
+b3-163	kofuzei-tsuika	kofuzei-tsuika#99	別の数	補正予算の款「普通交付税」の当初・補正・補正後の額。追加交付かどうかの字は無い
+c07508	kofuzei@soto	kofuzei@soto#01	読めない軸がある	
+c00046	kogyo-danchi	kogyo-danchi#01	読めない軸がある	
+c02025	kogyo-danchi	kogyo-danchi#00	決められない	何の数かの字が無い（前後の文なし）
+c02453	kogyo-danchi	kogyo-danchi#99	別の数	鳥居平工業団地に進出の名のりを上げた企業と辞退した企業の数
+c02454	kogyo-danchi	kogyo-danchi#00	決められない	何の数かの字が無い（前後の文なし）
+c12873	kogyo-danchi	kogyo-danchi#00	決められない	何の件数かの字が無い
+c13129	kogyo-danchi	kogyo-danchi#00	決められない	何の区画かの字が無い
+c13444	kogyo-danchi	kogyo-danchi#00	決められない	何の数かの字が無い（前後の文なし）
+b1-136	kogyo-danchi	kogyo-danchi#02；kogyo-danchi#03	そろう	
+c00525	kokko-hojo	kokko-hojo#02	読めない軸がある	2,000万はバス1台の価格
+c04015	kokko-hojo	kokko-hojo#99	別の数	水田活用の直接支払交付金の見直しで影響を受ける農地と影響額の予測
+c04061	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c05386	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c07459	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c07467	kokko-hojo	kokko-hojo#01	読めない軸がある	3,483万4,800円は事業の額
+c07503	kokko-hojo	kokko-hojo#01	そろう	6,437万6,000円は事業費、2,720万は地方債
+c08540	kokko-hojo	kokko-hojo#01	読めない軸がある	どの事業かの字が無い
+c08810	kokko-hojo	kokko-hojo#04	そろう	
+c09393	kokko-hojo	kokko-hojo#99	別の数	国の交付金等を使った予算の総額（定額給付金・一般財源を含む）
+c09502	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c09584	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c09713	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c09743	kokko-hojo	kokko-hojo#01	読めない軸がある	
+c09847	kokko-hojo	kokko-hojo#03	読めない軸がある	
+c10108	kokko-hojo	kokko-hojo#05	読めない軸がある	
+c10130	kokko-hojo	kokko-hojo#05	読めない軸がある	
+c10210	kokko-hojo	kokko-hojo#04	読めない軸がある	
+c10563	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c10602	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c10646	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c10693	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c10694	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c11426	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c11581	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c11590	kokko-hojo	kokko-hojo#01	読めない軸がある	型に疑い：1つの交付金の額で、型の表では会計は「事業の額」にあたる
+c11613	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+c11627	kokko-hojo	kokko-hojo#00	決められない	何の数かの字が無い（前後の文なし）
+b2-142	kokko-hojo	kokko-hojo#06；kokko-hojo#07	そろう	
+b2-151	kokko-hojo	kokko-hojo#08；kokko-hojo#09	読めない軸がある	
+b2-158	kokko-hojo	kokko-hojo#10；kokko-hojo#11	読めない軸がある	
+b2-159	kokko-hojo	kokko-hojo#08；kokko-hojo#09	読めない軸がある	
+b2-160	kokko-hojo	kokko-hojo#08；kokko-hojo#09	読めない軸がある	
+c01926	kokuho	kokuho#05	そろう	
+c07556	kokuho	kokuho#02	読めない軸がある	
+c11007	kokuho	kokuho#01	読めない軸がある	
+c11010	kokuho	kokuho#01；kokuho#03	読めない軸がある	
+b3-164	kokuho	kokuho#01；kokuho#04	読めない軸がある	時点の字が無い。世帯数は無い
+c00831	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c00917	kokuho-hyojun	kokuho-hyojun#99	別の数	滋賀県全体の激変緩和措置額
+c01089	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c01780	kokuho-hyojun	kokuho-hyojun#01	読めない軸がある	
+c01781	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c01782	kokuho-hyojun	kokuho-hyojun#99	別の数	納付金の本算定時の被保険者数
+c01784	kokuho-hyojun	kokuho-hyojun#99	別の数	1人当たりの診療費の伸び率（県の補正後）
+c03097	kokuho-hyojun	kokuho-hyojun#01	そろう	
+c03098	kokuho-hyojun	kokuho-hyojun#99	別の数	県の国保の剰余金のうち年度間の平準化に活用する額
+c03100	kokuho-hyojun	kokuho-hyojun#01	読めない軸がある	
+c03313	kokuho-hyojun	kokuho-hyojun#01	読めない軸がある	
+c03824	kokuho-hyojun	kokuho-hyojun#01	そろう	
+c09121	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c10313	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c10314	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c13549	kokuho-hyojun	kokuho-hyojun#00	決められない	何の数かの字が無い（前後の文なし）
+c00722	kokuho-shushi	kokuho-shushi#01	読めない軸がある	
+c00731	kokuho-shushi	kokuho-shushi#01	読めない軸がある	
+c05076	kokuho-shushi	kokuho-shushi#99	別の数	保険者努力支援制度の取組評価分の額
+c08537	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c08778	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c08934	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c08935	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09119	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c09120	kokuho-shushi	kokuho-shushi#00	決められない	何の数かの字が無い（前後の文なし）
+c11009	kokuho-shushi	kokuho-shushi#02；kokuho-shushi#03	読めない軸がある	
+b1-137	kokuho-shushi	kokuho-shushi#02；kokuho-shushi#03	そろう	
+b1-138	kokuho-shushi	kokuho-shushi#04；kokuho-shushi#05；kokuho-shushi#06；kokuho-shushi#07	そろう	
+b1-139	kokuho-shushi	kokuho-shushi#02；kokuho-shushi#04；kokuho-shushi#05；kokuho-shushi#06；kokuho-shushi#07	そろう	
+c00940	kokuho-zei	kokuho-zei#09	読めない軸がある	
+c01092	kokuho-zei	kokuho-zei#08	読めない軸がある	同じ行に0〜9歳の被保険者の数（29年9月末）もある。時点の型はその人数の分
+c01786	kokuho-zei	kokuho-zei#06	読めない軸がある	同じ行に協会けんぽの額と「60パーセント以下」もある
+c01921	kokuho-zei	kokuho-zei#07	読めない軸がある	
+c01927	kokuho-zei	kokuho-zei#08	そろう	法定軽減分の額もある
+c01929	kokuho-zei	kokuho-zei#06	読めない軸がある	子ども2人分の均等割を減免した場合の額もある
+c01930	kokuho-zei	kokuho-zei#07	読めない軸がある	
+c02338	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c03101	kokuho-zei	kokuho-zei#13	読めない軸がある	同じ行に所得が10パーセント落ちた場合の減収の仮定もある
+c05073	kokuho-zei	kokuho-zei#99	別の数	2割・5割・7割軽減の対象世帯の数
+c05370	kokuho-zei	kokuho-zei#01；kokuho-zei#02；kokuho-zei#03	読めない軸がある	
+c05932	kokuho-zei	kokuho-zei#01；kokuho-zei#02；kokuho-zei#03	読めない軸がある	町の額は標準保険料と同じ条件で計算した額
+c06252	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c06254	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c06837	kokuho-zei	kokuho-zei#15	読めない軸がある	日野町の額（45万4,100円）は chu の字
+c08365	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c08366	kokuho-zei	kokuho-zei#10	読めない軸がある	同じ行に増額となる世帯の数もある
+c08367	kokuho-zei	kokuho-zei#99	別の数	7割・5割・2割の軽減を受ける世帯の割合
+c08368	kokuho-zei	kokuho-zei#99	別の数	軽減措置の拡充による軽減額の増
+c09495	kokuho-zei	kokuho-zei#04	そろう	5割軽減の額もある
+c09945	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c09946	kokuho-zei	kokuho-zei#99	別の数	均等割の軽減の対象となる未就学児の人数とその世帯数
+c10308	kokuho-zei	kokuho-zei#14	読めない軸がある	
+c10315	kokuho-zei	kokuho-zei#14	読めない軸がある	
+c11471	kokuho-zei	kokuho-zei#05；kokuho-zei#16	そろう	
+c11843	kokuho-zei	kokuho-zei#11；kokuho-zei#12	読めない軸がある	同じ行に医療分の限度額（65万円）もある
+c11844	kokuho-zei	kokuho-zei#11；kokuho-zei#12	読めない軸がある	
+c11845	kokuho-zei	kokuho-zei#10	読めない軸がある	
+c13576	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c13606	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c13634	kokuho-zei	kokuho-zei#00	決められない	何の数かの字が無い（前後の文なし）
+c13656	kokuho-zei	kokuho-zei#99	別の数	単年度収支額（どの会計かの字は無い）
+c05369	kokuho-zei@soto	kokuho-zei@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c00361	kokuho@soto	kokuho@soto#01	読めない軸がある	
+c01088	kokuho@soto	kokuho@soto#99	別の数	健保組合・共済組合・協会けんぽ・市町村国保の所得に対する保険料の負担率
+c05368	kokuho@soto	kokuho@soto#99	別の数	国保の加入者の平均保険料の、協会けんぽ・組合健保との倍率
+c05371	kokuho@soto	kokuho@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c06355	kokuho@soto	kokuho@soto#99	別の数	保険料負担率の共済組合との倍率
+c06836	kokuho@soto	kokuho@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c04058	kokyo-jissho	kokyo-jissho#01；kokyo-jissho#02	読めない軸がある	半分以上乗車した人の数（22名）もある
+c04059	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c04060	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c04210	kokyo-jissho	kokyo-jissho#02；kokyo-jissho#03	そろう	
+c04421	kokyo-jissho	kokyo-jissho#00	決められない	前後の文に値の字が無い
+c04568	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c04681	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c05548	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c05606	kokyo-jissho	kokyo-jissho#04	そろう	行き・帰りの人数
+c06455	kokyo-jissho	kokyo-jissho#00	決められない	何の数かの字が無い（前後の文なし）
+c06457	kokyo-jissho	kokyo-jissho#05；kokyo-jissho#06	そろう	
+c07408	kokyo-jissho	kokyo-jissho#04	そろう	
+c11291	kokyo-jissho	kokyo-jissho#05；kokyo-jissho#06	そろう	
+c12459	kokyo-jissho	kokyo-jissho#00	決められない	何の人数かの字が無い
+c00181	kokyo-kotsu	kokyo-kotsu#07	読めない軸がある	
+c00999	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c01122	kokyo-kotsu	kokyo-kotsu#01	読めない軸がある	福祉乗車証の利用は動態調査等による推計を含む
+c01123	kokyo-kotsu	kokyo-kotsu#02	読めない軸がある	
+c01124	kokyo-kotsu	kokyo-kotsu#05	そろう	
+c01740	kokyo-kotsu	kokyo-kotsu#99	別の数	動態調査の回数と土曜バスの台数
+c04775	kokyo-kotsu	kokyo-kotsu#09；kokyo-kotsu#11	そろう	36回は3月1日から3月7日までの利用
+c05083	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c05391	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c05392	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c05549	kokyo-kotsu	kokyo-kotsu#06	そろう	
+c07082	kokyo-kotsu	kokyo-kotsu#01；kokyo-kotsu#08	読めない軸がある	町営バスの数に福祉乗車証の利用を含むかの字が無い
+c07083	kokyo-kotsu	kokyo-kotsu#17	読めない軸がある	
+c09992	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c11290	kokyo-kotsu	kokyo-kotsu#10	読めない軸がある	
+c12201	kokyo-kotsu	kokyo-kotsu#00	決められない	何の人数かの字が無い
+c12452	kokyo-kotsu	kokyo-kotsu#13；kokyo-kotsu#14；kokyo-kotsu#16	読めない軸がある	
+c12476	kokyo-kotsu	kokyo-kotsu#00	決められない	何の数かの字が無い（前後の文なし）
+c12913	kokyo-kotsu	kokyo-kotsu#00	決められない	何の人数かの字が無い
+c13167	kokyo-kotsu	kokyo-kotsu#00	決められない	何の人数かの字が無い
+b2-161	kokyo-kotsu	kokyo-kotsu#09；kokyo-kotsu#10	読めない軸がある	
+b2-162	kokyo-kotsu	kokyo-kotsu#11；kokyo-kotsu#12	読めない軸がある	1日当たりの値・割合の列もある。登録会員数は時点の数で、行の型（期間・累計）は利用件数・人数の分
+b2-163	kokyo-kotsu	kokyo-kotsu#03	読めない軸がある	
+b2-164	kokyo-kotsu	kokyo-kotsu#99	別の数	町内の公共交通機関の住民1人あたりの年間利用回数
+b2-165	kokyo-kotsu	kokyo-kotsu#15；kokyo-kotsu#16	読めない軸がある	
+b2-166	kokyo-kotsu	kokyo-kotsu#04；kokyo-kotsu#16	そろう	同じ行に評価指標の現状値（令和4年度・令和5年度見込み）とAIオンデマンドの月別の件数（年の字なし）もある
+c04817	kokyo-kotsu@soto	kokyo-kotsu@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c03732	kome	kome#02	そろう	
+c03837	kome	kome#00	決められない	何の数かの字が無い（前後の文なし）
+c03839	kome	kome#01；kome#02	そろう	
+c04014	kome	kome#02	読めない軸がある	
+c05809	kome	kome#99	別の数	国の備蓄米の量
+c05854	kome	kome#03	読めない軸がある	
+c06036	kome	kome#06	そろう	
+c06037	kome	kome#07	そろう	
+c06038	kome	kome#02	読めない軸がある	
+c06268	kome	kome#04；kome#05	読めない軸がある	
+c06881	kome	kome#00	決められない	何の数かの字が無い（前後の文なし）
+c06883	kome	kome#00	決められない	何の数かの字が無い（前後の文なし）
+c03733	kome@soto	kome@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c06035	kome@soto	kome@soto#01	読めない軸がある	
+c06882	kome@soto	kome@soto#02	読めない軸がある	
+c08767	kome@soto	kome@soto#03	読めない軸がある	
+c05997	kominkan	kominkan#01	読めない軸がある	
+c07386	kominkan	kominkan#99	別の数	林業センターの土日・祝日のホールや研修室の利用件数
+c08011	kominkan	kominkan#99	別の数	地区社会教育活動補助金の使用料割の公民館どうしの比
+c12642	kominkan	kominkan#00	決められない	何の人数かの字が無い
+c12679	kominkan	kominkan#00	決められない	何の人数かの字が無い
+c12850	kominkan	kominkan#00	決められない	何の人数かの字が無い
+c12930	kominkan	kominkan#00	決められない	何の人数かの字が無い
+b3-165	kominkan	kominkan#02；kominkan#03；kominkan#04	そろう	
+b3-166	kominkan	kominkan#03；kominkan#04	読めない軸がある	
+b3-167	kominkan	kominkan#03；kominkan#04	読めない軸がある	
+c13100	kominkan-jigyo	kominkan-jigyo#00	決められない	何の人数かの字が無い
+c07586	kominkancho-hoshu	kominkancho-hoshu#02	読めない軸がある	
+c07587	kominkancho-hoshu	kominkancho-hoshu#01	読めない軸がある	
+c07590	kominkancho-hoshu	kominkancho-hoshu#02	読めない軸がある	
+c07628	kominkancho-hoshu	kominkancho-hoshu#00	決められない	何の数かの字が無い（前後の文なし）
+c00971	konin	konin#01	そろう	
+c07419	konin	konin#02	そろう	
+c07421	konin-kakawaru	konin-kakawaru#99	別の数	日野町に本籍を置く人の婚姻のうち、ほかの市町村で出されたものの件数
+c00305	konkatsu	konkatsu#01；konkatsu#02	そろう	同じ行に地域による婚活事業のカップル成立（32組）と結婚（4組）もある
+c00311	konkatsu	konkatsu#01；konkatsu#02	そろう	
+c02027	konkatsu	konkatsu#07	そろう	
+c02030	konkatsu	konkatsu#07	そろう	
+c02032	konkatsu	konkatsu#07	そろう	
+c03181	konkatsu	konkatsu#08	読めない軸がある	
+c04723	konkatsu	konkatsu#04；konkatsu#05；konkatsu#06	そろう	
+c04724	konkatsu	konkatsu#09；konkatsu#10；konkatsu#11	そろう	
+c05510	konkatsu	konkatsu#03	そろう	
+c05517	konkatsu	konkatsu#03；konkatsu#04；konkatsu#05	そろう	
+c07418	konkatsu	konkatsu#00	決められない	何の数かの字が無い（前後の文なし）
+c11117	konkatsu	konkatsu#12；konkatsu#13	そろう	
+c01760	koreika	koreika#00	決められない	何の数かの字が無い（前後の文なし）
+c02183	koreika	koreika#01	読めない軸がある	同じ行に県内の順位もある
+c06686	koreika	koreika#00	決められない	何の数かの字が無い（前後の文なし）
+c06980	koreika	koreika#01	そろう	
+c07055	koreika	koreika#01	読めない軸がある	
+b1-140	koreika	koreika#01	読めない軸がある	
+b1-141	koreika	koreika#01	そろう	
+b1-142	koreika	koreika#01	そろう	
+c00606	koreika-suikei	koreika-suikei#00	決められない	何の数かの字が無い（前後の文なし）
+c05910	koreika-suikei	koreika-suikei#00	決められない	前後の文なし。何の割合かの字が無い
+c12191	koreika-suikei	koreika-suikei#00	決められない	何の数かの字が無い（前後の文なし）
+c12432	koreika-suikei	koreika-suikei#00	決められない	何の数かの字が無い（人数で、率ではない。前後の文なし）
+b2-167	koreika-suikei	koreika-suikei#99	別の数	人口の将来推計（人数）。高齢化率は文の字だけで値は無い
+b2-168	koreika-suikei	koreika-suikei#01；koreika-suikei#03	そろう	型に疑い：推計は型の表では台帳「推計・想定」。同じ行に人数もある
+b2-169	koreika-suikei	koreika-suikei#02	読めない軸がある	
+c02421	koreisha-jinko	koreisha-jinko#06	読めない軸がある	同じ行にそのうち75歳以上の割合もある
+c05909	koreisha-jinko	koreisha-jinko#01；koreisha-jinko#02	読めない軸がある	どの台帳かの字が無い
+c12192	koreisha-jinko	koreisha-jinko#00	決められない	何の数かの字が無い（前後の文なし）
+b3-168	koreisha-jinko	koreisha-jinko#05	読めない軸がある	高齢化率などの列もある
+b3-169	koreisha-jinko	koreisha-jinko#01；koreisha-jinko#02	そろう	
+b3-170	koreisha-jinko	koreisha-jinko#03；koreisha-jinko#04	そろう	
+b3-171	koreisha-jinko	koreisha-jinko#01；koreisha-jinko#02	そろう	
+c01701	koreisha-jinko@soto	koreisha-jinko@soto#00	決められない	何の数かの字が無い（前後の文なし）
+c02711	koreisha-setai	koreisha-setai#01；koreisha-setai#02；koreisha-setai#03	読めない軸がある	「高齢のみ」「高齢者」の字で、65歳以上の字は無い
+c04309	koreisha-setai	koreisha-setai#07	読めない軸がある	
+c06177	koreisha-setai	koreisha-setai#08；koreisha-setai#09	そろう	
+c12187	koreisha-setai	koreisha-setai#99	別の数	水道事業の資本的支出の決算額の対前年度比
+b1-143	koreisha-setai	koreisha-setai#01；koreisha-setai#02	そろう	対27年比（％）の表もある。R2 だけ9月1日
+b1-144	koreisha-setai	koreisha-setai#04；koreisha-setai#05；koreisha-setai#06	読めない軸がある	単独世帯が65歳以上のひとり暮らしかの字は無い
+c12677	koryu-ba	koryu-ba#00	決められない	何の数かの字が無い
+c12680	koryu-ba	koryu-ba#00	決められない	何の回数かの字が無い
+c12730	koryu-ba	koryu-ba#00	決められない	何の数かの字が無い（前後の文なし）
+c02216	kosaihi	kosaihi#01	読めない軸がある	
+c06581	kosaihi	kosaihi#02	読めない軸がある	
+c07542	kosaihi	kosaihi#03	読めない軸がある	平成26年度の額は予算か決算かの字が無い
+c08706	kosaihi	kosaihi#04	読めない軸がある	
+c08707	kosaihi	kosaihi#00	決められない	何の数かの字が無い（前後の文なし）
+c08998	kosaihi	kosaihi#01	読めない軸がある	
+c09005	kosaihi	kosaihi#01	読めない軸がある	
+c11318	kosaihi	kosaihi#02	読めない軸がある	
+c11324	kosaihi	kosaihi#02	読めない軸がある	
+b2-170	kosaihi	kosaihi#05；kosaihi#06	そろう	
+b2-171	kosaihi	kosaihi#07；kosaihi#08	そろう	
+b2-172	kosaihi	kosaihi#99	別の数	公債費負担比率（項目 kosaihi-futan の数）
+b2-173	kosaihi	kosaihi#05；kosaihi#06	そろう	
+b2-174	kosaihi	kosaihi#09	読めない軸がある	
+c07970	kosaihi-futan	kosaihi-futan#00	決められない	何の数かの字が無い（前後の文なし）
+b3-172	kosaihi-futan	kosaihi-futan#01	読めない軸がある	
+c12358	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業の数かの字が無い
+c12359	kosodate-kakuho	kosodate-kakuho#00	決められない	何の人数かの字が無い
+c12360	kosodate-kakuho	kosodate-kakuho#01	読めない軸がある	何の事業かの字が無い。基準・目標の人数も並ぶが、何の数かの字が無い
+c12362	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12363	kosodate-kakuho	kosodate-kakuho#02	読めない軸がある	何の事業かの字が無い
+c12364	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12365	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12366	kosodate-kakuho	kosodate-kakuho#01	読めない軸がある	何の事業かの字が無い。不足の数と、基準・目標の箇所数もある
+c12367	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12368	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12369	kosodate-kakuho	kosodate-kakuho#00	決められない	何の割合かの字が無い
+c12370	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12372	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+c12374	kosodate-kakuho	kosodate-kakuho#00	決められない	何の事業かの字が無い
+b1-152	kosodate-kakuho	kosodate-kakuho#05；kosodate-kakuho#07；kosodate-kakuho#08	そろう	地域子ども・子育て支援事業ではなく教育・保育の数
+b1-153	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#03；kosodate-kakuho#04	そろう	第2期の値
+b1-154	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#03；kosodate-kakuho#04	そろう	第2期の値
+b1-157	kosodate-kakuho	kosodate-kakuho#05；kosodate-kakuho#06	読めない軸がある	地域子ども・子育て支援事業ではなく教育・保育の数。型に疑い：確保方策は型の表では「確保方策」
+b1-158	kosodate-kakuho	kosodate-kakuho#05；kosodate-kakuho#06	読めない軸がある	地域子ども・子育て支援事業ではなく教育・保育の数。型に疑い：確保方策は型の表では「確保方策」
+b1-159	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-160	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-161	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-162	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-163	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-164	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」。0歳人口の推計の行もある
+b1-165	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-166	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-167	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	読めない軸がある	型に疑い：確保方策は型の表では「確保方策」
+b1-169	kosodate-kakuho	kosodate-kakuho#01；kosodate-kakuho#02	そろう	型に疑い：確保方策は型の表では「確保方策」
+c03987	kosodate-shien	kosodate-shien#99	別の数	ファミリーサポートセンターの女性の訪問員の人数
+c06102	kosodate-shien	kosodate-shien#01	そろう	短期入所と通所の別々の数
+c06537	kosodate-shien	kosodate-shien#02	そろう	わらべの地域子育て支援センター
+c06544	kosodate-shien	kosodate-shien#02；kosodate-shien#03	そろう	わらべと「ぽけっと」の施設ごと
+c06591	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c11709	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c12088	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12089	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12371	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12373	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12631	kosodate-shien	kosodate-shien#00	決められない	何の割合かの字が無い
+c12632	kosodate-shien	kosodate-shien#00	決められない	何の割合かの字が無い
+c12636	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12639	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12835	kosodate-shien	kosodate-shien#00	決められない	何の割合かの字が無い
+c12839	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12840	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c12842	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c13090	kosodate-shien	kosodate-shien#00	決められない	何の人数かの字が無い
+c13091	kosodate-shien	kosodate-shien#00	決められない	何の割合かの字が無い
+c13331	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c13332	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c13364	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c13409	kosodate-shien	kosodate-shien#00	決められない	何の数かの字が無い（前後の文なし）
+c13431	kosodate-shien	kosodate-shien#04	読めない軸がある	
+b2-175	kosodate-shien	kosodate-shien#99	別の数	ファミリーサポートセンター会員数・子育てサポーター数・子育てボランティア登録者数（第2期総合戦略の指標）
+b2-176	kosodate-shien	kosodate-shien#05；kosodate-shien#06；kosodate-shien#07	読めない軸がある	
+b2-177	kosodate-shien	kosodate-shien#05；kosodate-shien#08	読めない軸がある	不足などの増減の行もある

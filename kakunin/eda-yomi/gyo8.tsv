@@ -1,0 +1,445 @@
+id	komoku	eda	soroi	riyu
+c01747	shussei	shussei#01	読めない軸がある	
+c03187	shussei	shussei#01	読めない軸がある	
+c04722	shussei	shussei#01	読めない軸がある	
+c04889	shussei	shussei#01	そろう	
+c05539	shussei	shussei#01	読めない軸がある	
+c06194	shussei	shussei#01	読めない軸がある	
+c06610	shussei	shussei#01	読めない軸がある	総数のほかに、うち外国人の数が並ぶ（外国人の数は枝を作らない）
+c06618	shussei	shussei#01	読めない軸がある	
+c06952	shussei	shussei#01；shussei#99	読めない軸がある	出生数のほかに、出生率（人口千人当たり、パーミル）が並ぶ。出生率は1行だけ
+c07068	shussei	shussei#01	読めない軸がある	
+c07188	shussei	shussei#02	読めない軸がある	
+c10618	shussei	shussei#00	決められない	何の数か字が無い（150人／110人だけ）
+b2-256	shussei	shussei#01	読めない軸がある	見出しは「年次」で、暦年かの字は無い
+b2-257	shussei	shussei#03；shussei#04；shussei#05	読めない軸がある	型に疑い：daicho が「住民基本台帳」だけだが、目標の値を含む
+b2-258	shussei	shussei#01	読めない軸がある	年か年度かの字が無い
+c12630	shussei-3nen	shussei-3nen#02；shussei-3nen#03	読めない軸がある	過去3年平均の字が無い。基準・目標の字で入れた
+b3-255	shussei-3nen	shussei-3nen#01；shussei-3nen#02；shussei-3nen#03	そろう	
+b3-256	shussei-3nen	shussei-3nen#01；shussei-3nen#02；shussei-3nen#03	そろう	
+b3-257	shussei-3nen	shussei-3nen#02；shussei-3nen#03；shussei-3nen#04	そろう	
+c03986	shussei-nendo	shussei-nendo#01	そろう	令和4年3月1日時点までの数
+c04979	shussei-nendo	shussei-nendo#01	読めない軸がある	令和4年だけ「年度」の字が無い
+c05136	shussei-nendo	shussei-nendo#01	読めない軸がある	
+c06325	shussei-nendo	shussei-nendo#01	読めない軸がある	
+c07150	shussei-nendo	shussei-nendo#00	決められない	何の数か字が無い（今年度／110人／120人だけ）
+c10893	shussei-nendo	shussei-nendo#02	そろう	
+b1-251	shussei-nendo	shussei-nendo#01	読めない軸がある	年か年度かの字が無い
+c03186	shussei@soto	shussei@soto#01	読めない軸がある	
+c11972	shussei@soto	shussei@soto#02	読めない軸がある	
+c06051	silver	silver#01	読めない軸がある	前後の文なし。注の字でこの枝に入れた
+c06057	silver	silver#01	読めない軸がある	
+c06059	silver	silver#99	別の数	ほかの町のシルバー人材センターへの補助金の額
+c13481	silver	silver#99	別の数	水道事業の企業債の減の額
+c06052	silver@soto	silver@soto#99	別の数	ほかの町のシルバー人材センターへの補助金の額
+c12651	sogyo	sogyo#02；sogyo#03	読めない軸がある	累計の字が無い
+c12660	sogyo	sogyo#02；sogyo#03	読めない軸がある	累計の字が無い
+c12727	sogyo	sogyo#00	決められない	何の累計か字が無い
+c13342	sogyo	sogyo#00	決められない	何の数か字が無い
+c13374	sogyo	sogyo#00	決められない	何の数か字が無い
+c13396	sogyo	sogyo#00	決められない	何の数か字が無い
+c13417	sogyo	sogyo#00	決められない	何の数か字が無い
+c13440	sogyo	sogyo#00	決められない	何の数か字が無い
+c13442	sogyo	sogyo#01	読めない軸がある	
+b2-259	sogyo	sogyo#01；sogyo#02；sogyo#03	読めない軸がある	
+b2-260	sogyo	sogyo#01；sogyo#02；sogyo#03	読めない軸がある	
+b2-261	sogyo	sogyo#01；sogyo#02；sogyo#03	読めない軸がある	第1期の表の値（R1 4件）と第2期の基準値（R1 12件）が違う
+c01631	sogyo-juku	sogyo-juku#01	読めない軸がある	
+c12871	sogyo-juku	sogyo-juku#02；sogyo-juku#03	読めない軸がある	taisho の字で入れた（注に「何の数か字が無い」とある）
+c13341	sogyo-juku	sogyo-juku#00	決められない	何の数か字が無い
+c13373	sogyo-juku	sogyo-juku#00	決められない	何の数か字が無い
+c13441	sogyo-juku	sogyo-juku#00	決められない	何の数か字が無い
+b3-258	sogyo-juku	sogyo-juku#02；sogyo-juku#03	読めない軸がある	型に疑い：toki・kako（期間・平均）は基準値のもの。目標が平均かの字は無い
+c12870	sogyo-sha	sogyo-sha#01；sogyo-sha#02	読めない軸がある	taisho の字で入れた（注に「何の数か字が無い」とある）
+b1-252	sogyo-sha	sogyo-sha#01；sogyo-sha#02	読めない軸がある	
+c02777	sou-seisan	sou-seisan#01	読めない軸がある	
+c02962	sou-seisan	sou-seisan#01	読めない軸がある	
+c02968	sou-seisan	sou-seisan#01	読めない軸がある	
+c04541	sou-seisan	sou-seisan#02	読めない軸がある	型に疑い：kaikei が「該当しない」だが、経済計算の額
+c01749	soudan	soudan#99	別の数	県の不妊相談センターの相談件数
+c05312	soudan	soudan#00	決められない	何の数か字が無い
+c05319	soudan	soudan#99	別の数	子育て・教育相談センターの相談のうち、不登校や行き渋りの相談の割合
+c02578	sports	sports#04	そろう	
+c04971	sports	sports#05	読めない軸がある	
+c12640	sports	sports#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12843	sports	sports#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12847	sports	sports#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13102	sports	sports#00	決められない	何の数か字が無い（基準・目標の字だけ。基準の年が R7）
+b2-262	sports	sports#01；sports#02；sports#03	読めない軸がある	
+b2-263	sports	sports#02；sports#03	読めない軸がある	
+b2-264	sports	sports#02；sports#03	読めない軸がある	同じ指標が2か所にある
+c00562	suido	suido#99	別の数	漏水事故の件数
+c02243	suido	suido#00	決められない	何の数か字が無い（85.2パーセントだけ）
+c02244	suido	suido#99	別の数	漏水等の水量に供給単価を掛けた額（議員の計算）
+c02246	suido	suido#08	読めない軸がある	
+c03925	suido	suido#99	別の数	東部配水池系統で漏水が特定された箇所の数
+c06288	suido	suido#11	読めない軸がある	
+c08890	suido	suido#00	決められない	何の数か字が無い（85.2パーセントだけ）
+c08891	suido	suido#09	読めない軸がある	
+c09022	suido	suido#00	決められない	何の数か字が無い（平成27年度は90.2パーセントだけ）
+c09023	suido	suido#08	読めない軸がある	
+c09025	suido	suido#10	読めない軸がある	
+c09027	suido	suido#00	決められない	何の数か字が無い（85パーセントだけ）
+c09203	suido	suido#00	決められない	何の数か字が無い（約2.7パーセントだけ）
+c09547	suido	suido#00	決められない	何の数か字が無い（10パーセントだけ）
+c09785	suido	suido#01	そろう	
+c09786	suido	suido#00	決められない	何の数か字が無い（90パーセントだけ）
+c13210	suido	suido#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13550	suido	suido#07	そろう	
+c13559	suido	suido#01	読めない軸がある	
+c13579	suido	suido#07	そろう	
+c13588	suido	suido#01	読めない軸がある	
+c13614	suido	suido#01	読めない軸がある	
+c13641	suido	suido#01	読めない軸がある	
+c13665	suido	suido#01；suido#99	読めない軸がある	有収率のほかに、年間有収水量（上水道）が並ぶ。有収水量は1行だけ
+b3-259	suido	suido#01；suido#05；suido#06	読めない軸がある	表の年が年度か時点かの字が無い
+b3-260	suido	suido#04	そろう	
+b3-262	suido	suido#01；suido#05	読めない軸がある	表の年が年度か時点かの字が無い
+b3-263	suido	suido#04；suido#05	読めない軸がある	表の年が年度か時点かの字が無い
+b3-266	suido	suido#01；suido#02；suido#03；suido#04；suido#05；suido#06	読めない軸がある	
+c05443	suido-keiei	suido-keiei#01；suido-keiei#99	読めない軸がある	経常利益のほかに、内部留保金の累計（約15億9,000万円）が並ぶ。内部留保金は1行だけ
+c05445	suido-keiei	suido-keiei#02	読めない軸がある	
+c13225	suido-keiei	suido-keiei#00	決められない	何の数か字が無い（100％を大きく下回っての字だけ）
+c13616	suido-keiei	suido-keiei#00	決められない	何の数か字が無い（20％あまりだけ）
+c13642	suido-keiei	suido-keiei#00	決められない	何の数か字が無い（20％程度だけ）
+c13643	suido-keiei	suido-keiei#03	読めない軸がある	
+c13211	suido-kyusui	suido-kyusui#00	決められない	何の数か字が無い（目標の字だけ）
+c13212	suido-kyusui	suido-kyusui#00	決められない	何の数か字が無い（目標の字だけ。1日当たり）
+c13224	suido-kyusui	suido-kyusui#02	読めない軸がある	前後の文なし。年の字が無い
+c13578	suido-kyusui	suido-kyusui#01	読めない軸がある	前後の文なし。地域の字が無い
+b1-253	suido-kyusui	suido-kyusui#01；suido-kyusui#99	読めない軸がある	給水人口のほかに、年間総配水量が並ぶ。配水量は1行だけ
+b1-254	suido-kyusui	suido-kyusui#02；suido-kyusui#03；suido-kyusui#04	読めない軸がある	型に疑い：kako が「実数」だけだが、計画有収水量は1日当たり
+c02242	suido-ryokin	suido-ryokin#01	読めない軸がある	県内の順位の字も並ぶ
+c03924	suido-ryokin	suido-ryokin#02	読めない軸がある	
+c04943	suido-ryokin	suido-ryokin#00	決められない	何の数か字が無い（40パーセント高いだけ）
+c04946	suido-ryokin	suido-ryokin#01	読めない軸がある	
+c04948	suido-ryokin	suido-ryokin#00	決められない	何の数か字が無い（5,000万だけ）
+c05645	suido-ryokin	suido-ryokin#03	読めない軸がある	
+c09012	suido-ryokin	suido-ryokin#01	読めない軸がある	
+c09013	suido-ryokin	suido-ryokin#00	決められない	何の数か字が無い（2割ぐらいだけ）
+c09020	suido-ryokin	suido-ryokin#01	読めない軸がある	
+c09021	suido-ryokin	suido-ryokin#00	決められない	何の数か字が無い（2割ぐらいだけ）
+c09549	suido-ryokin	suido-ryokin#99	別の数	県企業庁の基本水量の減による料金の引下げの効果（見込み）
+c09620	suido-ryokin	suido-ryokin#99	別の数	基本料金の免除による給水収入の減収額（補正予算）
+b2-265	suido-ryokin	suido-ryokin#04；suido-ryokin#05；suido-ryokin#08；suido-ryokin#09	読めない軸がある	表にはほかの経営指標も並ぶ（この項目では枝を作らない）
+b2-266	suido-ryokin	suido-ryokin#04；suido-ryokin#05；suido-ryokin#06；suido-ryokin#07；suido-ryokin#08；suido-ryokin#09	読めない軸がある	型に疑い：chiiki に「町の一部」が無いが、平子・熊野地区簡易水道事業の値を含む
+b3-267	suido-ryokin@soto	suido-ryokin@soto#01；suido-ryokin@soto#02；suido-ryokin@soto#03	読めない軸がある	
+c10449	suido-saiken	suido-saiken#00	決められない	何の数か字が無い（40件だけ）
+c10500	suido-saiken	suido-saiken#01；suido-saiken#02	読めない軸がある	前年との比（約3倍）も並ぶ
+c10501	suido-saiken	suido-saiken#00	決められない	何の数か字が無い（40件だけ）
+c10502	suido-saiken	suido-saiken#00	決められない	何の数か字が無い（40件／13人／2人／11人だけ）
+b1-255	suido@soto	suido@soto#01；suido@soto#02；suido@soto#05；suido@soto#06	読めない軸がある	
+b1-256	suido@soto	suido@soto#03；suido@soto#04；suido@soto#07；suido@soto#08	読めない軸がある	型に疑い：chiiki が「日野町」だが、平子・熊野地区簡易水道事業の値
+b1-257	suido@soto	suido@soto#01；suido@soto#02；suido@soto#03；suido@soto#04；suido@soto#05；suido@soto#06；suido@soto#07；suido@soto#08	読めない軸がある	型に疑い：chiiki に「町の一部」が無いが、簡易水道事業の値を含む
+c06298	suishitsu	suishitsu#99	別の数	PFASの国の暫定目標値と、ほかの町の井戸水の値の倍率
+c08218	suishitsu	suishitsu#99	別の数	河川等の水質検査の回数・分析項目・地点の数（測定値ではない）
+c10858	suishitsu	suishitsu#00	決められない	何の数か字が無い（10か所だけ）
+c12215	suishitsu	suishitsu#00	決められない	何の基準値の達成か字が無い（基準・目標の字だけ）
+c12216	suishitsu	suishitsu#00	決められない	何の基準値の達成か字が無い（基準・目標の字だけ）
+c11368	tabako-zei	tabako-zei#00	決められない	何の数か字が無い（500万円だけ）
+b2-267	tabako-zei	tabako-zei#99	別の数	たばこの消費量（税収の額ではない）
+b2-268	tabako-zei	tabako-zei#01；tabako-zei#99	そろう	収入済額のほかに、構成比と超過課税分が並ぶ
+c05410	taijo-sesshu	taijo-sesshu#01	そろう	
+c01135	taiki-kuni	taiki-kuni#01	読めない軸がある	年の字だけで、4月の時点か年度かの字が無い
+c01937	taiki-kuni	taiki-kuni#02	読めない軸がある	
+c02900	taiki-kuni	taiki-kuni#01	読めない軸がある	
+c03846	taiki-kuni	taiki-kuni#01	読めない軸がある	令和2年度は「当初」の字が無い
+c04787	taiki-kuni	taiki-kuni#02	読めない軸がある	時点の字は「今現在」
+c06592	taiki-kuni	taiki-kuni#01	読めない軸がある	
+c09153	taiki-kuni	taiki-kuni#03	読めない軸がある	
+c10286	taiki-kuni	taiki-kuni#03	読めない軸がある	
+c12633	taiki-kuni	taiki-kuni#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12836	taiki-kuni	taiki-kuni#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13089	taiki-kuni	taiki-kuni#00	決められない	何の数か字が無い（基準・目標の字だけ）
+b3-268	taiki-kuni	taiki-kuni#01；taiki-kuni#02；taiki-kuni#04；taiki-kuni#05	そろう	資料ごとに時点の書き方が違う（○年4月、○年度、○年）
+b3-269	taiki-kuni	taiki-kuni#01	読めない軸がある	定義の行で値は無い
+b3-270	taiki-kuni	taiki-kuni#02；taiki-kuni#04；taiki-kuni#05	そろう	
+b3-271	taiki-kuni	taiki-kuni#01	そろう	
+b3-272	taiki-kuni	taiki-kuni#04；taiki-kuni#05	読めない軸がある	
+b3-273	taiki-kuni	taiki-kuni#04；taiki-kuni#05	読めない軸がある	
+b3-274	taiki-kuni	taiki-kuni#01；taiki-kuni#99	読めない軸がある	待機児童数のほかに、待機児童数から除かれる者（①〜③・小計）が並ぶ。この項目では1行だけ
+c13327	taiki-senzai	taiki-senzai#99	別の数	国の基準による待機児童数（潜在的な待機児童ではない）
+b1-258	taiki-senzai	taiki-senzai#01；taiki-senzai#02	読めない軸がある	
+b1-259	taiki-senzai	taiki-senzai#01；taiki-senzai#02	読めない軸がある	定義の行で値は無い。shurui は値の行（b1-258）で決まる
+b1-260	taiki-senzai	taiki-senzai#01	読めない軸がある	
+c04360	taiki-tochu	taiki-tochu#01	読めない軸がある	
+c04594	taiki-tochu	taiki-tochu#00	決められない	何の数か字が無い（6名だけ）
+c10806	taino-kurikoshi	taino-kurikoshi#00	決められない	何の数か字が無い（令和5年度／236万9,147円／9.3パーセントだけ）
+c11199	taino-kurikoshi	taino-kurikoshi#04	そろう	町税の滞納繰越分か歳入全体かの字は無い。一般会計の決算の型で入れた
+c12939	taino-kurikoshi	taino-kurikoshi#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13467	taino-kurikoshi	taino-kurikoshi#00	決められない	何の数か字が無い（1億5千554万円だけ）
+c13479	taino-kurikoshi	taino-kurikoshi#00	決められない	何の数か字が無い（1億4千850万円だけ）
+c13484	taino-kurikoshi	taino-kurikoshi#00	決められない	何の数か字が無い（約900万円の増だけ）
+c13496	taino-kurikoshi	taino-kurikoshi#03	読めない軸がある	型に疑い：shurui が「実績」だが、同じ値の b2-269 は「決算」（調定額）
+b2-269	taino-kurikoshi	taino-kurikoshi#03	読めない軸がある	
+b2-270	taino-kurikoshi	taino-kurikoshi#04	そろう	
+b2-271	taino-kurikoshi	taino-kurikoshi#01；taino-kurikoshi#02；taino-kurikoshi#99	読めない軸がある	調定額のほかに、町税収納率（滞納繰越分）の基準値・目標が並ぶ。収納率は1行だけ
+c13229	taishin-choyu	taishin-choyu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+b3-275	taishin-choyu	taishin-choyu#01；taishin-choyu#02；taishin-choyu#99	そろう	ほかに、施設区分ごとの耐震化率（防災上重要な施設、計、町営住宅を含む合計）と棟数が並ぶ
+c12134	taishin-ka	taishin-ka#01	読めない軸がある	前後の文なし。年と地域の字が無い
+c12495	taishin-ka	taishin-ka#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12521	taishin-ka	taishin-ka#00	決められない	何の数か字が無い（H27には／68.7％／24.9％だけ）
+c12920	taishin-ka	taishin-ka#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13226	taishin-ka	taishin-ka#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13247	taishin-ka	taishin-ka#01	読めない軸がある	
+c13248	taishin-ka	taishin-ka#99	別の数	耐震改修の戸数
+b1-261	taishin-ka	taishin-ka#01	そろう	
+b1-262	taishin-ka	taishin-ka#02；taishin-ka#03	読めない軸がある	
+b1-263	taishin-ka	taishin-ka#01；taishin-ka#03；taishin-ka#99	そろう	ほかに、昭和56年以降の住宅の耐震化率などが並ぶ
+c12733	taishin-ka@soto	taishin-ka@soto#00	決められない	何の数か、どこの数か字が無い（基準・目標の字だけ）
+c12735	taishin-ka@soto	taishin-ka@soto#00	決められない	何の数か、どこの数か字が無い（基準・目標の字だけ）
+c12736	taishin-ka@soto	taishin-ka@soto#00	決められない	何の数か、どこの数か字が無い（基準・目標の字だけ）
+c12750	taishin-ka@soto	taishin-ka@soto#99	別の数	耐震性のない住宅の棟数
+c12752	taishin-ka@soto	taishin-ka@soto#01	読めない軸がある	どこの数か字が無い
+c12753	taishin-ka@soto	taishin-ka@soto#00	決められない	何の耐震化率か字が無い
+c12917	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12918	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13228	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（目標の字だけ。年間158戸も並ぶ）
+c13230	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13231	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13232	taishin-kensu	taishin-kensu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+b2-272	taishin-kensu	taishin-kensu#02；taishin-kensu#03；taishin-kensu#07；taishin-kensu#08	読めない軸がある	
+b2-273	taishin-kensu	taishin-kensu#01；taishin-kensu#03；taishin-kensu#04；taishin-kensu#05；taishin-kensu#06；taishin-kensu#08	読めない軸がある	
+c12496	taishin-tokutei	taishin-tokutei#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13227	taishin-tokutei	taishin-tokutei#00	決められない	何の数か字が無い（基準・目標の字だけ）
+b3-276	taishin-tokutei	taishin-tokutei#01；taishin-tokutei#02	読めない軸がある	
+b3-277	taishin-tokutei	taishin-tokutei#01；taishin-tokutei#02；taishin-tokutei#99	読めない軸がある	ほかに、118棟の耐震性あり・不十分の内訳（棟数）と国・県の目標が並ぶ
+c01904	takuchi	takuchi#01	読めない軸がある	
+c05057	takuchi	takuchi#03	読めない軸がある	
+c05259	takuchi	takuchi#00	決められない	何の数か字が無い（24区画だけ）
+c05260	takuchi	takuchi#04	読めない軸がある	
+c08406	takuchi	takuchi#99	別の数	宅地25区画が埋まった場合の人数の増の見込み
+c08677	takuchi	takuchi#02	読めない軸がある	型に疑い：shurui が「契約・取得・価格」だが、注では議員の計算の値
+c09661	takuchi	takuchi#01	読めない軸がある	
+c10294	takuchi	takuchi#03	読めない軸がある	時点の字は「現在」だけ
+c06120	tannendo-shushi	tannendo-shushi#01	読めない軸がある	
+b1-264	tannendo-shushi	tannendo-shushi#01；tannendo-shushi#02	読めない軸がある	kako の「増減」と「実数」が、どちらの数に当たるかの字は無い
+c00349	tashicho-seido	tashicho-seido#00	決められない	何の数か字が無い（7市だけ）
+c02883	tashicho-seido	tashicho-seido#01	読めない軸がある	
+c04220	tashicho-seido	tashicho-seido#00	決められない	何の数か字が無い（9自治体／2組合だけ）
+c09035	tashicho-seido	tashicho-seido#00	決められない	何の制度か字が無い（県内15市町だけ）
+c09413	tashicho-seido	tashicho-seido#02	読めない軸がある	
+c00172	tashicho-seido@soto	tashicho-seido@soto#00	決められない	何の数か字が無い（6件だけ）
+c01398	tashicho-seido@soto	tashicho-seido@soto#01	そろう	
+c04516	tashicho-seido@soto	tashicho-seido@soto#99	別の数	ほかの市町のドローンの助成制度の補助の率と上限の額
+c05408	tashicho-seido@soto	tashicho-seido@soto#00	決められない	何の数か字が無い（2市だけ）
+c07321	tashicho-seido@soto	tashicho-seido@soto#02	読めない軸がある	
+c00302	tochi-riyo	tochi-riyo#01；tochi-riyo#02；tochi-riyo#03	読めない軸がある	
+c00909	tochi-riyo	tochi-riyo#99	別の数	民間の宅地造成の団地の数と面積
+c03338	tochi-riyo	tochi-riyo#13	読めない軸がある	
+c03339	tochi-riyo	tochi-riyo#12	読めない軸がある	件数（2件）も並ぶ
+c03742	tochi-riyo	tochi-riyo#05；tochi-riyo#06	読めない軸がある	市街化区域の面積（695ヘクタール）も並ぶ（型が「実績」で、02 には入れていない）
+c03743	tochi-riyo	tochi-riyo#07	読めない軸がある	
+c12395	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12397	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12398	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12399	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12400	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12401	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12402	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12403	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12404	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12405	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12406	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12407	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12408	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12409	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12410	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c12911	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c13164	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（基準・目標の字だけ）
+c13300	tochi-riyo	tochi-riyo#00	決められない	何の面積か字が無い（338.9ha／市街化区域の48.8%だけ）
+b2-274	tochi-riyo	tochi-riyo#08	読めない軸がある	
+b2-275	tochi-riyo	tochi-riyo#02；tochi-riyo#03；tochi-riyo#04	そろう	
+b2-276	tochi-riyo	tochi-riyo#09；tochi-riyo#10；tochi-riyo#11	読めない軸がある	用途地域の面積の表もある（型が「実績・目標」で 04 の「定め」と違うため入れていない）。割合の値もあるが、どの数の割合かの字は確かめていない
+b2-277	tochi-riyo	tochi-riyo#02；tochi-riyo#03；tochi-riyo#04	読めない軸がある	
+b2-278	tochi-riyo	tochi-riyo#02；tochi-riyo#03；tochi-riyo#04	読めない軸がある	
+c01144	tohyoritsu	tohyoritsu#02	読めない軸がある	どの選挙かの字が無い
+c01145	tohyoritsu	tohyoritsu#02	読めない軸がある	投票率のほかに、19歳の有権者数・投票者数が並ぶ
+c01987	tohyoritsu	tohyoritsu#01	読めない軸がある	
+c03689	tohyoritsu	tohyoritsu#03	読めない軸がある	
+c04871	tohyoritsu	tohyoritsu#01	読めない軸がある	
+c04872	tohyoritsu	tohyoritsu#04	読めない軸がある	
+c12952	tohyoritsu	tohyoritsu#05	読めない軸がある	前後の文なし
+c13085	tohyoritsu	tohyoritsu#05	読めない軸がある	前後の文なし
+c08525	tokubetsu-kofuzei	tokubetsu-kofuzei#02；tokubetsu-kofuzei#04	読めない軸がある	例年の額と一昨年の額が並ぶ。どちらが実績・見込みに当たるかは型による
+b3-278	tokubetsu-kofuzei	tokubetsu-kofuzei#03	読めない軸がある	今回補正額（増減）も並ぶ
+b3-279	tokubetsu-kofuzei	tokubetsu-kofuzei#01；tokubetsu-kofuzei#99	読めない軸がある	決算額のほかに、構成比が並ぶ。構成比は1行だけ
+c12725	tokushu-shussei	tokushu-shussei#03	読めない軸がある	目標か推計か字が無い。前後の文なし
+b1-265	tokushu-shussei	tokushu-shussei#01；tokushu-shussei#02	読めない軸がある	人口推計の仮定（2030年に1.80）も同じファイルにある
+b1-266	tokushu-shussei	tokushu-shussei#03	読めない軸がある	
+b1-267	tokushu-shussei	tokushu-shussei#03	読めない軸がある	
+b1-268	tokushu-shussei	tokushu-shussei#03	読めない軸がある	
+c07329	tokushu-shussei@soto	tokushu-shussei@soto#01；tokushu-shussei@soto#02	読めない軸がある	
+b2-279	tokushu-shussei@soto	tokushu-shussei@soto#03；tokushu-shussei@soto#04；tokushu-shussei@soto#05	読めない軸がある	日野町の値だけで、全国・県の値は無い
+c09167	tokuyo	tokuyo#00	決められない	何の数か字が無い（10床だけ）
+c09168	tokuyo	tokuyo#00	決められない	何の数か字が無い（30床だけ）
+c09170	tokuyo	tokuyo#00	決められない	何の数か字が無い（10床だけ）
+c09627	toshi-keihi	toshi-keihi#04	読めない軸がある	
+b3-280	toshi-keihi	toshi-keihi#01；toshi-keihi#02；toshi-keihi#03	読めない軸がある	
+b3-281	toshi-keihi	toshi-keihi#01；toshi-keihi#02；toshi-keihi#03	読めない軸がある	目的別の表の、款ごとの普通建設事業費の列もある
+c00113	tosho-gaku	tosho-gaku#00	決められない	何の事業か字が無い（新年度 250万円だけ）
+c00649	tosho-gaku	tosho-gaku#02	そろう	
+c00998	tosho-gaku	tosho-gaku#99	別の数	町営バスの更新の台数（額ではない）
+c01189	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c02619	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c03535	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c04139	tosho-gaku	tosho-gaku#02	読めない軸がある	予算のほかに、想定の件数（10件分）が並ぶ
+c04617	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c04994	tosho-gaku	tosho-gaku#00	決められない	何の事業か字が無い（令和5年度 60万円だけ）
+c05252	tosho-gaku	tosho-gaku#02	読めない軸がある	予算のほかに、対象の人数（5人程度）が並ぶ
+c05751	tosho-gaku	tosho-gaku#01	読めない軸がある	
+c06472	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（23地区だけ）
+c06648	tosho-gaku	tosho-gaku#02	読めない軸がある	予算の字が無い。内訳の額と集落の数も並ぶ
+c07547	tosho-gaku	tosho-gaku#99	別の数	予算の算定で仮定した、定員に対する入所の割合
+c07555	tosho-gaku	tosho-gaku#06	そろう	
+c07557	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（2,400万円の減だけ）
+c07623	tosho-gaku	tosho-gaku#07	そろう	
+c07642	tosho-gaku	tosho-gaku#07	そろう	
+c07647	tosho-gaku	tosho-gaku#00	決められない	値の字に数が無い
+c08157	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（300万円だけ）
+c08235	tosho-gaku	tosho-gaku#04	読めない軸がある	何の事業か字が無い。2名分の額も並ぶ
+c08294	tosho-gaku	tosho-gaku#02	そろう	
+c08295	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（200万円だけ）
+c08485	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（200万円だけ）
+c08682	tosho-gaku	tosho-gaku#05	読めない軸がある	
+c08720	tosho-gaku	tosho-gaku#03	そろう	
+c08733	tosho-gaku	tosho-gaku#00	決められない	何の事業か字が無い（100万円だけ）
+c08750	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（15万6,000円だけ）
+c08768	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c08769	tosho-gaku	tosho-gaku#07	読めない軸がある	事業の額のうちの、養豚農家の補助金の割り当て
+c08991	tosho-gaku	tosho-gaku#04	読めない軸がある	見込みの件数（12カ月分）も並ぶ
+c08993	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c09026	tosho-gaku	tosho-gaku#07	読めない軸がある	会計の名前の字が無い
+c09048	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（8,000万円だけ）
+c09087	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（300万円だけ）
+c09654	tosho-gaku	tosho-gaku#00	決められない	何の事業か字が無い（1団体5万円だけ）
+c09658	tosho-gaku	tosho-gaku#02	そろう	
+c09732	tosho-gaku	tosho-gaku#01	そろう	
+c09980	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（10万4,000円だけ）
+c09993	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c10302	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（1万円だけ）
+c10653	tosho-gaku	tosho-gaku#07	そろう	
+c10664	tosho-gaku	tosho-gaku#02；tosho-gaku#04	読めない軸がある	
+c10665	tosho-gaku	tosho-gaku#99	別の数	子育て応援の事業の対象の人数（額ではない）
+c10986	tosho-gaku	tosho-gaku#08	読めない軸がある	
+c11015	tosho-gaku	tosho-gaku#99	別の数	介護保険特別会計の予算の総額（事業の額ではない）
+c11100	tosho-gaku	tosho-gaku#02；tosho-gaku#04	読めない軸がある	
+c11104	tosho-gaku	tosho-gaku#02	読めない軸がある	
+c11119	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（7年度 835万円だけ）
+c11121	tosho-gaku	tosho-gaku#02	読めない軸がある	何の事業か前後の文から読みにくい
+c11450	tosho-gaku	tosho-gaku#99	別の数	病児保育の予算の算定の1人当たりの額（値の字が切れている）
+c11457	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（130万円だけ）
+c11461	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（1,250万円だけ）
+c11514	tosho-gaku	tosho-gaku#00	決められない	何の数か字が無い（52.9パーセントだけ）
+b1-269	tosho-gaku	tosho-gaku#01	そろう	単位の字はこの行に無い
+b1-270	tosho-gaku	tosho-gaku#01	そろう	当初予算の額かの字は附表の名に無い
+b1-271	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+b1-272	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+b1-273	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+b1-274	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+b1-275	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+b1-276	tosho-gaku	tosho-gaku#01	そろう	「当初予算」「千円」の字は JSON に無く、説明の文書にある
+c11043	tosho-sogaku	tosho-sogaku#00	決められない	何の数か字が無い（106億5,000万円だけ）
+b2-280	tosho-sogaku	tosho-sogaku#01	そろう	同じ年度の補正の回ごとに同じ当初予算額の行がある
+b2-281	tosho-sogaku	tosho-sogaku#01	そろう	
+b2-282	tosho-sogaku	tosho-sogaku#01	そろう	
+b2-283	tosho-sogaku	tosho-sogaku#01	そろう	
+b2-284	tosho-sogaku	tosho-sogaku#01	そろう	
+b2-285	tosho-sogaku	tosho-sogaku#01	そろう	
+b2-286	tosho-sogaku	tosho-sogaku#01	そろう	
+c02910	toshokan	toshokan#03	読めない軸がある	
+c02911	toshokan	toshokan#99	別の数	一般書の予約のうちインターネット予約の割合
+c12851	toshokan	toshokan#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12856	toshokan	toshokan#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13104	toshokan	toshokan#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13412	toshokan	toshokan#04	読めない軸がある	
+c13433	toshokan	toshokan#04	読めない軸がある	
+b3-282	toshokan	toshokan#01；toshokan#02	読めない軸がある	
+b3-283	toshokan	toshokan#99	別の数	図書館を利用（貸出）した町民の割合（来館者数・貸出冊数ではない）
+b3-284	toshokan	toshokan#05；toshokan#06；toshokan#99	読めない軸がある	ほかに、幼保・学校への貸出冊数（団体への貸出）が並ぶ
+c12691	toshokan-riyoritsu	toshokan-riyoritsu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12852	toshokan-riyoritsu	toshokan-riyoritsu#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13403	toshokan-riyoritsu	toshokan-riyoritsu#04	読めない軸がある	
+c13426	toshokan-riyoritsu	toshokan-riyoritsu#04	読めない軸がある	
+b1-277	toshokan-riyoritsu	toshokan-riyoritsu#01；toshokan-riyoritsu#02；toshokan-riyoritsu#03	そろう	
+b1-278	toshokan-riyoritsu	toshokan-riyoritsu#02；toshokan-riyoritsu#03	そろう	
+c02227	tsugaku	tsugaku#01	読めない軸がある	
+c04207	tsugaku	tsugaku#03	読めない軸がある	
+c04268	tsugaku	tsugaku#00	決められない	何の数か字が無い（178名だけ）
+c04667	tsugaku	tsugaku#00	決められない	何の数か字が無い（約150人だけ）
+c04668	tsugaku	tsugaku#00	決められない	何の数か字が無い（約4,000万円だけ）
+c04669	tsugaku	tsugaku#00	決められない	何の数か字が無い（150人だけ）
+c05001	tsugaku	tsugaku#00	決められない	何の数か字が無い（4キロ以上／2キロ以上だけ）
+c09433	tsugaku	tsugaku#02	読めない軸がある	
+c09969	tsugaku	tsugaku#00	決められない	何の数か字が無い（2キロ以上だけ）
+c10341	tsugaku	tsugaku#99	別の数	バス通学の費用の差の見込み（利用者の数ではない）
+c11698	tsugaku	tsugaku#99	別の数	必佐小学校の児童数と、うち湖南サンライズの児童の数
+c01853	tsugakuro-tenken	tsugakuro-tenken#01	読めない軸がある	
+c01870	tsugakuro-tenken	tsugakuro-tenken#01	読めない軸がある	
+c01941	tsugakuro-tenken	tsugakuro-tenken#02	読めない軸がある	時点の字は「今年」だけ
+c01946	tsugakuro-tenken	tsugakuro-tenken#00	決められない	何の数か字が無い（3カ所だけ）
+c01965	tsugakuro-tenken	tsugakuro-tenken#99	別の数	信号機のない国道の横断箇所の数（点検・対策の箇所ではない）
+c02583	tsugakuro-tenken	tsugakuro-tenken#00	決められない	何の数か字が無い（35カ所だけ）
+c02584	tsugakuro-tenken	tsugakuro-tenken#05	そろう	
+c02675	tsugakuro-tenken	tsugakuro-tenken#99	別の数	幼稚園・保育園のお散歩コースの安全対策の計画・発注の箇所数
+c04995	tsugakuro-tenken	tsugakuro-tenken#00	決められない	値の字に数が無い
+c05003	tsugakuro-tenken	tsugakuro-tenken#02；tsugakuro-tenken#03	そろう	
+c08904	tsugakuro-tenken	tsugakuro-tenken#00	決められない	何の数か字が無い（52カ所だけ）
+c09092	tsugakuro-tenken	tsugakuro-tenken#04	読めない軸がある	
+c09093	tsugakuro-tenken	tsugakuro-tenken#00	決められない	値の字が切れていて、何の数か字が無い
+c13311	tsugakuro-tenken	tsugakuro-tenken#00	決められない	何の数か字が無い（1回だけ）
+c00480	tsuitoshiki	tsuitoshiki#01	読めない軸がある	
+c00551	tsuitoshiki	tsuitoshiki#01	読めない軸がある	
+c00842	tsukin	tsukin#00	決められない	何の数か字が無い（56.4パーセントだけ）
+b2-287	tsukin	tsukin#01；tsukin#02；tsukin#99	読めない軸がある	ほかに、利用交通手段別の通勤者・通学者の割合が並ぶ
+b2-288	tsukin	tsukin#01；tsukin#02；tsukin#99	読めない軸がある	ほかに、昼夜間人口と昼夜間人口比率が並ぶ
+c07313	tsushin-kankyo	tsushin-kankyo#00	決められない	何の数か字が無い（40台だけ）
+c09219	tsushin-kankyo	tsushin-kankyo#99	別の数	家庭へのアンケートの回答の割合（接続環境の割合ではない）
+c01028	volunteer	volunteer#08	読めない軸がある	
+c01559	volunteer	volunteer#09	読めない軸がある	
+c04644	volunteer	volunteer#07	読めない軸がある	
+c12634	volunteer	volunteer#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12637	volunteer	volunteer#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12841	volunteer	volunteer#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c12888	volunteer	volunteer#00	決められない	何の数か字が無い（基準・目標の字だけ）
+c13094	volunteer	volunteer#00	決められない	何の数か字が無い（基準・目標の字だけ）
+b3-285	volunteer	volunteer#01；volunteer#02；volunteer#03；volunteer#04；volunteer#05；volunteer#06	そろう	ほかの指標（子育てボランティア・介護予防ボランティア）の基準値も並ぶ
+b3-286	volunteer	volunteer#04；volunteer#05；volunteer#06	読めない軸がある	介護予防ボランティア養成数の目標があるかは確かめていない
+b3-287	volunteer	volunteer#02；volunteer#03	読めない軸がある	
+c04796	volunteer@soto	volunteer@soto#01	読めない軸がある	
+c04342	yc-gakko@soto	yc-gakko@soto#01	そろう	
+c12394	yc-shuui	yc-shuui#00	決められない	何の割合か字が無い（就学前調査・小学生調査の割合だけ）
+c03588	yobo-kyusai	yobo-kyusai#00	決められない	何の数か字が無い（1件だけ）
+c03913	yobo-kyusai	yobo-kyusai#00	決められない	何の数か字が無い（2名／1名だけ）
+c04037	yobo-kyusai	yobo-kyusai#01	読めない軸がある	
+c11869	yobo-kyusai	yobo-kyusai#02	読めない軸がある	
+c02928	yobo-sesshu	yobo-sesshu#01	読めない軸がある	型に疑い：kako が「累計」と「割合・率」で、接種率は累計の数から出した率
+c03753	yobo-sesshu	yobo-sesshu#99	別の数	医療機関での新型コロナワクチンの接種の回数（予定）
+c08842	yobo-sesshu	yobo-sesshu#99	別の数	17年間の対象の年代の人数（接種率ではない）
+c08843	yobo-sesshu	yobo-sesshu#99	別の数	今年の接種の対象の人数の見込み（接種率ではない）
+c08844	yobo-sesshu	yobo-sesshu#00	決められない	何の数か字が無い（80パーセントだけ）
+c00044	yoron	yoron#01	読めない軸がある	
+c02357	yoshiensha	yoshiensha#00	決められない	何の数か字が無い（600名余だけ）
+c02514	yoshiensha	yoshiensha#01	読めない軸がある	
+c04339	young-carer@soto	young-carer@soto#00	決められない	何の割合か字が無い（49.8パーセントだけ）
+c04343	young-carer@soto	young-carer@soto#00	決められない	何の数か字が無い（6.5パーセントだけ）
+c06640	yuki-nogyo	yuki-nogyo#00	決められない	前後の文に値の字が無く、何の数か決められない
+b1-279	yuki-nogyo	yuki-nogyo#99	別の数	環境保全型農業直接支援対策事業の概算事業費（取組の面積ではない）
+b1-280	yuki-nogyo	yuki-nogyo#99	別の数	環境保全型農業直接支払で町が認定した計画の件数（取組の面積ではない）
+b2-289	yuki-nogyo@soto	yuki-nogyo@soto#99	別の数	環境保全型農業直接支援対策事業の概算事業費（町の額。取組の面積ではない）
+b2-290	yuki-nogyo@soto	yuki-nogyo@soto#99	別の数	環境保全型農業直接支払で町が認定した計画の件数と実施主体（取組の面積ではない）
+c09039	zaimu-shorui	zaimu-shorui#00	決められない	何の数か字が無い（45パーセントだけ）
+c09042	zaimu-shorui	zaimu-shorui#00	決められない	何の数か字が無い（45パーセントだけ）
+c13519	zaimu-shorui	zaimu-shorui#09	読めない軸がある	型に疑い：shurui が「試算・計算の値」だが、財務書類の額の前年度比
+b3-288	zaimu-shorui	zaimu-shorui#04；zaimu-shorui#05；zaimu-shorui#06	読めない軸がある	型に疑い：kako に「割合・率」が無いが、減価償却率を含む。固定資産台帳の和との照合も並ぶ
+b3-289	zaimu-shorui	zaimu-shorui#07；zaimu-shorui#08	そろう	
+b3-290	zaimu-shorui	zaimu-shorui#01；zaimu-shorui#02；zaimu-shorui#03	そろう	
+b3-291	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-292	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-293	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-294	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-295	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-296	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-297	zaimu-shorui	zaimu-shorui#01	そろう	
+b3-298	zaimu-shorui	zaimu-shorui#01	そろう	
+c09986	zaisei-mitoshi	zaisei-mitoshi#00	決められない	値の字が年度だけで、何の数か字が無い

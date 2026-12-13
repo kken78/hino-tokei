@@ -68,6 +68,9 @@ for fn in ("hatsugen", "basho", "komoku"):
         for j in kt:
             if any(v not in kt[j] and v != "そのほか" for v in r[j].split("；")): bad.append((fn, r["id"], j, r[j]))
 chk(f"基準の型（{nk}行）の値が型の表にある", bad)
+# 枝：行と枝の対応の枝が、枝の表にある
+ed = {r["eda"] for r in rd("teigi/eda.tsv")}; ge = rd("data/kata/gyo-eda.tsv")
+chk(f"行と枝の対応（{len(ge)}組）の枝が枝の表にある", [(r["id"], r["eda"]) for r in ge if r["eda"] not in ed])
 # 画像からの読みの表：出典が台帳にあり、2回の読みが書かれている
 gz = rd("teigi/yomi-gazo.tsv")
 chk("画像からの読みの表", [r["shiryo"] for r in gz if r["shiryo"] not in sid or not r["yomi1"] or not r["yomi2"] or not r["hiduke"]])
