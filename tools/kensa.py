@@ -108,7 +108,7 @@ if os.path.exists(os.path.join(ROOT, p2)):
 p3 = "kakunin/kokusei-yomi2.tsv"
 if os.path.exists(os.path.join(ROOT, p3)):
     NANI = {"sosu": "jinko-kokusei", "15miman": "jinko-kokusei-15miman", "15-64": "jinko-kokusei-15-64", "65ijo": "jinko-kokusei-65ijo"}
-    mine = {(r["suji"], r["chiiki"], r["nen"]): r["atai"] for r in atai if r["_tori"] == "kokusei" and r["atai"]}
+    mine = {(r["suji"], r["chiiki"], r["nen"]): r["atai"] for r in atai if r["_tori"] == "kokusei" and r["atai"] and "-wariai" not in r["suji"]}  # 年齢別割合は下の別のファイルで照合する
     bad = []; n = 0; yon = set()
     for y in rd(p3):
         if y["nani"] not in NANI: continue
@@ -152,6 +152,21 @@ for t_ in sorted(tid):
     chk(f"{t_} の読み直し（{len(ys)}行）と数値の表の数値が同じ", bad)
     print(f"{t_} で読み直しがまだ無い数値の表の行（止めない）：{len(mine) - len(yon)}")
     if hyoji: print(f"{t_} で、数値の表は表示の字、読み直しはセルの中の字だった行（止めない）：{len(hyoji)}")
+# 国勢調査の年齢別割合の読み直し（kakunin/kokusei-wariai-yomi2.tsv。決まった形。SCHEMA.md 2.5）。
+# kokusei-yomi2.tsv は列の形が違うので、別のファイルにした。読み手は画面に表示される字を書いている
+p4 = "kakunin/kokusei-wariai-yomi2.tsv"
+wr = {(r["suji"], r["chiiki"], r["jiten"]): r for r in atai if r["_tori"] == "kokusei" and "-wariai" in r["suji"]}
+if os.path.exists(os.path.join(ROOT, p4)):
+    ys = rd(p4); bad = []; yon = set()
+    for y in ys:
+        k = (y["suji"], y["chiiki"], y["jiten"]); m = wr.get(k)
+        if m is None: bad.append(("数値の表の割合の行に無い", k)); continue
+        yon.add(k)
+        if y["jotai"] != "数値がある" or y["atai"] != m["atai"]: bad.append((k, m["atai"], y["atai"], y["jotai"]))
+    chk(f"国勢調査の年齢別割合の読み直し（{len(ys)}行）と数値の表の数値が同じ（字が同じ）", bad)
+    print(f"国勢調査の年齢別割合で読み直しがまだ無い数値の表の行（止めない）：{len(wr) - len(yon)}")
+else:
+    print(f"国勢調査の年齢別割合：読み直しがまだ無い（止めない）。数値の表の行 {len(wr)}")
 # 止めずに出す：数値の表と計算した数値の表で、同じ項目・地域・時点の数値が違う所
 d = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["atai"]}
 chigai = [((r["suji"], r["chiiki"], r["jiten"]), d[(r["suji"], r["chiiki"], r["jiten"])], r["atai"]) for r in keisan if r["atai"] and d.get((r["suji"], r["chiiki"], r["jiten"]), r["atai"]) != r["atai"]]
