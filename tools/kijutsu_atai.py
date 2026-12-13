@@ -6,7 +6,13 @@
       shichomin-keizai-shogo.tsv、kokusei-keikaku.tsv）の行の全部を、対応の表 taio/kijutsu-atai.tsv か、
       まだ対応にできていない行の表 kakunin/kijutsu-atai-mada.tsv の、どちらか1つに書く。
       会議録の発言を相手にした行（調査の材料 gyo2.tsv の行の番号を相手にした行）は、SCHEMA.md 9.5 のとおり、
-      発言の字で会議録の段落を探し、段落が1つに決まる行だけを対応の表に入れる
+      発言の字で会議録の段落を探し、段落が1つに決まる行だけを対応の表に入れる。
+      図の中の数値と文字の無いページの数値の行（9.3 の「ページに文字が無い」「数値の字がページの本文に無い」の行）は、
+      SCHEMA.md 9.6 のとおり、taio/yomi-kijutsu-atai/ の yomi-a.tsv と yomi-b.tsv（生成AIが画像を2回読んだ結果）が
+      あるときだけ、2回の字が同じで、照合の結果の表の数値の字の候補と同じ行を対応の表に入れる。
+  python3 -I -B tools/kijutsu_atai.py --gazo-kouho
+      図の中の数値と文字の無いページの数値の行を、読み手に渡す表 taio/yomi-kijutsu-atai/in.tsv（列 n、kijutsu、zu、toki）
+      に書く。行の並びは、まだ対応にできていない行の表の並びのまま。計画ライブラリの値と統計の数値は書かない
       （--out を指定すると、そのフォルダの下の同じ場所に書く）。
 
 入力の clone の場所は tools/nyuryoku.py の説明のとおり（環境変数）。clone が無いときは、何もせずに、要る物を示して
@@ -38,6 +44,12 @@ TAIO = os.path.join("taio", "kijutsu-atai.tsv")
 MADA = os.path.join("kakunin", "kijutsu-atai-mada.tsv")
 TAIO_RETSU = ["kijutsu", "ji", "inyo", "toki", "suji", "chiiki", "jiten", "atai", "kekka", "chu", "moto", "nyuryoku", "sha"]
 MADA_RETSU = ["moto", "kijutsu", "atai_ji", "riyu", "chu"]
+# 図の中の数値と文字の無いページの数値の、画像の読み取り（SCHEMA.md 9.6）
+GAZO = os.path.join("taio", "yomi-kijutsu-atai")
+GAZO_IN_RETSU = ["n", "kijutsu", "zu", "toki"]
+GAZO_YOMI_RETSU = ["n", "ji", "chu"]
+GAZO_HIDUKE = "2026-12-14"   # 2回の読み取りの日。対応の表の chu に書く（--hiduke で変えられる）
+GAZO_NAI = ("無い", "読めない")
 INYO_ZENGO = 30   # 引用の字の、ji の前と後の字数
 HINO = "日野町"
 
@@ -51,7 +63,9 @@ R_PAGE_NASHI = "資料とページの字が無い"
 R_MOJI = "ページに文字が無い"
 R_HONBUN = "数値の字がページの本文に無い"
 R_ATAI = "数値の表の行が1つに決まらない（統計の側の値が無い行を含む）"
-RIYU = [R_SP_FUKU, R_SP_NASHI, R_HOKA, R_AITE, R_HANI, R_PAGE_NASHI, R_MOJI, R_HONBUN, R_ATAI]
+R_GAZO_FUICCHI = "2回の読み取りが一致しない（どちらかが「無い」「読めない」の行を含む）"   # SCHEMA.md 9.6
+R_GAZO_CHIGAU = "読み取った字が計画ライブラリの値と違う"
+RIYU = [R_SP_FUKU, R_SP_NASHI, R_HOKA, R_AITE, R_HANI, R_PAGE_NASHI, R_MOJI, R_HONBUN, R_GAZO_FUICCHI, R_GAZO_CHIGAU, R_ATAI]
 # 会議録の発言を相手にした行の、発言の字の列（SCHEMA.md 9.5 の1）
 HATSUGEN_RETSU = {"furusato-shogo.tsv": "ji", "noka-shogo.tsv": "keiretsu", "kome-shogo.tsv": "aite", "jinko-dotai-shogo.tsv": "sono_atai"}
 # 発言ではないもの（会議録の情報と目次。SCHEMA.md 8.3。tools/kijutsu_tokei.py と同じ字）
@@ -433,9 +447,59 @@ def hatsugen(name, d, r, moto, v, DR, DD, H, L, taio, mada, hiku_chigau, ji_ari_
                      atai=x["atai"], kekka=r[d["kekka"]], chu=chu, moto=moto, nyuryoku=N.HS, sha=L[N.HS]["sha"]))
 
 
+RE_ZU = re.compile(r"（(chart|table|kpi_grid)「([^」]*)」")
+
+
+def zu_ji(name, r, moto):
+    """読み手に渡す、図や表の名前と系列の字（SCHEMA.md 9.6 の3）。照合の結果の表の、場所の字の中の図か表の種類と題、
+    系列（表は行の見出し）の字だけを使う。計画の JSON のブロックの番号と、値の字は入れない。"""
+    if name == "kokusei-keikaku.tsv":
+        m = RE_ZU.search(r["keikaku"])
+        if not m:
+            raise Tomaru(f"{moto}：図や表の種類と題を取り出せない：{r['keikaku']}")
+        shu, dai = m.groups()
+    elif name == "noka-shogo.tsv":
+        if "（表 " not in r["basho"]:
+            raise Tomaru(f"{moto}：図や表の種類を取り出せない：{r['basho']}")
+        shu, dai = "table", ""
+    else:
+        raise Tomaru(f"{moto}：{name} の行の図や表の名前の作り方が決まっていない")
+    kei = r["keiretsu"].strip()
+    if shu == "chart":
+        return f"図「{dai}」の系列「{kei}」" if dai else f"図（題の字が無い）の系列「{kei}」"
+    if shu == "table":
+        return (f"表「{dai}」" if dai else "表（題の字が無い）") + f"の行の見出し「{kei}」"
+    raise Tomaru(f"{moto}：図や表の種類が chart・table でない（{shu}）")
+
+
+def gazo_yomu(gd):
+    """yomi-a.tsv と yomi-b.tsv を読む。両方あれば ({n: ji}, {n: ji})、どちらも無ければ None。片方だけなら止める。"""
+    ps = [os.path.join(gd, f"yomi-{k}.tsv") for k in "ab"]
+    ari = [os.path.exists(x) for x in ps]
+    if not any(ari):
+        return None
+    if not all(ari):
+        raise Tomaru(f"{gd} に yomi-a.tsv と yomi-b.tsv の片方しか無い")
+    out = []
+    for x in ps:
+        with open(x, encoding="utf-8") as f:
+            h = f.readline().rstrip("\n").split("\t")
+        if h != GAZO_YOMI_RETSU:
+            raise Tomaru(f"{x} の列が {GAZO_YOMI_RETSU} でない")
+        d = {}
+        for y in rd(x):
+            if y["n"] in d:
+                raise Tomaru(f"{x} の n が重なる：{y['n']}")
+            d[y["n"]] = y["ji"]
+        out.append(d)
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=ROOT)
+    ap.add_argument("--gazo-kouho", action="store_true")
+    ap.add_argument("--hiduke", default=GAZO_HIDUKE)
     a = ap.parse_args(argv)
 
     nai = N.tarinai()
@@ -454,7 +518,10 @@ def main(argv=None):
     ji_ari_fuku = []
     kazu = Counter()
     hiku_chigau = []
+    gazo_in = []
+    gd = os.path.join(ROOT, GAZO)
     try:
+        YA = None if a.gazo_kouho else gazo_yomu(gd)
         for name, d in HYO.items():
             rs = rd(os.path.join(ROOT, "kakunin", name))
             for i, r in enumerate(rs, 2):
@@ -478,6 +545,25 @@ def main(argv=None):
                         riyu, shosai = R_MOJI, ""
                     elif sho is False:
                         riyu, shosai = R_HONBUN, "照合した字：" + "、".join(kouho(v))
+                    if sho is None or sho is False:
+                        n = str(len(gazo_in) + 1)
+                        gazo_in.append(dict(n=n, kijutsu=kid, zu=zu_ji(name, r, moto), toki=r[d["toki"]]))
+                        if YA is not None and n in YA[0] and n in YA[1]:
+                            ja, jb = (unicodedata.normalize("NFKC", y[n]).strip() for y in YA)
+                            if ja != jb or ja in GAZO_NAI or not ja:
+                                riyu, shosai = R_GAZO_FUICCHI, f"in.tsv の {n}。yomi-a「{YA[0][n]}」、yomi-b「{YA[1][n]}」"
+                            elif ja not in [unicodedata.normalize("NFKC", c) for c in kouho(v)]:
+                                riyu, shosai = R_GAZO_CHIGAU, f"in.tsv の {n}。読み取った字「{YA[0][n]}」、照合した字：" + "、".join(kouho(v))
+                            else:
+                                x, why = atai_hiku(H, name, r)
+                                if x is None:
+                                    riyu, shosai = R_ATAI, why
+                                    if "が違う" in why:
+                                        hiku_chigau.append((moto, why))
+                                else:
+                                    riyu = None
+                                    sho = dict(ji=YA[0][n], inyo="", kazu=1,
+                                               chu=f"生成AIが画像を2回読んで一致（{a.hiduke}）")
                     else:
                         x, why = atai_hiku(H, name, r)
                         if x is None:
@@ -487,7 +573,7 @@ def main(argv=None):
                 if riyu:
                     mada.append(dict(moto=moto, kijutsu=kid, atai_ji=v, riyu=riyu, chu=shosai))
                     continue
-                chu = chu_ji(name, r)
+                chu = "。".join(c for c in (chu_ji(name, r), sho.get("chu", "")) if c)
                 if sho["kazu"] > 1:
                     chu = "。".join(c for c in (chu, f"ji が本文に {sho['kazu']} つある") if c)
                 nyu = N.SP if kid.startswith("pt:") else N.TD
@@ -498,6 +584,28 @@ def main(argv=None):
         print(f"止めた：{e}")
         sys.exit(1)
 
+    if a.gazo_kouho:
+        p = os.path.join(gd, "in.tsv")
+        kaku(p, GAZO_IN_RETSU, gazo_in)
+        print(f"{os.path.relpath(p, ROOT)}：{len(gazo_in)} 行")
+        for k, v in Counter(g["kijutsu"] for g in gazo_in).items():
+            print(f"  {k}：{v}")
+        dup = Counter((g["kijutsu"], g["zu"], g["toki"]) for g in gazo_in)
+        print(f"  記述・zu・toki が同じ行が2つ以上ある組：{sum(1 for v in dup.values() if v > 1)}")
+        for k, v in dup.items():
+            if v > 1:
+                print(f"    {v} 行：{k}")
+        return 0
+    if YA is not None:
+        p = os.path.join(gd, "in.tsv")
+        inn = rd(p) if os.path.exists(p) else None
+        if inn is None or [tuple(r[c] for c in GAZO_IN_RETSU) for r in inn] != [tuple(g[c] for c in GAZO_IN_RETSU) for g in gazo_in]:
+            print(f"止めた：{p} が、いまの表から作り直した行と違う（--gazo-kouho で作り直し、読み直す）")
+            sys.exit(1)
+        hoka = sorted({n for y in YA for n in y if not any(g["n"] == n for g in gazo_in)})
+        if hoka:
+            print(f"止めた：yomi-a.tsv・yomi-b.tsv に、in.tsv に無い n がある：{hoka[:10]}")
+            sys.exit(1)
     zen = sum(kazu.values())
     if len(taio) + len(mada) != zen:
         print(f"止めた：対応の表 {len(taio)} 行とまだの表 {len(mada)} 行の合計が、照合の結果の表の行 {zen} と違う")
@@ -511,7 +619,7 @@ def main(argv=None):
     print("  もとの表ごと：" + "、".join(f"{k} {sum(1 for t in taio if t['moto'].split(':')[0] == 'kakunin/' + k)}" for k in HYO))
     for k, v in Counter(t["kekka"] for t in taio).most_common():
         print(f"  kekka「{k}」：{v}")
-    print(f"  inyo が空の行（ji が本文に2つ以上）：{sum(1 for t in taio if not t['inyo'])}")
+    print(f"  inyo が空の行（ji が本文に2つ以上）：{sum(1 for t in taio if not t['inyo'] and '生成AIが画像を2回読んで一致' not in t['chu'])}")
     sp = [t for t in taio if t["kijutsu"].startswith("sp:")]
     print(f"  会議録の発言の行：{len(sp)}（ji が空 {sum(1 for t in sp if not t['ji'])}。もとの表ごとに、"
           + "、".join(f"{k} {sum(1 for t in sp if t['moto'].split(':')[0] == 'kakunin/' + k)}" for k in HATSUGEN_RETSU) + "）")
@@ -526,6 +634,12 @@ def main(argv=None):
             print(f"  {k}：{c[k]}（" + "、".join(f"{h} {sum(1 for m in mada if m['riyu'] == k and m['moto'].split(':')[0] == 'kakunin/' + h)}"
                                               for h in HYO if any(m["riyu"] == k and m["moto"].split(":")[0] == "kakunin/" + h for m in mada)) + "）")
     print(f"  記述の ID にできた行：{sum(1 for m in mada if m['kijutsu'])}")
+    if YA is None:
+        print(f"画像の読み取り（{GAZO}/yomi-a.tsv・yomi-b.tsv）：まだ無い（対象の行 {len(gazo_in)}）")
+    else:
+        sumi = sum(1 for g in gazo_in if g["n"] in YA[0] and g["n"] in YA[1])
+        print(f"画像の読み取り：対象の行 {len(gazo_in)}、2回の読み取りが済んだ行 {sumi}、対応の表に入れた行 "
+              f"{sum(1 for t in taio if '生成AIが画像を2回読んで一致' in t['chu'])}")
     print(f"数値の表の行を引けたが、照合の結果の表の統計の側の値と違った行：{len(hiku_chigau)}")
     for m, w in hiku_chigau[:10]:
         print(f"  {m} {w}")
