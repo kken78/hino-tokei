@@ -62,7 +62,7 @@ def seireki(wa):  # 「令和７年度」「令和元（平成31）年度課税�
     k = 1 if m.group(2) == "元" else int(m.group(2))
     return {"平成": 1988, "令和": 2018}[m.group(1)] + k
 
-# ---- 6. 数の字。xlsx の中の字（<v>）を読む。整数はそのまま。小数は、Excel が数式バーに示すのと同じ15桁の字にする（ファイルの中の字は inyo に写す）
+# ---- 6. 数の字。xlsx の中の字（<v>）を読む。整数はそのまま。小数は、Excel が数式バーに示すのと同じ15桁の字にする（ファイルの中の字は数値の表の ran に写す）
 def fmt(raw):
     if raw is None: return ""
     s = str(raw)
@@ -127,7 +127,7 @@ def put(suji, chiiki, jiten, nendo, c, sid, basho, inyo, chu=""):
         jotai, v = "欄が空", ""
     elif isnum(c):
         jotai, v = "数値がある", fmt(txt(c))
-        if v != txt(c): chu = join([chu, "atai は、ファイルの中の字（inyo の数）を Excel が数式バーに示す15桁の字にしたもの"])
+        if v != txt(c): chu = join([chu, "atai は、ファイルの中の字（ran の数）を Excel が数式バーに示す15桁の字にしたもの"])
     else:
         jotai, v = "数値を示さない説明がある", ""
         inyo += f" 欄の字「{txt(c)}」"
@@ -308,7 +308,7 @@ def write(path, data):
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
 shurui.tsukeru(atai, shutten)
-write(os.path.join(OUT, "data", "atai", "furusato.tsv"), atai)
+write(os.path.join(OUT, "data", "atai", "furusato.tsv"), shurui.atai_retsu(atai))
 write(os.path.join(OUT, "data", "shutten", "furusato.tsv"), shutten)
 write(os.path.join(OUT, "kakunin", "furusato-han.tsv"), kekka_han)
 write(os.path.join(OUT, "kakunin", "furusato-hyo.tsv"), kekka_hyo)

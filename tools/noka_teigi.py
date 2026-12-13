@@ -1,4 +1,6 @@
 # 項目の案（teigi/komoku-noka.tsv）と取り込みの手順（teigi/torikomi-noka.tsv）を書く。
+# 項目の案の列は teigi/komoku.tsv と同じ。iikata と chui は空で書き、nani の中の資料での言い方と注意の字は、
+# teigi/komoku.tsv（手で持つ項目の表）で iikata と chui に移している。
 # 使い方：python3 -I tools/noka_teigi.py <teigi フォルダ>
 import sys, os, csv
 T = sys.argv[1]; os.makedirs(T, exist_ok=True)
@@ -17,8 +19,8 @@ K = [
 ]
 with open(os.path.join(T, "komoku-noka.tsv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE)
-    w.writerow(["id", "name", "nani", "tani", "toki", "chiiki", "kettei"])
-    for r in K: w.writerow(list(r) + ["案"])
+    w.writerow(["id", "name", "nani", "tani", "iikata", "toki", "chiiki", "chui", "kettei"])
+    for r in K: w.writerow([r[0], r[1], r[2], r[3], "", r[4], r[5], "", "案"])
 E = "https://www.e-stat.go.jp/stat-search/files?page=1&"
 page = "；".join([
     E + "toukei=00500209&tstat=000001032920&cycle=7&tclass1=000001234602&tclass2=000001245696&tclass3=000001245697&layout=datalist&tclass4val=0",

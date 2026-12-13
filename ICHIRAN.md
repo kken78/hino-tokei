@@ -39,7 +39,7 @@
 | furusato-ukeire-kensu | ふるさと納税の受入件数（現況調査） | 件 | furusato | 案 |
 | furusato-hiyo-gokei | ふるさと納税の募集に要した費用の合計（現況調査） | 円 | furusato | 案 |
 | furusato-hiyo-chotatsu | 返礼品（等）の調達に係る費用（現況調査） | 円 | furusato | 案 |
-| furusato-hiyo-wariai | 受入額に占める費用の割合の合計（現況調査） | 割合（1＝100％） | furusato | 案 |
+| furusato-hiyo-wariai | 受入額に占める費用の割合の合計（現況調査） |  | furusato | 案 |
 | furusato-kojo-shichoson | ふるさと納税に係る寄附金税額控除額（市町村民税） | 円 | furusato | 案 |
 | furusato-kojo-dofuken | ふるさと納税に係る寄附金税額控除額（道府県民税） | 円 | furusato | 案 |
 | furusato-kojo-ninzu | ふるさと納税に係る寄附金税額控除の人数（市町村民税の欄） | 人 | furusato | 案 |
@@ -75,9 +75,9 @@
 | kome-kakaku-shiga-nihonbare | 米の相対取引価格 滋賀 日本晴（年産の通年平均） | 円／玄米60kg | kome | 案 |
 | shussei-dotai | 人口動態統計の出生数（確定数、暦年） | 人 | jinko-dotai | 案 |
 | shussei-dotai-gaisu | 人口動態統計の出生数（月報年計（概数）、暦年） | 人 | jinko-dotai | 案 |
-| tokushu-shussei-dotai | 合計特殊出生率（人口動態統計・確定数、年ごと） | － | jinko-dotai | 案 |
-| tokushu-shussei-dotai-gaisu | 合計特殊出生率（月報年計（概数）、年ごと） | － | jinko-dotai | 案 |
-| tokushu-shussei-bayes | 合計特殊出生率（人口動態保健所・市区町村別統計、5年間、ベイズ推定値） | － | jinko-dotai | 案 |
-| tokushu-shussei-5nen | 合計特殊出生率（人口動態保健所・市区町村別統計、5年間、ベイズ推定でない値） | － | jinko-dotai | 案 |
+| tokushu-shussei-dotai | 合計特殊出生率（人口動態統計・確定数、年ごと） |  | jinko-dotai | 案 |
+| tokushu-shussei-dotai-gaisu | 合計特殊出生率（月報年計（概数）、年ごと） |  | jinko-dotai | 案 |
+| tokushu-shussei-bayes | 合計特殊出生率（人口動態保健所・市区町村別統計、5年間、ベイズ推定値） |  | jinko-dotai | 案 |
+| tokushu-shussei-5nen | 合計特殊出生率（人口動態保健所・市区町村別統計、5年間、ベイズ推定でない値） |  | jinko-dotai | 案 |
 | shibo-dotai | 人口動態統計の死亡数（確定数、暦年） | 人 | jinko-dotai | 案 |
 | shibo-dotai-gaisu | 人口動態統計の死亡数（月報年計（概数）、暦年） | 人 | jinko-dotai | 案 |

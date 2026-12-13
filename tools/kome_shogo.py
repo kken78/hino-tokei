@@ -6,10 +6,10 @@ ATAI, SASHI, ZAIRYO, REPOS, OUTP = sys.argv[1:6]
 def rd(p): return list(csv.DictReader(open(p, encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
 def kx(s): return "".join(unicodedata.normalize("NFKC", c) if 0x2F00 <= ord(c) <= 0x2FDF or 0x2E80 <= ord(c) <= 0x2EFF else c for c in s)
 atai = rd(ATAI)
-mine = {(r["suji"], r["chiiki"], r["nendo"]): r for r in atai}
+mine = {(r["suji"], r["chiiki"], r["nen"]): r for r in atai}
 out = []
-def row(komoku, chiiki, nendo, waga, aite, aite_basho, hantei, chu):
-    out.append(dict(komoku=komoku, chiiki=chiiki, nendo=nendo, waga=waga, aite=aite, aite_basho=aite_basho, hantei=hantei, chu=chu))
+def row(komoku, chiiki, nen, waga, aite, aite_basho, hantei, chu):
+    out.append(dict(komoku=komoku, chiiki=chiiki, nen=nen, waga=waga, aite=aite, aite_basho=aite_basho, hantei=hantei, chu=chu))
 
 # 1) 既存のリポジトリを指す表（sashi.tsv）
 s = [r for r in rd(SASHI) if r["komoku"] in ("kome", "kome@soto")]

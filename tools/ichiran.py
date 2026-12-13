@@ -12,7 +12,7 @@ for t in tori:
     k = rd(f"data/keisan/{t['id']}.tsv") if os.path.exists(os.path.join(ROOT, "data", "keisan", f"{t['id']}.tsv")) else []
     ks = sorted({r["suji"] for r in a + k})
     kettei = sum(1 for k in ks if komoku[k]["kettei"] != "案")
-    nen = sorted(int(r["nendo"]) for r in a + k if r["nendo"].isdigit())
+    nen = sorted(int(r["nen"]) for r in a + k if r["nen"].isdigit())
     chiiki = collections.Counter(r["chiiki"] for r in a + k)
     py = os.path.join(ROOT, "kakunin", f"{t['id']}-yomi2.tsv")
     yomi = len(rd(f"kakunin/{t['id']}-yomi2.tsv")) if os.path.exists(py) else 0

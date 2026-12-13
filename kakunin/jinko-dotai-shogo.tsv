@@ -1,4 +1,4 @@
-repo	path	doko	kijun	toshi	sono_atai	komoku	nendo	kono_atai	kekka	chu
+repo	path	doko	kijun	toshi	sono_atai	komoku	nen	kono_atai	kekka	chu
 hino-dashboard	data/hino_vital_stats.csv	行「平成26年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成26年	190	shussei-dotai	2014		照合する相手が無い	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
 hino-dashboard	data/hino_vital_stats.csv	行「平成26年」列「死亡数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成26年	242	shibo-dotai	2014		照合する相手が無い	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
 hino-dashboard	data/hino_vital_stats.csv	行「平成27年」列「出生数」	住民基本台帳（docs/koshin.md の表で出典は「住民課（住民基本台帳）」、周期「年次」）	平成27年	173	shussei-dotai	2015	167	違う	基準が違う数（住民基本台帳の数と人口動態統計の数）。docs/koshin.md の字による
