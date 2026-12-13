@@ -93,6 +93,25 @@ def main():
             if st != 200: rep["findings"]["torenai"].append({"torikomi": t["id"], "id": r["id"], "url": r["url"], "jotai": st})
             elif hashlib.sha256(b).hexdigest() != r["sha256"]:
                 rep["findings"]["sashikae"].append({"torikomi": t["id"], "id": r["id"], "url": r["url"], "daicho": r["sha256"], "ima": hashlib.sha256(b).hexdigest(), "bytes": len(b)})
+    # 掲載ページの字で見つける統計（teigi/watch-page.tsv）。ページの字（タグを除く）から、決まった形の字を全部拾い、知っている字（kichi）に無いものを新しい公表とする
+    import re, html
+    wp = rd("teigi/watch-page.tsv") if os.path.exists(os.path.join(ROOT, "teigi/watch-page.tsv")) else []
+    for w in wp:
+        st, b = get(w["page"])
+        if st != 200: kazu["shippai"] += 1; rep["memo"].append(f"{w['torikomi']}：掲載ページが取れない（{st}） {w['page']}"); continue
+        enc = "cp932" if re.search(rb"charset=[\"']?(shift_jis|sjis|x-sjis|windows-31j)", b[:3000], re.I) else "utf-8"
+        raw = b.decode(enc, "replace")
+        # miru が「html」のときは、ページのもとの字（リンク先など）を見る。「字」のときは、タグを除いた字を見る
+        txt = raw if w["miru"] == "html" else html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", raw, flags=re.S))))
+        mita = sorted({m.group(0) for m in re.finditer(w["seiki"], txt)})
+        if "--kichi" in sys.argv: print("KICHI", w["torikomi"], w["page"], "；".join(mita), sep="\t")
+        kichi = [k for k in w["kichi"].split("；") if k]
+        if not mita and w["zero"] == "よい": rep["memo"].append(f"{w['torikomi']}：掲載ページに、決まった形の字はまだ無い {w['page']}"); continue
+        if not mita: kazu["shippai"] += 1; rep["memo"].append(f"{w['torikomi']}：掲載ページに、決まった形の字が1つも無い（ページの形が変わった） {w['page']}"); continue
+        for m in mita:
+            if m not in kichi: rep["findings"]["atarashii"].append({"torikomi": w["torikomi"], "nani": m, "url": w["page"], "tsugi": w["tsugi"]})
+        rep["memo"].append(f"{w['torikomi']}：掲載ページの決まった形の字 {len(mita)}、うち知っている字 {sum(1 for m in mita if m in kichi)}")
+    rep["minai"] = [i for i in rep["minai"] if i not in {w["torikomi"] for w in wp}]
     rep["kazu"] = kazu
     f = rep["findings"]
     print(f"# 巡回の結果（{rep['kyo']}）\n")

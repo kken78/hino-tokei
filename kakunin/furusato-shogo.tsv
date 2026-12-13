@@ -1,0 +1,34 @@
+moto	basho	ji	toshi	aite_atai	aite_tani	komoku	kono_jiten	kono_atai	kono_tani	kekka	kijun	chu
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.51 行 shu=nendo	ふるさと応援寄附の返礼品額	令和3年度	2867	千円	furusato-hiyo-chotatsu	令和3年度	2866169	円	千円未満の違い	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）831
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.59 行 shu=nendo	ふるさと応援寄附の寄附者数	令和3年度	348	人	furusato-ukeire-kensu	令和３年度	348	件	同じ	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r4-senryaku-kensho p.51 行 shu=nendo	ふるさと応援寄附の返礼品額	令和4年度	7512	千円	furusato-hiyo-chotatsu	令和４年度	6385215	円	違う	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）1126785
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r4-senryaku-kensho p.59 行 shu=nendo	ふるさと応援寄附の寄附者数	令和4年度	731	人	furusato-ukeire-kensu	令和４年度	841	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r5-senryaku-kensho p.51 行 shu=nendo	ふるさと応援寄附の返礼品額	令和5年度	14609	千円	furusato-hiyo-chotatsu	令和5年度	12931242	円	違う	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）1677758
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r5-senryaku-kensho p.59 行 shu=nendo	ふるさと応援寄附の寄附者数	令和5年度	1537	人	furusato-ukeire-kensu	令和５年度	1951	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r6-senryaku-kensho p.70 行 shu=nendo	ふるさと応援寄附の返礼品額	令和6年度	16454	千円	furusato-hiyo-chotatsu	令和６年度	16453691	円	千円未満の違い	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）309
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r6-senryaku-kensho p.86 行 shu=nendo	ふるさと応援寄附の寄附者数	令和6年度	1760	人	furusato-ukeire-kensu	令和６年度	2320	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r7-senryaku-kensho p.70 行 shu=nendo	ふるさと応援寄附の返礼品額	令和7年度	31216	千円	furusato-hiyo-chotatsu	令和７年度	31216304	円	千円未満の違い	基準が違うかもしれない数（町の KPI の「返礼品額」と、調査の「返礼品（等）の調達に係る費用」。定義は確かめていない）	差（円）-304
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r7-senryaku-kensho p.86 行 shu=nendo	ふるさと応援寄附の寄附者数	令和7年度	2895	人	furusato-ukeire-kensu	令和７年度	5351	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.51 行 shu=kijun	ふるさと応援寄附の返礼品額	基準値【R2】	1489	千円	furusato-hiyo-chotatsu	令和２年度	1607747	円	違う	基準が違うかもしれない数（定義は確かめていない）	差（円）-118747
+hino-town-docs:data/struct/senryaku-kpi.tsv	hyoka-r3-senryaku-kensho p.59 行 shu=kijun	ふるさと応援寄附の寄附者数	基準値【R2】	197	人	furusato-ukeire-kensu	令和２年度	216	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+shiga-hino-plans:data/plans/senryaku2.json	tabs[3] blocks[20] targets（honpen p.20-21） base	ふるさと応援寄附の返礼品額	R2	1489	千円	furusato-hiyo-chotatsu	令和２年度	1607747	円	違う	基準が違うかもしれない数（定義は確かめていない）	差（円）-118747
+shiga-hino-plans:data/plans/senryaku2.json	tabs[3] blocks[26] targets（honpen p.23-24） base	ふるさと応援寄附の寄附者数	R2	197	人	furusato-ukeire-kensu	令和２年度	216	件	違う	基準が違う数（寄附者の人数と、受け入れた寄附の件数）	
+hino-town-docs:data/text/jigyo-sogo6koki-keikakuan-202611.txt	3452行（3448行に「ふるさと納税の寄附金額」）	ふるさと納税の寄附金額 （KPI） 122,337 千円（R7）→300,000 千円（R12）	R7	122337	千円	furusato-ukeire-gaku	令和７年度	125580.5	千円	違う	時点・範囲が違うかもしれない数（計画案の基準値と、調査の決算見込の受入額）	文字だけの資料（構造化の前）。差（円）-3243500.0
+hino-town-docs:data/text/kessan-r7-ikensho.txt	726〜727行	いわゆる“ふるさと納税”であるまちづくり応援寄附金 122,337,000 円の増が主な要因である。	令和7年度決算	122337000	円	furusato-ukeire-gaku	令和７年度	125580.5	千円	違う	時点・範囲が違う数（町の決算の寄附金と、調査の決算見込の受入額）。資料の字は「増」	文字だけの資料（構造化の前）。差（円）-3243500.0
+hino-town-docs:data/text/kessan-r3-ikensho.txt	1260行	ふるさと納税 30,194,000 円（皆増）をまちづくり応援基金に積み立てた	令和3年度決算	30194000	円	furusato-ukeire-gaku	令和３年度	30148	千円	違う	範囲が違う数（基金への積立の額と、調査の受入額）	文字だけの資料（構造化の前）。差（円）46000
+hino-town-docs:data/text/kessan-r3-ikensho.txt	1259行	返礼品等に係る ふるさと応援寄附事業 4,117,029 円（皆増）	令和3年度決算	4117029	円	furusato-hiyo-gokei	令和3年度	4091321	円	違う	範囲が違うかもしれない数（町の決算の事業費と、調査の募集に要した費用の合計）	文字だけの資料（構造化の前）。差（円）25708
+材料 gyo2.tsv c00464（furusato）	値の字	平成24年度が寄附件数10件で、寄附金額は753万円	2012	10	件	furusato-ukeire-kensu	平成24年度	10	件	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c00464（furusato）	値の字	平成24年度が寄附件数10件で、寄附金額は753万円	2012	7530000	円	furusato-ukeire-gaku	平成24年度	7530	千円	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c00464（furusato）	値の字	平成25年度が寄附件数９件で、寄附金額が349万5,000円	2013	9	件	furusato-ukeire-kensu	平成25年度	9	件	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c00464（furusato）	値の字	平成25年度が寄附件数９件で、寄附金額が349万5,000円	2013	3495000	円	furusato-ukeire-gaku	平成25年度	3495	千円	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c00473（furusato）	値の字	平成27年度は寄附件数14件で、寄附金額が435万5,000円	2015	14	件	furusato-ukeire-kensu	平成27年度	14	件	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c00473（furusato）	値の字	平成27年度は寄附件数14件で、寄附金額が435万5,000円	2015	4355000	円	furusato-ukeire-gaku	平成27年度	4355	千円	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c10110（furusato）	値の字	令和３年度は346件の約3,011万2,000円	2021	346	件	furusato-ukeire-kensu	令和３年度	348	件	違う	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c10110（furusato）	値の字	令和３年度は346件の約3,011万2,000円	2021	30112000	円	furusato-ukeire-gaku	令和３年度	30148	千円	違う	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）-36000
+材料 gyo2.tsv c04687（furusato）	値の字	346件／3,011万2,000円	2021	346	件	furusato-ukeire-kensu	令和３年度	348	件	違う	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c04687（furusato）	値の字	346件／3,011万2,000円	2021	30112000	円	furusato-ukeire-gaku	令和３年度	30148	千円	違う	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）-36000
+材料 gyo2.tsv c05097（furusato）	値の字	令和４年度につきましては841件の寄附で、寄附額が約3,500万円	2022	841	件	furusato-ukeire-kensu	令和４年度	841	件	同じ	発言された数	発言の字は万円の単位までのことがある（概数）。
+材料 gyo2.tsv c05097（furusato）	値の字	令和４年度につきましては841件の寄附で、寄附額が約3,500万円	2022	35000000	円	furusato-ukeire-gaku	令和４年度	35374	千円	違う	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）-374000
+材料 gyo2.tsv c10695（furusato-ryushutsu）	値の字	令和４年度決算では歳入が3,400万円	2022	34000000	円	furusato-ukeire-gaku	令和４年度	35374	千円	違う	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）-1374000
+材料 gyo2.tsv c10695（furusato-ryushutsu）	値の字	必要経費が1,200万	2022	12000000	円	furusato-hiyo-gokei	令和４年度	10564734	円	違う	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）1435266
+材料 gyo2.tsv c03120（furusato-ryushutsu）	値の字	令和元年度、日野町で他の自治体にふるさと納税された額は3,465万円	2020	34650000	円	furusato-kojo-kifukin	令和2年度課税	34654650	円	万円未満の違い	発言された数	発言の字は万円の単位までのことがある（概数）。差（円）-4650。照らしたのは令和2年度課税（令和元年中の寄附）の日野町の住民の寄附金額（市町村民税の欄）。発言の「令和元年度」が暦年の令和元年か年度かは確かめていない

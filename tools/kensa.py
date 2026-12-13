@@ -91,6 +91,30 @@ if os.path.exists(os.path.join(ROOT, p3)):
         if mine[k] != y["atai"]: bad.append((k, mine[k], y["atai"], y["hyo"]))
     chk(f"国勢調査の読み直し（照らした {n}行）と資料の値が同じ", bad)
     print(f"国勢調査で読み直しがまだ無い資料の値の行（止めない）：{len(mine) - len(yon)}")
+# 別の文脈での読み直し（決まった形のもの。kakunin/<統計>-yomi2.tsv で、列に ban・suji・chiiki・jiten・atai・jotai があるもの）
+def onaji(a, b):
+    a, b = a.replace(",", "").strip(), b.replace(",", "").strip()
+    if a == b: return True
+    try: return float(a) == float(b)
+    except ValueError: return False
+for t_ in sorted(tid):
+    py = f"kakunin/{t_}-yomi2.tsv"
+    if not os.path.exists(os.path.join(ROOT, py)): 
+        if t_ not in ("kaigo-jokyo", "kokusei"): print(f"{t_}：読み直しがまだ無い（止めない）")
+        continue
+    ys = rd(py)
+    if "ban" not in ys[0]: continue
+    mine = {(r["suji"], r["chiiki"], r["jiten"]): r for r in atai if r["_tori"] == t_ and r["shurui"] == "資料の値"}
+    bad = []; yon = set()
+    for y in ys:
+        k = (y["suji"], y["chiiki"], y["jiten"]); m = mine.get(k)
+        if m is None: bad.append(("値の表に無い行", k)); continue
+        yon.add(k)
+        if m["atai"] == "":
+            if y["jotai"] == "数値がある": bad.append((k, "値の表は空", y["atai"]))
+        elif y["jotai"] != "数値がある" or not onaji(m["atai"], y["atai"]): bad.append((k, m["atai"], y["atai"], y["jotai"]))
+    chk(f"{t_} の読み直し（{len(ys)}行）と資料の値が同じ", bad)
+    print(f"{t_} で読み直しがまだ無い資料の値の行（止めない）：{len(mine) - len(yon)}")
 # 止めずに出す：資料の値とツールが割った値の違い
 d = {}
 for r in atai:
