@@ -57,6 +57,17 @@ sashi, shan = rd("teigi/sashi.tsv"), {r["repo"]: r["sha"] for r in rd("teigi/sas
 SH = {"同じ数", "基準が違う数", "文字だけ", "見つからない", "ファイルが無い"}
 chk("指す表", [(r["komoku"], r["path"]) for r in sashi if r["hantei"] not in SH or r["repo"] not in shan or not shan[r["repo"]].startswith(r["han"]) or not (r["komoku"] and r["name"] and r["path"] and r["kakunin"]) or (r["hantei"] in ("同じ数", "基準が違う数", "文字だけ") and (not r["ji"] or r["shogo"] not in ("そのまま", "康熙部首の字を直して一致")))])
 print(f"指す表（止めない）：{len(sashi)}行、項目 {len({r['komoku'] for r in sashi})}、「同じ数」の場所がある項目 {len({r['komoku'] for r in sashi if r['hantei'] == '同じ数'})}")
+# 基準の型：軸の値が型の表にある
+kt = collections.defaultdict(set) if False else {}
+for r in rd("teigi/kata.tsv"): kt.setdefault(r["jiku"], set()).add(r["atai"])
+bad = []; nk = 0
+for fn in ("hatsugen", "basho", "komoku"):
+    for r in rd(f"data/kata/{fn}.tsv"):
+        nk += 1
+        if r.get("jotai"): continue
+        for j in kt:
+            if any(v not in kt[j] and v != "そのほか" for v in r[j].split("；")): bad.append((fn, r["id"], j, r[j]))
+chk(f"基準の型（{nk}行）の値が型の表にある", bad)
 # 画像からの読みの表：出典が台帳にあり、2回の読みが書かれている
 gz = rd("teigi/yomi-gazo.tsv")
 chk("画像からの読みの表", [r["shiryo"] for r in gz if r["shiryo"] not in sid or not r["yomi1"] or not r["yomi2"] or not r["hiduke"]])

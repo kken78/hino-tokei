@@ -1,0 +1,22 @@
+zenchosa	tokei	chu
+nintei-ritsu	ninteiritsu-1go；ninteiritsu-sosu	全数の調査の項目は「要介護認定率（実績）」。取り込んだ項目は、分子の範囲で2つに分けている
+jinko-kokusei	jinko-kokusei；jinko-kokusei-15miman；jinko-kokusei-15-64；jinko-kokusei-65ijo；jinko-kokusei-15miman-hokan；jinko-kokusei-15-64-hokan；jinko-kokusei-65ijo-hokan	
+noka-su	noka-sonoka；noka-hanbai；noka-jikyu；noka-keieitai；noka-keieitai-kojin；noka-keieitai-dantai	
+noka-su@soto	noka-sonoka；noka-hanbai；noka-jikyu；noka-keieitai；noka-keieitai-kojin；noka-keieitai-dantai	
+kome	kome-sakuzuke；kome-sakuzuke-shushoku；kome-tanshu；kome-shukaku；kome-shukaku-shushoku；kome-sakkyo；kome-sakkyo-170；kome-kakaku-zen；kome-kakaku-shiga-koshihikari；kome-kakaku-shiga-mizukagami；kome-kakaku-shiga-kinuhikari；kome-kakaku-shiga-nihonbare	
+kome@soto	kome-sakuzuke；kome-sakuzuke-shushoku；kome-tanshu；kome-shukaku；kome-shukaku-shushoku；kome-sakkyo；kome-sakkyo-170；kome-kakaku-zen	
+shussei	shussei-dotai；shussei-dotai-gaisu	
+shussei-nendo	shussei-dotai；shussei-dotai-gaisu	全数の調査の項目は年度の出生数。取り込んだ項目は暦年
+shussei@soto	shussei-dotai；shussei-dotai-gaisu	
+tokushu-shussei	tokushu-shussei-dotai；tokushu-shussei-dotai-gaisu；tokushu-shussei-bayes；tokushu-shussei-5nen	
+tokushu-shussei@soto	tokushu-shussei-dotai；tokushu-shussei-dotai-gaisu；tokushu-shussei-bayes；tokushu-shussei-5nen	
+furusato	furusato-ukeire-gaku；furusato-ukeire-kensu	
+furusato@soto	furusato-ukeire-gaku；furusato-ukeire-kensu；furusato-kojo-shichoson；furusato-kojo-dofuken；furusato-kojo-ninzu；furusato-kojo-kifukin	
+furusato-henreihin	furusato-hiyo-chotatsu；furusato-hiyo-gokei；furusato-hiyo-wariai	
+sou-seisan	sou-seisan；sou-seisan-1ji；sou-seisan-2ji；sou-seisan-3ji；sou-seisan-seizo	
+nintei-sha	ninteisha-1go；ninteisha-sosu	
+furusato-ryushutsu	furusato-kojo-shichoson；furusato-kojo-dofuken；furusato-kojo-ninzu；furusato-kojo-kifukin	
+furusato-ryushutsu@soto	furusato-kojo-shichoson；furusato-kojo-dofuken；furusato-kojo-ninzu；furusato-kojo-kifukin	
+furusato-henreihin@soto	furusato-hiyo-chotatsu；furusato-hiyo-gokei；furusato-hiyo-wariai	
+shussei-nendo@soto	shussei-dotai；shussei-dotai-gaisu	全数の調査の項目は年度の出生数。取り込んだ項目は暦年
+shussei-3nen	shussei-dotai	全数の調査の項目は3年の平均。取り込んだ項目は年ごと
