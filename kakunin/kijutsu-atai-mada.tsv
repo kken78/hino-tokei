@@ -1,21 +1,8 @@
 moto	kijutsu	atai_ji	riyu	chu
 kakunin/furusato-shogo.tsv:14		1489	ページが1つに決まらない	honpen p.20-21
 kakunin/furusato-shogo.tsv:15		197	ページが1つに決まらない	honpen p.23-24
-kakunin/furusato-shogo.tsv:20		10	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
-kakunin/furusato-shogo.tsv:21		7530000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
-kakunin/furusato-shogo.tsv:22		9	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
-kakunin/furusato-shogo.tsv:23		3495000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00464（furusato） 値の字
-kakunin/furusato-shogo.tsv:24		14	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00473（furusato） 値の字
-kakunin/furusato-shogo.tsv:25		4355000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c00473（furusato） 値の字
-kakunin/furusato-shogo.tsv:26		346	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10110（furusato） 値の字
-kakunin/furusato-shogo.tsv:27		30112000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10110（furusato） 値の字
-kakunin/furusato-shogo.tsv:28		346	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c04687（furusato） 値の字
-kakunin/furusato-shogo.tsv:29		30112000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c04687（furusato） 値の字
-kakunin/furusato-shogo.tsv:30		841	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c05097（furusato） 値の字
-kakunin/furusato-shogo.tsv:31		35000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c05097（furusato） 値の字
-kakunin/furusato-shogo.tsv:32		34000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10695（furusato-ryushutsu） 値の字
-kakunin/furusato-shogo.tsv:33		12000000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c10695（furusato-ryushutsu） 値の字
-kakunin/furusato-shogo.tsv:34		34650000	相手が会議録の材料（発言の ID が無い）	材料 gyo2.tsv c03120（furusato-ryushutsu） 値の字
+kakunin/furusato-shogo.tsv:28		346	発言の字が2つ以上の段落にある	発言の字：346件／3,011万2,000円。当たった段落 2：sp:0000006923_20221214_0327/9、sp:0000006801_20220913_0063/3
+kakunin/furusato-shogo.tsv:29		30112000	発言の字が2つ以上の段落にある	発言の字：346件／3,011万2,000円。当たった段落 2：sp:0000006923_20221214_0327/9、sp:0000006801_20220913_0063/3
 kakunin/jinko-dotai-shogo.tsv:2		190	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成26年」列「出生数」
 kakunin/jinko-dotai-shogo.tsv:3		242	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成26年」列「死亡数」
 kakunin/jinko-dotai-shogo.tsv:4		173	相手が入力に無いリポジトリ（hino-dashboard）	hino-dashboard data/hino_vital_stats.csv 行「平成27年」列「出生数」
@@ -58,7 +45,7 @@ kakunin/jinko-dotai-shogo.tsv:50		1.62	照合する相手が無い行	年度ご�
 kakunin/jinko-dotai-shogo.tsv:51		141	資料とページの字が無い	ページの字が無い：shiga-hino-plans data/plans/kenko-shokuiku4.json tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）
 kakunin/jinko-dotai-shogo.tsv:52		141	資料とページの字が無い	ページの字が無い：shiga-hino-plans data/plans/kenko-shokuiku4.json tabs id=hyoka block4・mokuhyo block5 の note（低出生体重児の割合 141人中17人）
 kakunin/jinko-dotai-shogo.tsv:53	doc:hyoka-r1-senryaku-kensho/15	1.59（H26〓〓推計）	照合する相手が無い行	確認の前の表（第1期総合戦略の検証の読み）。基準値の時点の字は「H26」で、読みの字に「推計」がある。取得した表に日野町の年ごとの合計特殊出生率は無い
-kakunin/jinko-dotai-shogo.tsv:54		86万5,239人	相手が会議録の材料（発言の ID が無い）	（材料）gyo2.tsv c03186 値の字（引用から）
+kakunin/jinko-dotai-shogo.tsv:54		86万5,239人	発言の字が2つ以上の段落にある	発言の字：86万5,239人。当たった段落 2：sp:0000005878_20210312_0150/6、sp:0000005878_20210312_0150/7
 kakunin/kome-shogo.tsv:2			照合する相手が無い行	sashi.tsv に kome・kome@soto の行は 0 行
 kakunin/kome-shogo.tsv:3			照合する相手が無い行	判定 nai。例の値は見つからない。米の価格・概算金は構造にも文字にも無い。探した語：「価格」「概算金」「生産量」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）
 kakunin/kome-shogo.tsv:4			照合する相手が無い行	判定 nai。例の値は見つからない。米の価格・作況指数は構造にも文字にも見つからない。探した語：「価格」「概算金」「生産量」「ほか」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）
@@ -77,23 +64,23 @@ kakunin/kome-shogo.tsv:16	doc:hyoka-r2-senryaku-kensho/77		照合する相手が
 kakunin/kome-shogo.tsv:17	doc:hyoka-r1-senryaku-kensho/20		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
 kakunin/kome-shogo.tsv:18	doc:hyoka-r2-senryaku-kensho/21		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
 kakunin/kome-shogo.tsv:19	doc:hyoka-r2-senryaku-kensho/31		照合する相手が無い行	米の語と数字はあるが、生産量・価格の数ではない（作業者が行を見て判断）。senryaku1 の表は確認の前の表
-kakunin/kome-shogo.tsv:20			相手が会議録の材料（発言の ID が無い）	令和元年度／60キロ／2,592円／2,700円／3,348円 材料 gyo2.tsv c03732（判定 betsu）
-kakunin/kome-shogo.tsv:21			相手が会議録の材料（発言の ID が無い）	15万トン 材料 gyo2.tsv c03733（判定 soto）
-kakunin/kome-shogo.tsv:22			相手が会議録の材料（発言の ID が無い）	２億円ほど 材料 gyo2.tsv c03837（判定 betsu）
-kakunin/kome-shogo.tsv:23			相手が会議録の材料（発言の ID が無い）	60キロ／１万476円／2,152円 材料 gyo2.tsv c03839（判定 ok）
-kakunin/kome-shogo.tsv:24			相手が会議録の材料（発言の ID が無い）	2,000円前後から3,000円程度 材料 gyo2.tsv c04014（判定 betsu）
-kakunin/kome-shogo.tsv:25			相手が会議録の材料（発言の ID が無い）	国の備蓄米100万トン 材料 gyo2.tsv c05809（判定 betsu）
-kakunin/kome-shogo.tsv:26			相手が会議録の材料（発言の ID が無い）	60キロ当たり２万円以上 材料 gyo2.tsv c05854（判定 ok）
-kakunin/kome-shogo.tsv:27			相手が会議録の材料（発言の ID が無い）	101 材料 gyo2.tsv c06035（出どころの字：農林水産省）
-kakunin/kome-shogo.tsv:28			相手が会議録の材料（発言の ID が無い）	101 材料 gyo2.tsv c06035（出どころの字：農林水産省）
-kakunin/kome-shogo.tsv:29			相手が会議録の材料（発言の ID が無い）	前年度対比81.93パーセント 材料 gyo2.tsv c06036（判定 ok）
-kakunin/kome-shogo.tsv:30			相手が会議録の材料（発言の ID が無い）	67.6パーセント 材料 gyo2.tsv c06037（判定 ok）
-kakunin/kome-shogo.tsv:31			相手が会議録の材料（発言の ID が無い）	１俵当たり約5,000円の増 材料 gyo2.tsv c06038（判定 ok）
-kakunin/kome-shogo.tsv:32			相手が会議録の材料（発言の ID が無い）	30キロ／8,000円／５キロ／4,000円 材料 gyo2.tsv c06268（判定 betsu）
-kakunin/kome-shogo.tsv:33			相手が会議録の材料（発言の ID が無い）	20パーセント 材料 gyo2.tsv c06881（判定 betsu）
-kakunin/kome-shogo.tsv:34			相手が会議録の材料（発言の ID が無い）	10キロ3,000円／10キロ8,000円 材料 gyo2.tsv c06882（判定 soto）
-kakunin/kome-shogo.tsv:35			相手が会議録の材料（発言の ID が無い）	約1.7倍 材料 gyo2.tsv c06883（判定 ok）
-kakunin/kome-shogo.tsv:36			相手が会議録の材料（発言の ID が無い）	67.7パーセント／51.9パーセント 材料 gyo2.tsv c08767（判定 soto）
+kakunin/kome-shogo.tsv:20	sp:0000006376_20211213_0273/6		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:21			発言の字が2つ以上の段落にある	発言の字：15万トン。当たった段落 2：sp:0000006376_20211213_0275/2、sp:0000006376_20211214_0192/1
+kakunin/kome-shogo.tsv:22			発言の字が2つ以上の段落にある	発言の字：２億円ほど。当たった段落 6：sp:0000008942_20260323_0012/24、sp:0000008211_20241202_0008/6、sp:0000006801_20220913_0117/2、sp:0000006376_20211214_0192/1、sp:0000004786_20190913_0068/3…
+kakunin/kome-shogo.tsv:23	sp:0000006376_20211214_0188/2		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:24	sp:0000006505_20220311_0264/10		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:25			発言の字が会議録に無い	発言の字：国の備蓄米100万トン
+kakunin/kome-shogo.tsv:26	sp:0000008116_20240913_0098/4		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:27			発言の字が2つ以上の段落にある	発言の字：101。当たった段落 62：sp:0000009022_20260615_0017/7、sp:0000008942_20260302_0008/14、sp:0000008942_20260302_0008/200、sp:0000008942_20260323_0007/4、sp:0000008942_20260323_0007/13…
+kakunin/kome-shogo.tsv:28			発言の字が2つ以上の段落にある	発言の字：101。当たった段落 62：sp:0000009022_20260615_0017/7、sp:0000008942_20260302_0008/14、sp:0000008942_20260302_0008/200、sp:0000008942_20260323_0007/4、sp:0000008942_20260323_0007/13…
+kakunin/kome-shogo.tsv:29	sp:0000008211_20241212_0158/6		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:30	sp:0000008211_20241212_0158/7		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:31	sp:0000008211_20241212_0160/2		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:32	sp:0000008397_20250310_0116/1		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome の行が数値の表に無い
+kakunin/kome-shogo.tsv:33			発言の字が2つ以上の段落にある	発言の字：20パーセント。当たった段落 93：sp:0000008942_20260305_0218/5、sp:0000008942_20260305_0218/8、sp:0000008942_20260306_0152/2、sp:0000008691_20251211_0275/15、sp:0000008582_20250901_0012/20…
+kakunin/kome-shogo.tsv:34	sp:0000008582_20250916_0059/13		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome@soto の行が数値の表に無い
+kakunin/kome-shogo.tsv:35			発言の字が2つ以上の段落にある	発言の字：約1.7倍。当たった段落 2：sp:0000008582_20250916_0059/15、sp:0000004567_20190314_0119/3
+kakunin/kome-shogo.tsv:36	sp:0000004567_20190313_0079/3		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome@soto の行が数値の表に無い
 kakunin/noka-shogo.tsv:2	pt:kokudoriyou/shiryo/22	1851	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
 kakunin/noka-shogo.tsv:3	pt:kokudoriyou/shiryo/22	1671	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
 kakunin/noka-shogo.tsv:4	pt:kokudoriyou/shiryo/22	1511	数値の字がページの本文に無い	照合した字：1511、1,511
@@ -118,25 +105,15 @@ kakunin/noka-shogo.tsv:22	pt:toshimaster/honpen-04/13	1112	ページに文字が
 kakunin/noka-shogo.tsv:23	pt:toshimaster/honpen-04/13	143240	ページに文字が無い	
 kakunin/noka-shogo.tsv:24	pt:toshimaster/honpen-04/13	833	ページに文字が無い	
 kakunin/noka-shogo.tsv:25	pt:toshimaster/honpen-04/13	147000	ページに文字が無い	
-kakunin/noka-shogo.tsv:32		1,112戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
-kakunin/noka-shogo.tsv:33		144戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
-kakunin/noka-shogo.tsv:34		766戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01171（値の字（引用から））
-kakunin/noka-shogo.tsv:35		1,295戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
-kakunin/noka-shogo.tsv:36		1,078戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
-kakunin/noka-shogo.tsv:37		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01482（値の字（引用から））
-kakunin/noka-shogo.tsv:38		1,000戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01674（値の字（引用から））
-kakunin/noka-shogo.tsv:39		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c01674（値の字（引用から））
-kakunin/noka-shogo.tsv:40		1,295戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c02264（値の字（引用から））
-kakunin/noka-shogo.tsv:41		910戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c02264（値の字（引用から））
-kakunin/noka-shogo.tsv:42		令和２年の町の農家戸数が833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04003（値の字（原文から））
-kakunin/noka-shogo.tsv:43		1990年は日野町で2,098戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04003（値の字（原文から））
-kakunin/noka-shogo.tsv:44		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04013（値の字（引用から））
-kakunin/noka-shogo.tsv:45		279戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04013（値の字（引用から））
-kakunin/noka-shogo.tsv:46		1,309戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
-kakunin/noka-shogo.tsv:47		1,112戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
-kakunin/noka-shogo.tsv:48		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c04849（値の字（引用から））
-kakunin/noka-shogo.tsv:49		1,309戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c05114（値の字（引用から））
-kakunin/noka-shogo.tsv:50		833戸	相手が会議録の材料（発言の ID が無い）	材料の発言の字（gyo2.tsv。発言された数） 行のid c05114（値の字（引用から））
+kakunin/noka-shogo.tsv:33	sp:0000004267_20180614_0099/3	144戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
+kakunin/noka-shogo.tsv:34	sp:0000004267_20180614_0099/3	766戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
+kakunin/noka-shogo.tsv:38	sp:0000004567_20190313_0246/2	1,000戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
+kakunin/noka-shogo.tsv:40		1,295戸	発言の字が2つ以上の段落にある	発言の字：平成17年／1,295戸／平成27年／910戸。当たった段落 2：sp:0000004919_20191212_0293/4、sp:0000004466_20181213_0367/2
+kakunin/noka-shogo.tsv:41		910戸	発言の字が2つ以上の段落にある	発言の字：平成17年／1,295戸／平成27年／910戸。当たった段落 2：sp:0000004919_20191212_0293/4、sp:0000004466_20181213_0367/2
+kakunin/noka-shogo.tsv:43	sp:0000006505_20220311_0264/8	1990年は日野町で2,098戸	照合する相手が無い行	この表は 2005・2010・2015・2020・2025 年だけ
+kakunin/noka-shogo.tsv:45	sp:0000006505_20220311_0264/8	279戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
+kakunin/noka-shogo.tsv:49		1,309戸	発言の字が2つ以上の段落にある	発言の字：平成22年／1,309戸／令和２年／833戸／約600戸。当たった段落 2：sp:0000007220_20230614_0311/3、sp:0000007191_20230310_0152/2
+kakunin/noka-shogo.tsv:50		833戸	発言の字が2つ以上の段落にある	発言の字：平成22年／1,309戸／令和２年／833戸／約600戸。当たった段落 2：sp:0000007220_20230614_0311/3、sp:0000007191_20230310_0152/2
 kakunin/shichomin-keizai-shogo.tsv:2		122,824	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
 kakunin/shichomin-keizai-shogo.tsv:3		156,296	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）
 kakunin/shichomin-keizai-shogo.tsv:4		152,346	資料とページの字が無い	計画の JSON の字が無い：shiga-hino-plans data/text/bunkazai/honpen-03.txt（図「産業類型別町内総生産の推移」。資料：滋賀県市町民経済計算）

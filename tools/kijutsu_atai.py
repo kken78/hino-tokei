@@ -4,7 +4,9 @@
   python3 -I -B tools/kijutsu_atai.py [--out フォルダ]
       照合の結果の6つの表（kakunin/ の furusato-shogo.tsv、jinko-dotai-shogo.tsv、kome-shogo.tsv、noka-shogo.tsv、
       shichomin-keizai-shogo.tsv、kokusei-keikaku.tsv）の行の全部を、対応の表 taio/kijutsu-atai.tsv か、
-      まだ対応にできていない行の表 kakunin/kijutsu-atai-mada.tsv の、どちらか1つに書く
+      まだ対応にできていない行の表 kakunin/kijutsu-atai-mada.tsv の、どちらか1つに書く。
+      会議録の発言を相手にした行（調査の材料 gyo2.tsv の行の番号を相手にした行）は、SCHEMA.md 9.5 のとおり、
+      発言の字で会議録の段落を探し、段落が1つに決まる行だけを対応の表に入れる
       （--out を指定すると、そのフォルダの下の同じ場所に書く）。
 
 入力の clone の場所は tools/nyuryoku.py の説明のとおり（環境変数）。clone が無いときは、何もせずに、要る物を示して
@@ -40,7 +42,8 @@ INYO_ZENGO = 30   # 引用の字の、ji の前と後の字数
 HINO = "日野町"
 
 # 対応の表に入れない理由（SCHEMA.md 9.3）。2つ以上あたるときは、上にあるものを書く
-R_KAIGIROKU = "相手が会議録の材料（発言の ID が無い）"
+R_SP_FUKU = "発言の字が2つ以上の段落にある"   # SCHEMA.md 9.5。9.3 の「相手が会議録の材料（発言の ID が無い）」に代えた字
+R_SP_NASHI = "発言の字が会議録に無い"
 R_HOKA = "相手が入力に無いリポジトリ（hino-dashboard）"
 R_AITE = "照合する相手が無い行"
 R_HANI = "ページが1つに決まらない"
@@ -48,7 +51,14 @@ R_PAGE_NASHI = "資料とページの字が無い"
 R_MOJI = "ページに文字が無い"
 R_HONBUN = "数値の字がページの本文に無い"
 R_ATAI = "数値の表の行が1つに決まらない（統計の側の値が無い行を含む）"
-RIYU = [R_KAIGIROKU, R_HOKA, R_AITE, R_HANI, R_PAGE_NASHI, R_MOJI, R_HONBUN, R_ATAI]
+RIYU = [R_SP_FUKU, R_SP_NASHI, R_HOKA, R_AITE, R_HANI, R_PAGE_NASHI, R_MOJI, R_HONBUN, R_ATAI]
+# 会議録の発言を相手にした行の、発言の字の列（SCHEMA.md 9.5 の1）
+HATSUGEN_RETSU = {"furusato-shogo.tsv": "ji", "noka-shogo.tsv": "keiretsu", "kome-shogo.tsv": "aite", "jinko-dotai-shogo.tsv": "sono_atai"}
+# 発言ではないもの（会議録の情報と目次。SCHEMA.md 8.3。tools/kijutsu_tokei.py と同じ字）
+HATSUGEN_DENAI = ("（会議録情報）", "（本文）")
+# 会議録の発言を相手にした行のうち、照合の結果の表を書いたツールが日野町でない地域の行を引いていた表。
+# tools/jinko-dotai.py の「材料（議会の発言の数）：全国の出生数」の行は、全国の行を引いている
+CHIIKI_HATSUGEN = {"jinko-dotai-shogo.tsv": "全国"}
 
 # 照合の結果の6つの表ごとの列。
 #   basho：町の資料の側の場所の字の列。atai：町の資料の側の数値の列（SCHEMA.md 9.1 の2）。kekka：結果の字の列。
@@ -162,7 +172,7 @@ def kijutsu_id(ctx, name, r):
     id は記述の ID にできたとき。riyu は ID にできないときの理由（SCHEMA.md 9.3 の字）、shosai はその詳しい字。"""
     s = " ".join(r[c] for c in HYO[name]["basho"])
     if re.search(r"材料.*gyo[0-9]*\.tsv|gyo[0-9]*\.tsv.*材料|（材料）gyo", s):
-        return dict(kind="kaigiroku", riyu=R_KAIGIROKU, shosai=s)
+        return dict(kind="kaigiroku", shosai=s)
     if "hino-dashboard" in s:
         return dict(kind="hoka", riyu=R_HOKA, shosai=s)
     if "hino-town-docs" in s:
@@ -284,15 +294,39 @@ def kono_atai(name, r):
     return None
 
 
-def atai_hiku(H, name, r):
-    """行の項目・地域・時点で、数値の表の行を1つ引く。返す物：(数値の表の行か None, 詳しい字)。"""
+def danraku_hyo(R):
+    """会議録の発言の段落の並び。(記述の ID, 段落の字, 正規化した段落の字)。会議録の情報と目次は除く
+    （tools/nyuryoku.py の kijutsu と、tools/kijutsu_tokei.py と同じ読み方）。"""
+    out = []
+    for sid, e in N.statements(R).items():
+        if (e.get("name") or "") in HATSUGEN_DENAI:
+            continue
+        for i, p in enumerate(N.sp_danraku(e.get("text")), 1):
+            out.append((f"sp:{sid}/{i}", p, N.seiki(p)))
+    return out
+
+
+def hatsugen_sagasu(DR, name, r):
+    """発言の字を「／」で分け、分けた字の全部がある段落を探す（SCHEMA.md 9.5 の1）。返す物：(分けた字の並び, 当たった段落の ID の並び)。"""
+    parts = [x.strip() for x in r[HATSUGEN_RETSU[name]].split("／") if x.strip()]
+    q = [N.seiki(x) for x in parts]
+    if not q or not all(q):
+        return parts, []
+    return parts, [kid for kid, _, t in DR if all(x in t for x in q)]
+
+
+def atai_hiku(H, name, r, chiiki_kae=None):
+    """行の項目・地域・時点で、数値の表の行を1つ引く。返す物：(数値の表の行か None, 詳しい字)。
+    chiiki_kae は、表に地域の列が無いときに日野町に代えて使う地域。"""
     d = HYO[name]
     suji = r[d["komoku"]].strip()
     if not suji:
         return None, "項目の列が空"
     if "；" in suji:
         return None, f"項目が2つ以上（{suji}）"
-    chiiki = r[d["chiiki"]].strip() if d["chiiki"] else HINO
+    if not any(x["suji"] == suji for x in H):
+        return None, f"項目 {suji} の行が数値の表に無い"
+    chiiki = r[d["chiiki"]].strip() if d["chiiki"] else (chiiki_kae or HINO)
     how, col = d["jiten"]
     t = r[col].strip()
     if how == "jiten":
@@ -319,12 +353,92 @@ def chu_ji(name, r):
     return "。".join(x.rstrip("。") for x in (r[c].strip() for c in HYO[name]["chu"]) if x)
 
 
+RE_TANI = re.compile(r"^(.*?[0-9,.])[^0-9,.]*$")
+
+
+def hatsugen_kouho(v):
+    """会議録の発言の行の、数値の字の候補（SCHEMA.md 9.5 の3）。終わりの単位の字を除いた字が、数字と「,」と「.」だけのときに、
+    9.1の2の候補を作る。そうでないときは空。"""
+    m = RE_TANI.match((v or "").strip())
+    if not m or not re.fullmatch(r"[0-9,.]+", m.group(1)):
+        return []
+    return kouho(m.group(1))
+
+
+def seiki_map2(s):
+    """seiki_map に、空白の除去を足した字（8.4の正規化）と、1字ごとの、もとの字の位置。"""
+    t, ix = seiki_map(s)
+    keep = [not c.isspace() for c in t]
+    return "".join(c for c, k in zip(t, keep) if k), [i for i, k in zip(ix, keep) if k]
+
+
+def inyo_ji(parts, v, para, moto, ji_ari_fuku):
+    """inyo と ji と、chu に書く選ばなかった字を決める（SCHEMA.md 9.5 の4）。para は段落の本文。"""
+    q = hatsugen_kouho(v)
+    ataru = [i for i, x in enumerate(parts) if any(sagasu(c, x) for c in q)]
+    if len(ataru) != 1:
+        inyo, ji, sel = parts[0], "", 0
+    else:
+        sel = ataru[0]
+        x = parts[sel]
+        t, ix = seiki_map2(para)
+        if t != N.seiki(para):
+            raise Tomaru(f"{moto}：段落の正規化した字が、8.4の正規化と合わない")
+        nx = N.seiki(x)
+        ba = [m.start() for m in re.finditer("(?=" + re.escape(nx) + ")", t)]
+        if len(ba) == 1:
+            a, b = ix[ba[0]], ix[ba[0] + len(nx) - 1] + 1
+            moto_ji = para[a:b]
+            inyo = re.sub(r"[\t\n\r\f]", " ", para[max(0, a - INYO_ZENGO):b + INYO_ZENGO])
+            if not N.seiki(inyo) or N.seiki(inyo) not in t or nx not in N.seiki(inyo):
+                raise Tomaru(f"{moto}：切り出した引用の字が段落の本文と照合できない：{inyo}")
+        else:
+            moto_ji = inyo = x
+        ji = ""
+        for c in q:
+            hb = sagasu(c, moto_ji)
+            if hb:
+                ji = moto_ji[hb[0][0]:hb[0][1]]
+                if len(hb) > 1:
+                    ji_ari_fuku.append((moto, c, len(hb)))
+                break
+        if not ji or ji not in inyo:
+            raise Tomaru(f"{moto}：選んだ字の中に数値の字を取り出せない：{x}")
+    hoka = [x for i, x in enumerate(parts) if i != sel]
+    chu = ("「／」で分けた発言の字のうち選ばなかった字：" + "／".join(hoka)) if hoka else ""
+    return inyo, ji, chu
+
+
+def hatsugen(name, d, r, moto, v, DR, DD, H, L, taio, mada, hiku_chigau, ji_ari_fuku):
+    """会議録の発言を相手にした行（SCHEMA.md 9.5）。対応の表か、まだの表の、どちらかに1行を足す。"""
+    parts, hits = hatsugen_sagasu(DR, name, r)
+    if len(hits) != 1:
+        riyu = R_SP_NASHI if not hits else R_SP_FUKU
+        shosai = "発言の字：" + "／".join(parts) + (f"。当たった段落 {len(hits)}：" + "、".join(hits[:5]) + ("…" if len(hits) > 5 else "") if hits else "")
+        mada.append(dict(moto=moto, kijutsu="", atai_ji=v, riyu=riyu, chu=shosai))
+        return
+    kid = hits[0]
+    if r[d["kekka"]].strip() == "照合する相手が無い":
+        mada.append(dict(moto=moto, kijutsu=kid, atai_ji=v, riyu=R_AITE, chu=chu_ji(name, r)))
+        return
+    x, why = atai_hiku(H, name, r, CHIIKI_HATSUGEN.get(name))
+    if x is None:
+        if "が違う" in why:
+            hiku_chigau.append((moto, why))
+        mada.append(dict(moto=moto, kijutsu=kid, atai_ji=v, riyu=R_ATAI, chu=why))
+        return
+    inyo, ji, chu_hoka = inyo_ji(parts, v, DD[kid], moto, ji_ari_fuku)
+    chu = "。".join(c for c in (chu_ji(name, r), chu_hoka) if c)
+    taio.append(dict(kijutsu=kid, ji=ji, inyo=inyo, toki=r[d["toki"]], suji=x["suji"], chiiki=x["chiiki"], jiten=x["jiten"],
+                     atai=x["atai"], kekka=r[d["kekka"]], chu=chu, moto=moto, nyuryoku=N.HS, sha=L[N.HS]["sha"]))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=ROOT)
     a = ap.parse_args(argv)
 
-    nai = N.tarinai((N.SP, N.TD))
+    nai = N.tarinai()
     if nai:
         print("入力の clone が無いので、何もしない。要る物：")
         for n, why in nai:
@@ -334,7 +448,10 @@ def main(argv=None):
     H = [x for fn in sorted(os.listdir(os.path.join(ROOT, "data", "atai")))
          for x in rd(os.path.join(ROOT, "data", "atai", fn))]
     ctx = Ctx()
+    DR = danraku_hyo(N.Repo(N.HS))
+    DD = {k: p for k, p, _ in DR}
     taio, mada = [], []
+    ji_ari_fuku = []
     kazu = Counter()
     hiku_chigau = []
     try:
@@ -347,8 +464,11 @@ def main(argv=None):
                 kid = b.get("id", "")
                 v = r[d["atai"]] if d["atai"] else ""
                 riyu, shosai = b.get("riyu"), b.get("shosai", "")
-                # 9.3 の順：材料、入力に無いリポジトリ、照合する相手が無い行、ページ、本文、数値の表
-                if riyu not in (R_KAIGIROKU, R_HOKA) and r[d["kekka"]].strip() == "照合する相手が無い":
+                if b["kind"] == "kaigiroku":
+                    hatsugen(name, d, r, moto, v, DR, DD, H, L, taio, mada, hiku_chigau, ji_ari_fuku)
+                    continue
+                # 9.3 の順：入力に無いリポジトリ、照合する相手が無い行、ページ、本文、数値の表
+                if riyu != R_HOKA and r[d["kekka"]].strip() == "照合する相手が無い":
                     riyu, shosai = R_AITE, chu_ji(name, r)
                 if riyu is None:
                     if d["atai"] is None:
@@ -387,11 +507,17 @@ def main(argv=None):
 
     print(f"照合の結果の表：{zen} 行（" + "、".join(f"{k} {v}" for k, v in kazu.items()) + "）")
     print(f"{TAIO}：{len(taio)} 行")
-    print("  相手ごと：" + "、".join(f"{n} {sum(1 for t in taio if t['nyuryoku'] == n)}" for n in (N.SP, N.TD)))
+    print("  相手ごと：" + "、".join(f"{n} {sum(1 for t in taio if t['nyuryoku'] == n)}" for n in N.NYURYOKU))
     print("  もとの表ごと：" + "、".join(f"{k} {sum(1 for t in taio if t['moto'].split(':')[0] == 'kakunin/' + k)}" for k in HYO))
     for k, v in Counter(t["kekka"] for t in taio).most_common():
         print(f"  kekka「{k}」：{v}")
     print(f"  inyo が空の行（ji が本文に2つ以上）：{sum(1 for t in taio if not t['inyo'])}")
+    sp = [t for t in taio if t["kijutsu"].startswith("sp:")]
+    print(f"  会議録の発言の行：{len(sp)}（ji が空 {sum(1 for t in sp if not t['ji'])}。もとの表ごとに、"
+          + "、".join(f"{k} {sum(1 for t in sp if t['moto'].split(':')[0] == 'kakunin/' + k)}" for k in HATSUGEN_RETSU) + "）")
+    print(f"  会議録の発言の行で、ji の候補の字が引用の字に2つ以上ある行：{len(ji_ari_fuku)}")
+    for m in ji_ari_fuku[:10]:
+        print(f"    {m}")
     print(f"  ji に「,」がある行：{sum(1 for t in taio if ',' in unicodedata.normalize('NFKC', t['ji']))}")
     print(f"{MADA}：{len(mada)} 行")
     c = Counter(m["riyu"] for m in mada)
