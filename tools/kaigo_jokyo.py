@@ -152,7 +152,7 @@ for r in atai + keisan:
     ids = r["shiryo"].split("；")
     if all(i in furui for i in ids): r["kakunin"] = max(furui[i] for i in ids)
 shurui.tsukeru(atai, shutten)
-for sub, data in (("atai", atai), ("keisan", keisan), ("shutten", shutten)):
+for sub, data in (("atai", shurui.atai_retsu(atai)), ("keisan", shurui.keisan_retsu(keisan)), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     with open(os.path.join(OUT, sub, "kaigo-jokyo.tsv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(data)

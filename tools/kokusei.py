@@ -303,7 +303,7 @@ for r in shutten:
 for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
 shurui.tsukeru(atai, shutten)
-for sub, data in (("atai", atai), ("shutten", shutten)):
+for sub, data in (("atai", shurui.atai_retsu(atai)), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     with open(os.path.join(OUT, sub, "kokusei.tsv"), "w", encoding="utf-8", newline="") as f:
         for r in data:

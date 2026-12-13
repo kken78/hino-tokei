@@ -292,10 +292,10 @@ for nm, end in HOKEN:
         if ch == "日野町" and s(lab) != "25383日野町": stop(f"{nm} 25383 の行の名前 {lab}")
         vb, fb = r[jb]; vn, fn = r[jn]
         tb, tn = fmt_num(vb, fb), fmt_num(vn, fn)
-        cb = f"5年間（{kikan}）の値。nendo は5年間の最後の年。" + tchu
+        cb = f"5年間（{kikan}）の値。nen は5年間の最後の年。" + tchu
         if isinstance(vb, float) and tb != str(vb): cb += f"。セルの値は {vb}（表示形式 {fb}）。表示の字を atai に持つ"
         put("tokushu-shussei-bayes", ch, kikan, end, tb, nm, f"{i + 1}行 {jb + 1}列（合計特殊出生率（ベイズ推定値））", f"{lab} …{tb}", cb)
-        cn = f"5年間（{kikan}）の値。ベイズ推定値ではない。nendo は5年間の最後の年。" + tchu
+        cn = f"5年間（{kikan}）の値。ベイズ推定値ではない。nen は5年間の最後の年。" + tchu
         mk = ""
         if mark is not None:
             mk = str(r[mark][0] or "").strip()
@@ -347,7 +347,7 @@ def write(path, data):
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0].keys()), delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar=None); w.writeheader(); w.writerows(data)
 shurui.tsukeru(atai, shutten)
-write(os.path.join(OUT, "data", "atai", f"{ID}.tsv"), atai)
+write(os.path.join(OUT, "data", "atai", f"{ID}.tsv"), shurui.atai_retsu(atai))
 write(os.path.join(OUT, "data", "shutten", f"{ID}.tsv"), shutten)
 write(os.path.join(OUT, "kakunin", f"{ID}-hyo.tsv"), kekka)
 print("値の行", len(atai), "出典の行", len(shutten))
@@ -369,7 +369,7 @@ if REPOS:
     rows = []
     def add(repo, path, doko, kijun, lab, v, suji, y, chu=""):
         m = mine.get((suji, "日野町", y))
-        rows.append(dict(repo=repo, path=path, doko=doko, kijun=kijun, toshi=lab, sono_atai=v, komoku=suji, nendo=y,
+        rows.append(dict(repo=repo, path=path, doko=doko, kijun=kijun, toshi=lab, sono_atai=v, komoku=suji, nen=y,
                          kono_atai=m or "", kekka=("照合する相手が無い" if m is None else ("同じ" if str(v) == m else "違う")), chu=chu))
     # hino-dashboard：人口動態（住民基本台帳、年次）
     p = os.path.join(REPOS, "hino-dashboard", "data", "hino_vital_stats.csv")
@@ -399,7 +399,7 @@ if REPOS:
                             "基準が違う数（住民基本台帳・年度と、人口動態統計・暦年）。kpi タブの注「出生数（住民基本台帳）は、住民基本台帳年報に基づく数値を年度に変換して集計したもの。」")
                     else:
                         rows.append(dict(repo="shiga-hino-plans", path="data/plans/senryaku2.json", doko=f"tabs id={t.get('id')} block{bi}（table「{fold}」 {b.get('source')}）",
-                                         kijun="年度ごとの町の値。出典の字は表に無い", toshi=lab, sono_atai=v, komoku="", nendo=y or "",
+                                         kijun="年度ごとの町の値。出典の字は表に無い", toshi=lab, sono_atai=v, komoku="", nen=y or "",
                                          kono_atai="", kekka="照合する相手が無い",
                                          chu="取得した人口動態統計の表に、日野町の年ごとの合計特殊出生率は無い（町の値は5年間の値だけ。平成20年～平成24年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2012), "") + "、平成25年～平成29年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2017), "") + "、平成30年～令和４年 ベイズ推定値 " + mine.get(("tokushu-shussei-bayes", "日野町", 2022), "") + "）"))
     # 健康づくり・食育計画（第4期）：低出生体重児の分母「141人」（人口動態統計（平成30年度）／（令和元年度）と書かれている）
@@ -411,10 +411,10 @@ if REPOS:
     for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
         if "合計特殊出生率" in r["basho"]:
             rows.append(dict(repo="hino-town-docs", path="data/struct/yomi/senryaku1/c/c1.tsv", doko=f"{r['doc']} p{r['page']} {r['basho']}", kijun="確認の前の表（第1期総合戦略の検証の読み）",
-                             toshi=r["ji"], sono_atai=r["ji"], komoku="", nendo="", kono_atai="", kekka="照合する相手が無い",
+                             toshi=r["ji"], sono_atai=r["ji"], komoku="", nen="", kono_atai="", kekka="照合する相手が無い",
                              chu="基準値の時点の字は「H26」で、読みの字に「推計」がある。取得した表に日野町の年ごとの合計特殊出生率は無い"))
     # 材料（議会の発言の数）：全国の出生数
-    rows.append(dict(repo="（材料）gyo2.tsv", path="c03186", doko="値の字（引用から）", kijun="発言された数", toshi="2019年", sono_atai="86万5,239人", komoku="shussei-dotai", nendo=2019,
+    rows.append(dict(repo="（材料）gyo2.tsv", path="c03186", doko="値の字（引用から）", kijun="発言された数", toshi="2019年", sono_atai="86万5,239人", komoku="shussei-dotai", nen=2019,
                      kono_atai=mine.get(("shussei-dotai", "全国", 2019), ""), kekka="同じ" if mine.get(("shussei-dotai", "全国", 2019)) == re.sub(r"\D", "", "86万5,239人") else "違う", chu="発言の字から数字だけを続けた字と比較した。全国の値"))
     write(os.path.join(OUT, "kakunin", f"{ID}-shogo.tsv"), rows)
     c = Counter((r["repo"], r["path"], r["kekka"]) for r in rows)

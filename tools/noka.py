@@ -417,7 +417,7 @@ for r in atai:
 order = {SONOKA: 0, HANBAI: 1, JIKYU: 2, KEI: 3, KOJIN: 4, DANTAI: 5, K_SO: 6, K_HA: 7, K_KE: 8}
 atai.sort(key=lambda r: (order[r["suji"]], ["日野町", "滋賀県", "全国"].index(r["chiiki"]), r["nendo"]))
 shurui.tsukeru(atai, shutten)
-for sub, data in (("atai", atai), ("shutten", shutten)):
+for sub, data in (("atai", shurui.atai_retsu(atai)), ("shutten", shutten)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     for r in data:
         for k, v in r.items():
@@ -448,7 +448,7 @@ if REPOS and SHOGO:
     def row(where, kei, lab, v, unit, cands, note, saki="計画ライブラリ"):
         y = seireki(lab)
         if y is None: stop(f"年が読めない {where} {lab}")
-        base = dict(saki=saki, basho=where, keiretsu=kei, toshi=lab, nendo=y, saki_atai=v, tani=unit)
+        base = dict(saki=saki, basho=where, keiretsu=kei, toshi=lab, nen=y, saki_atai=v, tani=unit)
         if y not in NEN:
             rows.append(dict(base, komoku="", kono_atai="", kekka="照合する相手が無い", chu=f"この表は {', '.join(map(str, NEN))} 年だけ。{note}")); return
         if unit == "a":
@@ -515,7 +515,7 @@ if REPOS and SHOGO:
                     if "約" in tt or "減少" in tt or "も" in tt:
                         continue
                     hit = [k for k in (SONOKA, HANBAI, JIKYU) if hino.get((k, y)) == v]
-                    rows.append(dict(saki="材料の発言の字（gyo2.tsv。発言された数）", basho=f"行のid {r['行のid']}（{col}）", keiretsu=t, toshi=str(y), nendo=y, saki_atai=tok, tani="戸",
+                    rows.append(dict(saki="材料の発言の字（gyo2.tsv。発言された数）", basho=f"行のid {r['行のid']}（{col}）", keiretsu=t, toshi=str(y), nen=y, saki_atai=tok, tani="戸",
                                      komoku="；".join(hit), kono_atai="；".join(f"{NAMAE[k]} {hino.get((k, y))}" for k in (SONOKA, HANBAI, JIKYU) if hino.get((k, y))),
                                      kekka=("同じ" if hit else ("照合する相手が無い" if y not in NEN else "この表の町の農家数に同じ数が無い")),
                                      chu=(f"{'、'.join(NAMAE[k] for k in hit)} と同じ数" if hit else f"この表は {'・'.join(map(str, NEN))} 年だけ" if y not in NEN else "字だけでは何の数か決められないので、違う数とはしない（専業・兼業の農家数、減少した数などの可能性がある）")))

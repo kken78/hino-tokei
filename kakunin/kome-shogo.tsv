@@ -1,4 +1,4 @@
-komoku	chiiki	nendo	waga	aite	aite_basho	hantei	chu
+komoku	chiiki	nen	waga	aite	aite_basho	hantei	chu
 kome・kome@soto					hino-tokei teigi/sashi.tsv	照合する相手が無い	sashi.tsv に kome・kome@soto の行は 0 行
 kome					材料 basho.tsv	照合する相手が無い	判定 nai。例の値は見つからない。米の価格・概算金は構造にも文字にも無い。探した語：「価格」「概算金」「生産量」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）
 kome@soto					材料 basho.tsv	照合する相手が無い	判定 nai。例の値は見つからない。米の価格・作況指数は構造にも文字にも見つからない。探した語：「価格」「概算金」「生産量」「ほか」と例の値の字。探した所：11のリポジトリの構造の値（hino-town-docs の data/struct、shiga-hino-plans の計画の表・グラフ・数字の札と資料の表・附表、hino-dashboard・choisoko-hino-dashboard の CSV、hino-population、hino-zaisei、hino-shisan、hino-senryaku-kensho、hino-context の teigi/atai.tsv）と、もとの資料の文字（hino-town-docs の data/text、shiga-hino-plans の data/text）

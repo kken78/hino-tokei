@@ -354,9 +354,10 @@ for r in shutten:
     if r["id"] not in used and "gaiyo" not in r["id"] and "pdf" not in r["id"]: stop(f"台帳の {r['id']} を値が使っていない")
 
 # =====================================================================
-# 項目の表
+# 項目の表の案（teigi/komoku-kome.tsv）。列は teigi/komoku.tsv と同じ。iikata と chui は空で書き、
+# nani の中の資料での言い方と注意の字は、teigi/komoku.tsv（手で持つ項目の表）で iikata と chui に移している
 K = []
-def kk(id, name, nani, tani, toki, chiiki): K.append(dict(id=id, name=name, nani=nani, tani=tani, toki=toki, chiiki=chiiki, kettei="案"))
+def kk(id, name, nani, tani, toki, chiiki): K.append(dict(id=id, name=name, nani=nani, tani=tani, iikata="", toki=toki, chiiki=chiiki, chui="", kettei="案"))
 TOKI = "年産（その年に作付けし収穫したもの）"
 kk("kome-sakuzuke", "水稲の作付面積（子実用）", "作物統計調査の水稲の作付面積（子実用）。「青刈り面積を含めた水稲全体の作付面積から青刈り面積（飼料用米・WCS用稲等を含む。）を除いた面積」（累年統計の注）。全国・滋賀県は収穫量累年統計（確報）、日野町は市町村別データ（加工統計）の「作付面積」。市町村別データの滋賀県の計は、毎年、累年統計の子実用と同じ数（kakunin/kome-hyo.tsv）。主食用の作付面積とは別の数", "ha", TOKI, "日野町（平成27年産～令和7年産）、滋賀県・全国（昭和33年産～令和7年産）")
 kk("kome-sakuzuke-shushoku", "水稲の主食用作付面積", "作物統計調査の主食用作付面積。「青刈り面積を含めた水稲全体の作付面積から、備蓄米、加工用米、新規需要米等の作付面積を除いた面積」（平成20年産以降。累年統計の注）。全国の平成16～19年産は資料の出どころが違う（注）ので持たない。市町村別は無い", "ha", TOKI, "滋賀県・全国（平成20年産～令和7年産）")
@@ -404,7 +405,7 @@ for r in shutten:
 for r in atai:
     if r["shiryo"] in furui: r["kakunin"] = furui[r["shiryo"]]
 shurui.tsukeru(atai, shutten)
-write(os.path.join(OUT, "data", "atai", "kome.tsv"), atai)
+write(os.path.join(OUT, "data", "atai", "kome.tsv"), shurui.atai_retsu(atai))
 write(os.path.join(OUT, "data", "shutten", "kome.tsv"), shutten)
 write(os.path.join(OUT, "teigi", "komoku-kome.tsv"), K)
 write(os.path.join(OUT, "kakunin", "kome-hyo.tsv"), hyo)
