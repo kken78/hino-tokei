@@ -83,28 +83,12 @@ kakunin/kome-shogo.tsv:35			発言の字が2つ以上の段落にある	発言�
 kakunin/kome-shogo.tsv:36	sp:0000004567_20190313_0079/3		数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目 kome@soto の行が数値の表に無い
 kakunin/noka-shogo.tsv:2	pt:kokudoriyou/shiryo/22	1851	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
 kakunin/noka-shogo.tsv:3	pt:kokudoriyou/shiryo/22	1671	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
-kakunin/noka-shogo.tsv:4	pt:kokudoriyou/shiryo/22	1511	数値の字がページの本文に無い	照合した字：1511、1,511
-kakunin/noka-shogo.tsv:5	pt:kokudoriyou/shiryo/22	1309	数値の字がページの本文に無い	照合した字：1309、1,309
-kakunin/noka-shogo.tsv:6	pt:kokudoriyou/shiryo/22	1112	数値の字がページの本文に無い	照合した字：1112、1,112
-kakunin/noka-shogo.tsv:7	pt:kokudoriyou/shiryo/22	833	数値の字がページの本文に無い	照合した字：833
 kakunin/noka-shogo.tsv:8	pt:kokudoriyou/shiryo/22	191522	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
 kakunin/noka-shogo.tsv:9	pt:kokudoriyou/shiryo/22	179039	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
-kakunin/noka-shogo.tsv:10	pt:kokudoriyou/shiryo/22	169900	数値の字がページの本文に無い	照合した字：169900、169,900
-kakunin/noka-shogo.tsv:11	pt:kokudoriyou/shiryo/22	160649	数値の字がページの本文に無い	照合した字：160649、160,649
-kakunin/noka-shogo.tsv:12	pt:kokudoriyou/shiryo/22	143240	数値の字がページの本文に無い	照合した字：143240、143,240
-kakunin/noka-shogo.tsv:13	pt:kokudoriyou/shiryo/22	147000	数値の字がページの本文に無い	照合した字：147000、147,000
 kakunin/noka-shogo.tsv:14	pt:toshimaster/honpen-04/13	1851	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
 kakunin/noka-shogo.tsv:15	pt:toshimaster/honpen-04/13	191522	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
 kakunin/noka-shogo.tsv:16	pt:toshimaster/honpen-04/13	1671	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家か販売農家かの字は無い
 kakunin/noka-shogo.tsv:17	pt:toshimaster/honpen-04/13	179039	照合する相手が無い行	この表は 2005, 2010, 2015, 2020, 2025 年だけ。計画の表に総農家・販売農家・農業経営体のどれの面積かの字は無い
-kakunin/noka-shogo.tsv:18	pt:toshimaster/honpen-04/13	1511	ページに文字が無い	
-kakunin/noka-shogo.tsv:19	pt:toshimaster/honpen-04/13	169900	ページに文字が無い	
-kakunin/noka-shogo.tsv:20	pt:toshimaster/honpen-04/13	1309	ページに文字が無い	
-kakunin/noka-shogo.tsv:21	pt:toshimaster/honpen-04/13	160649	ページに文字が無い	
-kakunin/noka-shogo.tsv:22	pt:toshimaster/honpen-04/13	1112	ページに文字が無い	
-kakunin/noka-shogo.tsv:23	pt:toshimaster/honpen-04/13	143240	ページに文字が無い	
-kakunin/noka-shogo.tsv:24	pt:toshimaster/honpen-04/13	833	ページに文字が無い	
-kakunin/noka-shogo.tsv:25	pt:toshimaster/honpen-04/13	147000	ページに文字が無い	
 kakunin/noka-shogo.tsv:33	sp:0000004267_20180614_0099/3	144戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
 kakunin/noka-shogo.tsv:34	sp:0000004267_20180614_0099/3	766戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
 kakunin/noka-shogo.tsv:38	sp:0000004567_20190313_0246/2	1,000戸	数値の表の行が1つに決まらない（統計の側の値が無い行を含む）	項目の列が空
@@ -125,39 +109,6 @@ kakunin/kokusei-keikaku.tsv:6	pt:bosai/honpen-01/26	22992	照合する相手が�
 kakunin/kokusei-keikaku.tsv:7	pt:bosai/honpen-01/26	21416	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
 kakunin/kokusei-keikaku.tsv:8	pt:bosai/honpen-01/26	20754	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
 kakunin/kokusei-keikaku.tsv:9	pt:bosai/honpen-01/26	20913	照合する相手が無い行	昭和50年代以降は工業団地の誘致や住宅団地の開発に伴い人口が増加に転じ、現在はやや減少の傾向にある
-kakunin/kokusei-keikaku.tsv:124	pt:kokudoriyou/shiryo/19	22391	数値の字がページの本文に無い	照合した字：22391、22,391
-kakunin/kokusei-keikaku.tsv:125	pt:kokudoriyou/shiryo/19	23132	数値の字がページの本文に無い	照合した字：23132、23,132
-kakunin/kokusei-keikaku.tsv:126	pt:kokudoriyou/shiryo/19	23022	数値の字がページの本文に無い	照合した字：23022、23,022
-kakunin/kokusei-keikaku.tsv:127	pt:kokudoriyou/shiryo/19	22809	数値の字がページの本文に無い	照合した字：22809、22,809
-kakunin/kokusei-keikaku.tsv:128	pt:kokudoriyou/shiryo/19	22870	数値の字がページの本文に無い	照合した字：22870、22,870
-kakunin/kokusei-keikaku.tsv:129	pt:kokudoriyou/shiryo/19	21873	数値の字がページの本文に無い	照合した字：21873、21,873
-kakunin/kokusei-keikaku.tsv:131	pt:kokudoriyou/shiryo/19	3872	数値の字がページの本文に無い	照合した字：3872、3,872
-kakunin/kokusei-keikaku.tsv:132	pt:kokudoriyou/shiryo/19	4479	数値の字がページの本文に無い	照合した字：4479、4,479
-kakunin/kokusei-keikaku.tsv:133	pt:kokudoriyou/shiryo/19	5095	数値の字がページの本文に無い	照合した字：5095、5,095
-kakunin/kokusei-keikaku.tsv:134	pt:kokudoriyou/shiryo/19	5332	数値の字がページの本文に無い	照合した字：5332、5,332
-kakunin/kokusei-keikaku.tsv:135	pt:kokudoriyou/shiryo/19	5553	数値の字がページの本文に無い	照合した字：5553、5,553
-kakunin/kokusei-keikaku.tsv:136	pt:kokudoriyou/shiryo/19	6088	数値の字がページの本文に無い	照合した字：6088、6,088
-kakunin/kokusei-keikaku.tsv:137	pt:kokudoriyou/shiryo/19	6424	数値の字がページの本文に無い	照合した字：6424、6,424
-kakunin/kokusei-keikaku.tsv:138	pt:kokudoriyou/shiryo/19	14036	数値の字がページの本文に無い	照合した字：14036、14,036
-kakunin/kokusei-keikaku.tsv:139	pt:kokudoriyou/shiryo/19	14518	数値の字がページの本文に無い	照合した字：14518、14,518
-kakunin/kokusei-keikaku.tsv:140	pt:kokudoriyou/shiryo/19	14311	数値の字がページの本文に無い	照合した字：14311、14,311
-kakunin/kokusei-keikaku.tsv:141	pt:kokudoriyou/shiryo/19	14262	数値の字がページの本文に無い	照合した字：14262、14,262
-kakunin/kokusei-keikaku.tsv:142	pt:kokudoriyou/shiryo/19	14217	数値の字がページの本文に無い	照合した字：14217、14,217
-kakunin/kokusei-keikaku.tsv:143	pt:kokudoriyou/shiryo/19	12840	数値の字がページの本文に無い	照合した字：12840、12,840
-kakunin/kokusei-keikaku.tsv:144	pt:kokudoriyou/shiryo/19	11656	数値の字がページの本文に無い	照合した字：11656、11,656
-kakunin/kokusei-keikaku.tsv:145	pt:kokudoriyou/shiryo/19	4472	数値の字がページの本文に無い	照合した字：4472、4,472
-kakunin/kokusei-keikaku.tsv:146	pt:kokudoriyou/shiryo/19	4135	数値の字がページの本文に無い	照合した字：4135、4,135
-kakunin/kokusei-keikaku.tsv:147	pt:kokudoriyou/shiryo/19	3613	数値の字がページの本文に無い	照合した字：3613、3,613
-kakunin/kokusei-keikaku.tsv:148	pt:kokudoriyou/shiryo/19	3215	数値の字がページの本文に無い	照合した字：3215、3,215
-kakunin/kokusei-keikaku.tsv:149	pt:kokudoriyou/shiryo/19	3043	数値の字がページの本文に無い	照合した字：3043、3,043
-kakunin/kokusei-keikaku.tsv:150	pt:kokudoriyou/shiryo/19	2835	数値の字がページの本文に無い	照合した字：2835、2,835
-kakunin/kokusei-keikaku.tsv:151	pt:kokudoriyou/shiryo/19	2575	数値の字がページの本文に無い	照合した字：2575、2,575
-kakunin/kokusei-keikaku.tsv:152	pt:kokudoriyou/shiryo/19	22391	数値の字がページの本文に無い	照合した字：22391、22,391
-kakunin/kokusei-keikaku.tsv:153	pt:kokudoriyou/shiryo/19	23132	数値の字がページの本文に無い	照合した字：23132、23,132
-kakunin/kokusei-keikaku.tsv:154	pt:kokudoriyou/shiryo/19	23022	数値の字がページの本文に無い	照合した字：23022、23,022
-kakunin/kokusei-keikaku.tsv:155	pt:kokudoriyou/shiryo/19	22809	数値の字がページの本文に無い	照合した字：22809、22,809
-kakunin/kokusei-keikaku.tsv:156	pt:kokudoriyou/shiryo/19	22870	数値の字がページの本文に無い	照合した字：22870、22,870
-kakunin/kokusei-keikaku.tsv:157	pt:kokudoriyou/shiryo/19	21873	数値の字がページの本文に無い	照合した字：21873、21,873
 kakunin/kokusei-keikaku.tsv:216		20975	ページが1つに決まらない	honpen p.7-8
 kakunin/kokusei-keikaku.tsv:217	pt:senryaku2/honpen/9	22355	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
 kakunin/kokusei-keikaku.tsv:218	pt:senryaku2/honpen/9	21601	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
@@ -172,14 +123,6 @@ kakunin/kokusei-keikaku.tsv:226	pt:senryaku2/honpen/9	22992	照合する相手�
 kakunin/kokusei-keikaku.tsv:227	pt:senryaku2/honpen/9	21416	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
 kakunin/kokusei-keikaku.tsv:228	pt:senryaku2/honpen/9	20754	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
 kakunin/kokusei-keikaku.tsv:229	pt:senryaku2/honpen/9	20913	照合する相手が無い行	各年国勢調査（総務省）。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性があります
-kakunin/kokusei-keikaku.tsv:230	pt:senryaku2/honpen/9	21680	数値の字がページの本文に無い	照合した字：21680、21,680
-kakunin/kokusei-keikaku.tsv:231	pt:senryaku2/honpen/9	22009	数値の字がページの本文に無い	照合した字：22009、22,009
-kakunin/kokusei-keikaku.tsv:232	pt:senryaku2/honpen/9	22391	数値の字がページの本文に無い	照合した字：22391、22,391
-kakunin/kokusei-keikaku.tsv:233	pt:senryaku2/honpen/9	23132	数値の字がページの本文に無い	照合した字：23132、23,132
-kakunin/kokusei-keikaku.tsv:234	pt:senryaku2/honpen/9	23022	数値の字がページの本文に無い	照合した字：23022、23,022
-kakunin/kokusei-keikaku.tsv:235	pt:senryaku2/honpen/9	22809	数値の字がページの本文に無い	照合した字：22809、22,809
-kakunin/kokusei-keikaku.tsv:236	pt:senryaku2/honpen/9	22870	数値の字がページの本文に無い	照合した字：22870、22,870
-kakunin/kokusei-keikaku.tsv:237	pt:senryaku2/honpen/9	21873	数値の字がページの本文に無い	照合した字：21873、21,873
 kakunin/kokusei-keikaku.tsv:240	pt:sogo6/honpen-02/3	22355	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
 kakunin/kokusei-keikaku.tsv:241	pt:sogo6/honpen-02/3	21601	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
 kakunin/kokusei-keikaku.tsv:242	pt:sogo6/honpen-02/3	21473	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
@@ -193,48 +136,4 @@ kakunin/kokusei-keikaku.tsv:249	pt:sogo6/honpen-02/3	22992	照合する相手が
 kakunin/kokusei-keikaku.tsv:250	pt:sogo6/honpen-02/3	21416	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
 kakunin/kokusei-keikaku.tsv:251	pt:sogo6/honpen-02/3	20754	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
 kakunin/kokusei-keikaku.tsv:252	pt:sogo6/honpen-02/3	20913	照合する相手が無い行	各年国勢調査(総務省)。令和2年は国勢調査地方集計値のため、総務省が公表する人口速報集計と異なる可能性がある(原典の注)。T=大正、S=昭和、H=平成、R=令和
-kakunin/kokusei-keikaku.tsv:253	pt:sogo6/honpen-02/3	21680	数値の字がページの本文に無い	照合した字：21680、21,680
-kakunin/kokusei-keikaku.tsv:254	pt:sogo6/honpen-02/3	22009	数値の字がページの本文に無い	照合した字：22009、22,009
-kakunin/kokusei-keikaku.tsv:255	pt:sogo6/honpen-02/3	22391	数値の字がページの本文に無い	照合した字：22391、22,391
-kakunin/kokusei-keikaku.tsv:256	pt:sogo6/honpen-02/3	23132	数値の字がページの本文に無い	照合した字：23132、23,132
-kakunin/kokusei-keikaku.tsv:257	pt:sogo6/honpen-02/3	23022	数値の字がページの本文に無い	照合した字：23022、23,022
-kakunin/kokusei-keikaku.tsv:258	pt:sogo6/honpen-02/3	22809	数値の字がページの本文に無い	照合した字：22809、22,809
-kakunin/kokusei-keikaku.tsv:259	pt:sogo6/honpen-02/3	22870	数値の字がページの本文に無い	照合した字：22870、22,870
-kakunin/kokusei-keikaku.tsv:260	pt:sogo6/honpen-02/3	21873	数値の字がページの本文に無い	照合した字：21873、21,873
-kakunin/kokusei-keikaku.tsv:261	pt:sogo6/honpen-02/3	20975	数値の字がページの本文に無い	照合した字：20975、20,975
 kakunin/kokusei-keikaku.tsv:262		20964	ページが1つに決まらない	honpen-03 p.1-2
-kakunin/kokusei-keikaku.tsv:263	pt:toshimaster/honpen-03/1	22391	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:264	pt:toshimaster/honpen-03/1	23132	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:265	pt:toshimaster/honpen-03/1	23022	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:266	pt:toshimaster/honpen-03/1	22809	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:267	pt:toshimaster/honpen-03/1	22870	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:268	pt:toshimaster/honpen-03/1	21873	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:269	pt:toshimaster/honpen-03/1	20964	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:270	pt:toshimaster/honpen-03/1	3872	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:271	pt:toshimaster/honpen-03/1	14036	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:272	pt:toshimaster/honpen-03/1	4472	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:273	pt:toshimaster/honpen-03/1	22391	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:274	pt:toshimaster/honpen-03/1	4479	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:275	pt:toshimaster/honpen-03/1	14518	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:276	pt:toshimaster/honpen-03/1	4135	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:277	pt:toshimaster/honpen-03/1	23132	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:278	pt:toshimaster/honpen-03/1	5095	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:279	pt:toshimaster/honpen-03/1	14311	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:280	pt:toshimaster/honpen-03/1	3613	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:281	pt:toshimaster/honpen-03/1	23022	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:282	pt:toshimaster/honpen-03/1	5332	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:283	pt:toshimaster/honpen-03/1	14262	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:284	pt:toshimaster/honpen-03/1	3215	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:285	pt:toshimaster/honpen-03/1	22809	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:286	pt:toshimaster/honpen-03/1	5553	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:287	pt:toshimaster/honpen-03/1	14217	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:288	pt:toshimaster/honpen-03/1	3043	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:289	pt:toshimaster/honpen-03/1	22870	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:290	pt:toshimaster/honpen-03/1	6088	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:291	pt:toshimaster/honpen-03/1	12840	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:292	pt:toshimaster/honpen-03/1	2835	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:293	pt:toshimaster/honpen-03/1	21873	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:294	pt:toshimaster/honpen-03/1	6424	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:295	pt:toshimaster/honpen-03/1	11656	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:296	pt:toshimaster/honpen-03/1	2575	ページに文字が無い	
-kakunin/kokusei-keikaku.tsv:297	pt:toshimaster/honpen-03/1	20964	ページに文字が無い	
