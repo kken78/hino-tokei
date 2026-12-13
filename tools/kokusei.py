@@ -32,6 +32,9 @@ JIKEI_NEN = list(range(1980, 2021, 5))  # 町の時系列（第６表）の範�
 SOSU, U15, U64, O65 = "jinko-kokusei", "jinko-kokusei-15miman", "jinko-kokusei-15-64", "jinko-kokusei-65ijo"
 HOKAN = {U15: U15 + "-hokan", U64: U64 + "-hokan", O65: O65 + "-hokan"}
 NENREI = [U15, U64, O65]
+# 年齢別割合（第６表の「割合 総数」の欄。日野町だけ。2026-12-14 の依頼 irai-008）
+WARIAI = {k: k + "-wariai" for k in NENREI}
+WARIAI_HOKAN = {k: k + "-wariai-hokan" for k in NENREI}
 
 def stop(m): sys.exit("止めた：" + m)
 def s(c): return "" if c is None else unicodedata.normalize("NFKC", str(c)).replace("\n", "").replace(" ", "").replace("　", "")
@@ -146,7 +149,7 @@ notes5 = [str(r[0]).strip() for r in rs5[:h5] if r and re.match(r"(\d\)|※)", s
 
 # ---- 時系列 第６表 滋賀県（県・市区町村の年齢3区分。各年のシート。平成27年・令和2年は原数値と不詳補完値）
 fn6, sheets6 = book("jikei-06-25")
-T6, SHEET6 = {}, {}
+T6, SHEET6, T6W = {}, {}, {}
 for name, rs in sheets6:
     m = re.fullmatch(r"(昭和|平成|令和)(\d+)年(_原数値|_不詳補完値)?", name)
     if not m: stop(f"第６表 シートの名前 {name}")
@@ -156,6 +159,8 @@ for name, rs in sheets6:
     if m.group(3) and ("【原数値】" if kubun == "原" else "【不詳補完値】") not in t2: stop(f"第６表 題の版の字 {name}")
     h = one([i for i, r in enumerate(rs) if r and s(r[0]) == "年次(西暦)"], f"第６表 {name} 見出し")
     if s(rs[h + 1][4]) != "総数" or [s(c) for c in rs[h + 2][4:8]] != ["総数", "15歳未満", "15~64歳", "65歳以上"]: stop(f"第６表 {name} 列の見出し")
+    if s(rs[h][16]) != "割合" or s(rs[h + 1][16]) != "総数" or [s(c) for c in rs[h + 2][16:19]] != ["15歳未満", "15~64歳", "65歳以上"] or [s(c) for c in rs[h + 3][16:19]] != ["(%)"] * 3:
+        stop(f"第６表 {name} 割合の列の見出し")
     names = set()
     for i, r in enumerate(rs[h + 3:], h + 4):
         if not r or not re.fullmatch(r"\d{4}年", s(r[0])): continue
@@ -166,6 +171,10 @@ for name, rs in sheets6:
         r = rs[i]; y = int(s(r[0])[:4])
         if s(r[1]) != gengo(y): stop(f"第６表 {name} 和暦")
         T6[(chiiki, y, kubun)] = ([num(v, f"第６表 {name} {nm}") for v in r[4:8]], i + 1, name, f"{s(r[2])} {s(r[3])}")
+        if chiiki == "日野町":
+            w = [str(v) for v in r[16:19]]
+            if not all(re.fullmatch(r"\d+(\.\d+)?", x) for x in w): stop(f"第６表 {name} {nm} 割合が数でない {w}")
+            T6W[(chiiki, y, kubun)] = (w, i + 1, name, f"{s(r[2])} {s(r[3])}")
     SHEET6[(y, kubun)] = (name, names, [str(r[0]).strip() for r in rs[2:h] if r and s(r[0]) and not s(r[0]).startswith("年次")])
 # 各年のシートが当時の市町村の並びか（例：昭和55年に八日市市があり、令和2年に無い）
 toji = "八日市市" in SHEET6[(1980, "原")][1] and "八日市市" not in SHEET6[(2020, "原")][1]
@@ -287,6 +296,47 @@ for chiiki in ("全国", "滋賀県", "日野町"):
     for k, suji in enumerate(NENREI):
         v, i, j = SH[2025]["rows"][chiiki][suji]
         put(HOKAN[suji], chiiki, 2025, v, "shuyo-2025", f"シート「{SH[2025]['sheet']}」{i}行 {j}列（年齢別人口（男女「総数」） {NAME[suji]} ※）", f"{SH[2025]['rows'][chiiki]['_label']} …{NAME[suji]} {v}", "不詳補完値。表の " + SH[2025]["chui"])
+
+# 年齢別割合（日野町。原数値と不詳補完値）。値は、資料の画面に表示される字にする（SCHEMA.md 2.5。2026-12-14 の依頼者の決定）。
+# セルに付いている表示の形式を読み、「0.0_ 」なら、ファイルの中の字（シートの XML の <v> の字）を Decimal にして、小数第1位に
+# ROUND_HALF_UP で丸めた字にする。ほかの表示の形式のセルがあれば止める。ファイルの中の字は直さずに ran に写す
+from decimal import Decimal, ROUND_HALF_UP
+HYOJI = "0.0_ "
+FMT = {}
+def cell_fmt(fname, sheet, row, col):
+    """xlsx のセル（row は1から、col は0から）に付いている表示の形式の字。"""
+    if fname not in FMT:
+        z = zipfile.ZipFile(os.path.join(DL, fname)); ln = lambda e: e.tag.split("}")[-1]
+        st = ET.fromstring(z.read("xl/styles.xml"))
+        codes = {e.get("numFmtId"): e.get("formatCode") for e in st.iter() if ln(e) == "numFmt"}
+        xf = [x.get("numFmtId") for x in one([e for e in st if ln(e) == "cellXfs"], "styles.xml の cellXfs")]
+        wb = ET.fromstring(z.read("xl/workbook.xml"))
+        rmap = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+        out = {}
+        for sh in [e for e in wb.iter() if ln(e) == "sheet"]:
+            rid = [v for k, v in sh.attrib.items() if k.endswith("}id")][0]
+            tgt = rmap[rid].lstrip("/"); tgt = tgt if tgt.startswith("xl/") else "xl/" + tgt
+            out[sh.get("name")] = {c.get("r"): codes.get(xf[int(c.get("s") or 0)], "組み込みの形式 " + xf[int(c.get("s") or 0)])
+                                   for c in ET.fromstring(z.read(tgt)).iter() if ln(c) == "c"}
+        FMT[fname] = out
+    ref = ""
+    n = col + 1
+    while n: n, m = divmod(n - 1, 26); ref = chr(65 + m) + ref
+    return FMT[fname][sheet].get(f"{ref}{row}")
+def hyoji(raw, fmt, what):
+    if fmt != HYOJI: stop(f"{what} 表示の形式が「{HYOJI}」でない（{fmt!r}）")
+    return str(Decimal(raw).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
+for kubun, ys, kmap in (("原", JIKEI_NEN, WARIAI), ("補完", (2015, 2020), WARIAI_HOKAN)):
+    for y in ys:
+        w, i, sh, lab = T6W[("日野町", y, kubun)]
+        notes = SHEET6[(y, kubun)][2]
+        for k, suji in enumerate(NENREI):
+            raw = w[k]; v = hyoji(raw, cell_fmt(fn6, sh, i, 16 + k), f"第６表 シート「{sh}」{i}行 {17 + k}列")
+            if kubun == "原": chu = ["第６表の注 " + one([n_ for n_ in notes if "割合" in n_], f"第６表 {sh} 割合の注")]
+            else: chu = ["不詳補完値。第６表の注 " + one([n_ for n_ in notes if "不詳補完" in n_], f"第６表 {sh} 不詳補完の注"), "このシートに割合の算出についての注は無い"]
+            if y not in KIJITSU: chu.append("調査の期日（月日）はこの表に無く、確認していない")
+            chu.append(f"atai は、セルの表示の形式「{HYOJI}」で画面に表示される字（ファイルの中の字は ran の数）")
+            put(kmap[suji], "日野町", y, v, "jikei-06-25", f"シート「{sh}」{i}行 {17 + k}列（割合 総数 {NAME[suji]}）", f"{lab} …割合 総数 {NAME[suji]} {raw}", join(chu))
 
 # ---- 出典の台帳
 for name, (sid, nm, page, han, kokai) in SRC.items():
