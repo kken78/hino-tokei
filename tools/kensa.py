@@ -70,11 +70,11 @@ if os.path.exists(os.path.join(ROOT, p2)):
     mine = {(r["suji"], r["chiiki"], r["jiten"]): r["atai"] for r in atai if r["shurui"] == "資料の値"}
     bad = []; n = 0
     for y in rd(p2):
-        k = (S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + "9月末")
+        k = (S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + f"{int(y['nengetsu'][2:])}月末")
         v = re.sub(r"[約%,]", "", unicodedata.normalize("NFKC", y["atai"])); n += 1
         if mine.get(k) != v: bad.append((k, mine.get(k), y["atai"]))
     chk(f"読み直し（{n}行）と資料の値が同じ", bad)
-    yon = {(S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + "9月末") for y in rd(p2)}
+    yon = {(S[y["nani"]], y["chiiki"], gengo(2000 + int(y["nengetsu"][:2])) + f"{int(y['nengetsu'][2:])}月末") for y in rd(p2)}
     print(f"介護保険事業状況報告で読み直しがまだ無い資料の値の行（止めない）：{sum(1 for r in atai if r['_tori'] == 'kaigo-jokyo' and r['shurui'] == '資料の値' and (r['suji'], r['chiiki'], r['jiten']) not in yon)}")
 # 国勢調査の読み直し（kakunin/kokusei-yomi2.tsv）。組替人口と増減数は項目に無いので照らさない
 p3 = "kakunin/kokusei-yomi2.tsv"

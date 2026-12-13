@@ -28,7 +28,7 @@ def tsugi(yy, mm):
     return (yy + 1, 1) if mm == 12 else (yy, mm + 1)
 # 統計ごとの、新しい公表の見つけ方 ----------------------------------------
 def atarashii_kaigo_jokyo(rows, kyo):
-    """月報は月ごとにページがある。台帳のいちばん新しい月の次から今月までのページがあるかを見る。取り込むのは各年9月分。"""
+    """月報は月ごとにページがある。台帳のいちばん新しい月の次から今月までのページがあるかを見る。取り込むのは各年3月分と9月分。"""
     out, hoka = [], 0
     tsuki = sorted({r["file"][:4] for r in rows if r["file"][:4].isdigit()})
     if not tsuki: return out, ["台帳が空"]
@@ -40,9 +40,9 @@ def atarashii_kaigo_jokyo(rows, kyo):
         url = f"https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m{yy:02d}/{ym}.html"
         st, _ = get(url)
         if st == 200:
-            if mm == 9: out.append({"torikomi": "kaigo-jokyo", "nani": f"20{yy:02d}年9月分", "url": url, "tsugi": f"python3 -B tools/kaigo_jokyo_shutoku.py <フォルダ> {ym} のあと tools/kaigo_jokyo.py と tools/kensa.py"})
+            if mm in (3, 9): out.append({"torikomi": "kaigo-jokyo", "nani": f"20{yy:02d}年{mm}月分", "url": url, "tsugi": f"python3 -B tools/kaigo_jokyo_shutoku.py <フォルダ> {ym} のあと tools/kaigo_jokyo.py と tools/kensa.py"})
             else: hoka += 1
-    return out, [f"取り込みの対象でない月（9月分以外）で公表されているページ：{hoka}"]
+    return out, [f"取り込みの対象でない月（3月分・9月分以外）で公表されているページ：{hoka}"]
 def atarashii_kokusei(rows, kyo):
     """e-Stat のファイルの一覧のページ（台帳の page の列）を見る。
     見るもの：(1) 各回の「都道府県・市区町村別の主な結果」で、台帳のいちばん新しい調査年より後の回。
