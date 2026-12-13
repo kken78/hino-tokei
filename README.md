@@ -133,13 +133,13 @@ flowchart LR
 | --- | --- |
 | `SCHEMA.md` | 表の形と決まり |
 | `ICHIRAN.md` | いまある統計と項目の一覧（`tools/ichiran.py` が表から作る） |
-| `teigi/komoku.tsv` | 項目（何を数えた数値か、単位、時点、決定） |
+| `teigi/komoku.tsv` | 項目（何を数えた数値か、単位、資料での言い方、時点、注意、決定） |
 | `teigi/torikomi.tsv` | 取り込みの手順（統計ごとの、取得先とツール） |
 | `teigi/irai.tsv` | 統計を足す依頼の記録 |
 | `teigi/watch-page.tsv` | 定期の確認で見る掲載ページ |
 | `teigi/yomi-gazo.tsv` | 文字を取り出せない資料から、画像で読んだ数値 |
 | `data/shutten/` | 統計の資料の一覧（ID、発行者、URL、取得日、sha256） |
-| `data/atai/` | 数値（資料に書かれた数値だけ。列 shurui は、資料に書かれた種類の字） |
+| `data/atai/` | 数値（資料に書かれた数値だけ。列の名前と意味は、論点ノートの数値の表に合わせている。違う列は SCHEMA.md 2.1 に書いた） |
 | `data/keisan/` | 計算した数値（ツールが計算し、式を持つ。論点ノートは読まない） |
 | `kakunin/` | 別の文脈での読み直しの結果、町の資料の表の数値との照合の結果 |
 | `teigi/sashi.tsv`、`teigi/sashi-han.tsv`、`teigi/sashi-chui.tsv` | 町のほかのリポジトリの表にある数値の場所を、生成AIが読んで記録した表。記述との対応の表を作るときに、形を直す |
